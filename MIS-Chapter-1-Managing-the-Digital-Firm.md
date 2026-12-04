@@ -308,3 +308,23 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+<a id="t-literacy"></a>
+
+## 2.6 Information Systems Literacy vs Computer Literacy
+
+**📌 Easy Definition:**
+- **IS literacy** = understanding IS from **both** behavioral (people) and technical sides.
+- **Computer literacy** = knowing how **computer technology** works.
+
+| Point | IS Literacy | Computer Literacy |
+|-------|------------|-------------------|
+| Focus | Organization + people + technology | Technology only |
+| Knowledge | Behavioral + technical | Technical |
+| Scope | Broad | Narrow |
+| Example | Knowing why employees resist a new ERP | Knowing how a CPU or RAM works |
+
+> 🎓 **Exam Tip:** IS literacy is **wider** than computer literacy. Don't mix them!
+
+[⬆ Back to Contents](#toc)
+
+---

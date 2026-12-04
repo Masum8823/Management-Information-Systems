@@ -264,3 +264,31 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-formal"></a>
+
+## 2.4 Formal Systems vs Computer-Based Information Systems
+
+**📌 Easy Definition:**
+- **Formal system** = fixed rules and procedures to handle data.
+- **Computer-based IS** = uses hardware and software to handle information.
+
+**🔑 Key Points:**
+- Formal systems have **fixed definitions** of data and procedures
+- Formal systems can be **manual or computer-based**
+- Computer-based IS uses **computer hardware and software**
+
+**💡 Example:** A paper register in a library = formal manual system. Library software = computer-based IS.
+
+| Point | Formal (Manual) System | Computer-Based IS |
+|-------|-----------------------|-------------------|
+| Tool | Paper, files, human work | Hardware + software |
+| Speed | Slow | Fast |
+| Rules | Fixed procedures | Fixed procedures (automated) |
+| Example | Paper attendance sheet | Online attendance portal |
+
+> 🎓 **Exam Tip:** Every computer-based IS is formal, but **not every formal system is computer-based**.
+
+[⬆ Back to Contents](#toc)
+
+---

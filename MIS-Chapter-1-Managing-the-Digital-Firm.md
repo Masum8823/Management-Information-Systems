@@ -148,3 +148,27 @@
 
 ---
 
+<a id="t-transformation"></a>
+
+## 1.4 Transformation of the Business Enterprise
+
+**📌 Easy Definition:** Companies are changing their structure to become **flatter, faster and more flexible**.
+
+**📖 Explanation:** Old companies had many levels of bosses. Today, IT helps companies remove extra layers and give power to employees.
+
+**🔑 Key Points:**
+- **Flattening** (fewer management layers)
+- **Decentralization** (decisions made at lower levels)
+- **Flexibility**
+- **Location independence** (work from anywhere)
+- **Low transaction and coordination costs**
+- **Empowerment** (employees get decision power)
+- **Collaborative work and teamwork**
+
+**💡 Example:** A call-center agent can approve a refund directly without asking 3 managers.
+
+> 🎓 **Exam Tip:** Flattening and Decentralization are **not the same** — Flattening = fewer layers, Decentralization = decisions at lower levels.
+
+[⬆ Back to Contents](#toc)
+
+---

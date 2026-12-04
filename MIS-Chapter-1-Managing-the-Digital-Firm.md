@@ -195,3 +195,27 @@
 
 ---
 
+a id="sec-2"></a>
+
+# 🖥️ Section 2: What Is an Information System?
+
+<a id="t-is"></a>
+
+## 2.1 Information System (IS)
+
+**📌 Easy Definition:** A set of connected parts that **collect, process, store and distribute information** to help in **decision making and control**.
+
+**📖 Explanation:** IS is not only a computer. It takes raw facts, turns them into useful information and gives it to people who need it.
+
+**🔑 Key Points:**
+- Set of **interrelated components**
+- Collect (or retrieve), process, store, distribute information
+- Purpose: **decision making** and **control**
+
+**💡 Example:** A university result system collects marks, calculates GPA, stores records and shows results to students.
+
+> 🎓 **Exam Tip:** Definition-e **"interrelated components"** ar **"decision making and control"** keyword duto must likhbe.
+
+[⬆ Back to Contents](#toc)
+
+---

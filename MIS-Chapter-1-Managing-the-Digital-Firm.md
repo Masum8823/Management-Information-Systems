@@ -101,3 +101,24 @@
 
 ---
 
+<a id="t-globalization"></a>
+
+## 1.2 Globalization
+
+**📌 Easy Definition:** Doing business across the whole world, not just in one country.
+
+**📖 Explanation:** Because of the Internet and fast communication, companies can buy, sell and work with people anywhere.
+
+**🔑 Key Points:**
+- Management and control in a **global marketplace**
+- **Competition in world markets**
+- **Global workgroups** (team members in different countries)
+- **Global delivery systems** (products/services delivered worldwide)
+
+**💡 Example:** A Bangladeshi freelancer works for a US client with a team member in India, using Zoom and Google Drive.
+
+> 🎓 **Exam Tip:** Globalization = more **opportunity** but also more **competition**.
+
+[⬆ Back to Contents](#toc)
+
+---

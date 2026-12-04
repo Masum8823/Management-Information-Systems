@@ -434,3 +434,29 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="sec-4"></a>
+
+# 🔬 Section 4: Contemporary Approaches to Information Systems
+
+<a id="t-approaches"></a>
+
+## 4.1 Technical vs Behavioral Approach
+
+**📌 Easy Definition:**
+- **Technical approach** focuses on technology and math models.
+- **Behavioral approach** focuses on people and organization issues.
+
+| Point | Technical Approach | Behavioral Approach |
+|-------|-------------------|---------------------|
+| Focus | Math-based models, physical technology, formal capabilities | Business integration, use and maintenance issues |
+| Related fields | Computer science, management science, operations research | Psychology, sociology, economics |
+| Main question | How to build a fast, efficient system? | How do people use and accept the system? |
+| Example | Designing a faster database | Studying why employees resist a new system |
+
+> 🎓 **Exam Tip:** Neither approach is enough alone. Together they form the **Sociotechnical** view.
+
+[⬆ Back to Contents](#toc)
+
+---

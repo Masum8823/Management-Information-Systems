@@ -74,3 +74,30 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-1"></a>
+
+# 🌍 Section 1: Why Information Systems?
+
+<a id="t-changes"></a>
+
+## 1.1 Four Worldwide Changes
+
+**📌 Easy Definition:** Four big global changes have changed how businesses work today.
+
+**📖 Explanation:** Business is not the same as 30 years ago. These four changes force companies to use information systems to survive.
+
+**🔑 Key Points:**
+- **Globalization**
+- **Rise of the Information Economy**
+- **Transformation of the Business Enterprise**
+- **Emergence of the Digital Firm**
+
+**💡 Example:** A small clothing shop now competes with online stores from other countries (globalization) and sells through Facebook (digital firm).
+
+> 🎓 **Exam Tip:** "Four changes" question khub common. Order mone rakho: **G – I – T – E** (Globalization, Information economy, Transformation, Emergence).
+
+[⬆ Back to Contents](#toc)
+
+---
+

@@ -328,3 +328,28 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-3"></a>
+
+# 🏢 Section 3: A Business Perspective on Information Systems
+
+<a id="t-functions-biz"></a>
+
+## 3.1 Major Business Functions
+
+**📌 Easy Definition:** The main departments/jobs that every business performs.
+
+**🔑 Key Points:**
+- **Sales and Marketing** – sell products, find customers
+- **Manufacturing** – make products
+- **Finance** – manage money and investments
+- **Accounting** – record and report financial data
+- **Human Resources (HR)** – hire, train and pay employees
+
+**💡 Example:** In a garment factory: Marketing gets orders → Manufacturing makes clothes → Accounting records cost → HR manages workers.
+
+> 🎓 **Exam Tip:** Memory trick: **S-M-F-A-H**.
+
+[⬆ Back to Contents](#toc)
+
+---

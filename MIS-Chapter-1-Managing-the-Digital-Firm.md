@@ -374,3 +374,41 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-levels"></a>
+
+## 3.3 Management Levels
+
+**📌 Easy Definition:** Managers work at three levels, each with a different job.
+
+| Level | Role | Example |
+|-------|------|---------|
+| **Senior Managers** | Make **long-range strategic decisions** about products and services | CEO, Directors |
+| **Middle Managers** | Carry out **programs and plans** of senior management | Department heads |
+| **Operational Managers** | **Monitor daily activities** of the firm | Supervisors, team leaders |
+
+> 🎓 **Exam Tip:** Senior = **Strategic**, Middle = **Tactical (plans)**, Operational = **Daily**.
+
+[⬆ Back to Contents](#toc)
+
+---
+
+<a id="t-infra"></a>
+
+## 3.4 Information Technology (IT) Infrastructure
+
+**📌 Easy Definition:** The **shared technology resources** that give the platform for a firm's information systems.
+
+**🔑 Key Points:**
+- **Computer hardware**
+- **Computer software**
+- **Storage technology**
+- **Communications technology**
+
+**💡 Example:** Servers (hardware), Windows/ERP (software), database storage, and Wi-Fi/network (communication).
+
+> 🎓 **Exam Tip:** 4 components: **Hardware, Software, Storage, Communications**.
+
+[⬆ Back to Contents](#toc)
+
+---

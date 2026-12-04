@@ -412,3 +412,25 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-assets"></a>
+
+## 3.5 Complementary Assets
+
+**📌 Easy Definition:** **Extra assets** needed to get real value from a main technology investment.
+
+**📖 Explanation:** Buying technology alone is not enough. Firms that also invest in the right culture, management and social support get **superior returns** (Figure 1-7).
+
+**💡 Example:** A company buys a new ERP but doesn't train staff. Result = failure. Training = complementary asset.
+
+| Type | Examples |
+|------|----------|
+| **Organizational Assets** | Supportive culture (efficiency), efficient business processes, decentralized authority, distributed decision rights, strong IS development team |
+| **Managerial Assets** | Strong senior management support, incentives for innovation, teamwork and collaboration, management training, flexible and knowledge-based decision culture |
+| **Social Assets** | Internet and telecom infrastructure, IT-enriched education, government and private standards, fair laws and regulations, technology/service firms in adjacent markets |
+
+> 🎓 **Exam Tip:** Technology investment **without** complementary assets = **low return**. Three types: **Organizational, Managerial, Social**.
+
+[⬆ Back to Contents](#toc)
+
+---

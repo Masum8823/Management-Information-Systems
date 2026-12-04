@@ -219,3 +219,28 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-data-info"></a>
+
+## 2.2 Data vs Information
+
+**📌 Easy Definition:**
+- **Data** = raw facts.
+- **Information** = meaningful and useful data.
+
+**📖 Explanation:** Data alone has no meaning. When we organize it, it becomes information.
+
+**💡 Example:** `75, 82, 90` = data. "Average marks of the class is 82.3" = information.
+
+| Point | Data | Information |
+|-------|------|-------------|
+| Meaning | Raw facts | Meaningful, useful clusters of data |
+| Form | Unorganized streams | Organized and processed |
+| Use | Not directly useful | Helps in decisions |
+| Example | Sales numbers of each transaction | Monthly sales report |
+
+> 🎓 **Exam Tip:** Data = **streams of raw facts** (events like transactions). Information = **clusters of data meaningful to humans**.
+
+[⬆ Back to Contents](#toc)
+
+---

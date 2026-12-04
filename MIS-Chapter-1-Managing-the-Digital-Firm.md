@@ -122,3 +122,29 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-info-economy"></a>
+
+## 1.3 Rise of the Information Economy
+
+**📌 Easy Definition:** An economy where **knowledge and information** are the main source of wealth.
+
+**📖 Explanation:** Earlier, farming and factories made money. Now most jobs and profits come from handling information and knowledge (software, banking, consulting).
+
+**🔑 Key Points:**
+- Knowledge- and information-based economy
+- **New products and services** are created
+- **Knowledge = central productive and strategic asset**
+- **Time-based competition** (the faster company wins)
+- **Shorter product life**
+- **Turbulent environment** (changes very fast)
+- **Limited employee knowledge base** (one person cannot know everything)
+
+**💡 Example:** Mobile phone models become old in 1 year. The company that launches new models faster wins.
+
+> 🎓 **Exam Tip:** Keyword: **"Knowledge is a strategic asset"** and **"Time-based competition"**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

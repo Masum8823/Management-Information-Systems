@@ -1,0 +1,76 @@
+<a id="top"></a>
+
+# 📘 MIS – Chapter 1: Managing the Digital Firm
+
+> **Course:** Management Information Systems (MIS)
+> **Book:** Essentials of Management Information Systems, 6e (Prentice Hall)
+
+---
+
+<a id="toc"></a>
+
+## 📑 Table of Contents
+
+1. [Chapter Objectives & Management Challenges](#sec-0)
+2. [Section 1: Why Information Systems?](#sec-1)
+   - [1.1 Four Worldwide Changes](#t-changes)
+   - [1.2 Globalization](#t-globalization)
+   - [1.3 Rise of the Information Economy](#t-info-economy)
+   - [1.4 Transformation of the Business Enterprise](#t-transformation)
+   - [1.5 Emergence of the Digital Firm](#t-digital-firm)
+3. [Section 2: What Is an Information System?](#sec-2)
+   - [2.1 Information System (Definition)](#t-is)
+   - [2.2 Data vs Information](#t-data-info)
+   - [2.3 Functions of an Information System](#t-functions)
+   - [2.4 Formal vs Computer-Based Systems](#t-formal)
+   - [2.5 Business Information Value Chain](#t-value-chain)
+   - [2.6 IS Literacy vs Computer Literacy](#t-literacy)
+4. [Section 3: A Business Perspective on IS](#sec-3)
+   - [3.1 Major Business Functions](#t-functions-biz)
+   - [3.2 Key Elements of an Organization](#t-org-elements)
+   - [3.3 Management Levels](#t-levels)
+   - [3.4 IT Infrastructure](#t-infra)
+   - [3.5 Complementary Assets](#t-assets)
+5. [Section 4: Contemporary Approaches to IS](#sec-4)
+   - [4.1 Technical vs Behavioral Approach](#t-approaches)
+   - [4.2 Sociotechnical Systems](#t-socio)
+6. [Section 5: Toward the Digital Firm](#sec-5)
+   - [5.1 Interdependence of Organization & IS](#t-interdep)
+   - [5.2 Widening Scope of IS](#t-scope)
+   - [5.3 The Internet & Network Revolution](#t-internet)
+   - [5.4 New Options for Organizational Design](#t-design)
+   - [5.5 E-Commerce, E-Business & Digital Market](#t-ecommerce)
+   - [5.6 Intranet vs Extranet](#t-intranet)
+7. [Section 6: Challenges & Impacts of IS](#sec-6)
+   - [6.1 Management Challenges](#t-challenges)
+   - [6.2 Positive & Negative Impacts](#t-impacts)
+8. [📝 Revision Sheet](#revision)
+9. [❓ Important Questions](#questions)
+
+---
+
+<a id="sec-0"></a>
+
+## 🎯 Chapter Objectives & Management Challenges
+
+### Objectives (Ei chapter theke ki shikhbo)
+
+1. Role of information systems in today's **competitive business environment**.
+2. What an **information system** is and what managers must know about it.
+3. How IS is **transforming organizations and management**.
+4. How the **Internet** changed business and government.
+5. Major **management challenges** in building and using IS.
+
+### Management Challenges (5 Challenges)
+
+| # | Challenge |
+|---|-----------|
+| 1 | Design **competitive and effective** systems |
+| 2 | Understand system needs of the **global business environment** |
+| 3 | Create an **information architecture** that supports the organization's goals |
+| 4 | Determine the **business value** of information systems |
+| 5 | Design systems people can **control, understand and use** in a **socially and ethically responsible** way |
+
+[⬆ Back to Contents](#toc)
+
+---

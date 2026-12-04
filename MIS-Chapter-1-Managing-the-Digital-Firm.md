@@ -292,3 +292,19 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-value-chain"></a>
+
+## 2.5 Business Information Value Chain
+
+**📌 Easy Definition:** The steps where **raw data becomes useful information and then business value**.
+
+**📖 Explanation:** Data is collected, processed into information, used for decisions, and finally improves the business (Figure 1-5).
+
+**💡 Example:** Sales data → Sales report → Manager increases stock of best-selling item → Profit increases.
+
+> 🎓 **Exam Tip:** Value chain shows that **IS adds value at every step**, not only at the end.
+
+[⬆ Back to Contents](#toc)
+
+---

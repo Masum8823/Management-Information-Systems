@@ -244,3 +244,23 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-functions"></a>
+
+## 2.3 Functions of an Information System
+
+**📌 Easy Definition:** The main activities an IS performs: **Input → Processing → Output**, with **Feedback**.
+
+**🔑 Key Points:**
+- **Input:** Collects raw data from inside or outside the organization
+- **Processing:** Converts raw data into meaningful form
+- **Output:** Gives processed information to people/activities
+- **Feedback:** Output returned to correct the input stage
+
+**💡 Example (ATM):** Input = card + PIN → Processing = checks balance → Output = cash + receipt → Feedback = wrong PIN, try again.
+
+> 🎓 **Exam Tip:** Figure 1-4 ta draw korte parle full marks. Always show the **feedback loop**.
+
+[⬆ Back to Contents](#toc)
+
+---

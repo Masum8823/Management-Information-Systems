@@ -353,3 +353,24 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-org-elements"></a>
+
+## 3.2 Key Elements of an Organization
+
+**📌 Easy Definition:** The basic parts that make up any organization.
+
+**🔑 Key Points:**
+- **People**
+- **Structure**
+- **Operating Procedures**
+- **Politics**
+- **Culture**
+
+**💡 Example:** In a university: students/teachers (people), departments (structure), exam rules (procedures), power groups (politics), traditions (culture).
+
+> 🎓 **Exam Tip:** Memory trick: **P-S-O-P-C**. IS must fit all five elements to succeed.
+
+[⬆ Back to Contents](#toc)
+
+---

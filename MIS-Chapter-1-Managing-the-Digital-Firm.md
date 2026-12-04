@@ -172,3 +172,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-digital-firm"></a>
+
+## 1.5 Emergence of the Digital Firm
+
+**📌 Easy Definition:** A firm where **almost all important business processes** are done through **digital networks**.
+
+**📖 Explanation:** Customers, suppliers and employees are connected digitally. The firm can sense changes and react very fast.
+
+**🔑 Key Points:**
+- **Digitally enabled relationships** with customers, suppliers and employees
+- **Core business processes** done via networks
+- **Digital management** of key corporate assets (money, data, knowledge)
+- **Rapid sensing and responding** to environmental changes
+
+**💡 Example:** Daraz — customer order, payment, supplier stock update and delivery tracking all happen digitally.
+
+> 🎓 **Exam Tip:** Digital firm = **Digital relationships + Digital processes + Digital assets + Fast response**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

@@ -520,3 +520,30 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-internet"></a>
+
+## 5.3 The Network Revolution and the Internet
+
+**📌 Easy Definition:** The **Internet** is an international **network of networks**.
+
+**🔑 Key Points:**
+- **Universal technology platform:** any computer can talk to any other computer
+- Includes the **World Wide Web (WWW)** and Web sites
+
+**What you can do on the Internet:**
+- Communicate and collaborate
+- Access information
+- Participate in discussions
+- Supply information
+- Find entertainment
+- Exchange business transactions
+
+**💡 Example:** Sending email (communicate), reading news (access), posting a YouTube video (supply), buying online (transaction).
+
+> 🎓 **Exam Tip:** Internet ≠ WWW. **Internet** = the network. **WWW** = a service running on it.
+
+[⬆ Back to Contents](#toc)
+
+---
+

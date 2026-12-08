@@ -501,3 +501,22 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-scope"></a>
+
+## 5.2 Widening Scope of Information Systems
+
+**📌 Easy Definition:** Over the years, IS has moved from simple technical work to the whole business world.
+
+| Period | Scope of IS |
+|--------|-------------|
+| **1950s** | **Technical changes** |
+| **1960s–70s** | **Managerial controls** |
+| **1980s–90s** | **Institutional core activities** |
+| **Today** | **Digital information webs** extending beyond the enterprise |
+
+> 🎓 **Exam Tip:** Mone rakho: Technical → Managerial → Core → Webs beyond enterprise (Figure 1-11).
+
+[⬆ Back to Contents](#toc)
+
+---

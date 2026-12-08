@@ -547,3 +547,23 @@ a id="sec-2"></a>
 
 ---
 
+<a id="t-design"></a>
+
+## 5.4 New Options for Organizational Design (Digital Firm & Collaborative Enterprise)
+
+**📌 Easy Definition:** Internet technology lets organizations **redesign themselves** in new ways.
+
+**🔑 Key Points:**
+- **Flattening organizations** (Figure 1-12) – remove middle layers
+- **Separating work from location** – work from anywhere
+- **Reorganizing workflows** (Figure 1-13) – e.g., insurance underwriting becomes faster
+- **Increasing flexibility** – quick change
+- **Redefining organizational boundaries** – work closely with partners and customers
+
+**💡 Example:** Insurance company: earlier, an application passed through many people over days. Now, a digital workflow with shared documents finishes in hours.
+
+> 🎓 **Exam Tip:** Remember the example: **Redesigned workflow for insurance underwriting**.
+
+[⬆ Back to Contents](#toc)
+
+---

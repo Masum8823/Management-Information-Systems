@@ -460,3 +460,24 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-socio"></a>
+
+## 4.2 Sociotechnical Systems
+
+**📌 Easy Definition:** A view that says **technology and organization must fit each other** for the best performance.
+
+**📖 Explanation:** MIS is a sociotechnical field. If only the technology changes, the system fails. Both **technology and organization adjust** to each other (Figure 1-9).
+
+**🔑 Key Points:**
+- Related to **Management Information Systems (MIS)**
+- Best performance when **technology and organization adjust to each other**
+- Combines **technical + behavioral** approaches
+
+**💡 Example:** A hospital installs a digital record system AND changes doctor/nurse workflows and gives training.
+
+> 🎓 **Exam Tip:** Keyword: **"satisfactory fit"** between technology and organization.
+
+[⬆ Back to Contents](#toc)
+
+---

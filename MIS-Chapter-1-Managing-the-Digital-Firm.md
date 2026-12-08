@@ -481,3 +481,23 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-5"></a>
+
+# 🌐 Section 5: Toward the Digital Firm
+
+<a id="t-interdep"></a>
+
+## 5.1 Interdependence of Organizations and Information Systems
+
+**📌 Easy Definition:** Organizations and IS **depend on each other**.
+
+**📖 Explanation:** Business strategy, rules and culture decide what IS is built. And IS also changes what the organization can do (Figure 1-10).
+
+**💡 Example:** A bank wants 24/7 service (business need) → builds mobile banking → this lets the bank open new branchless services.
+
+> 🎓 **Exam Tip:** It is a **two-way** relationship, not one-way.
+
+[⬆ Back to Contents](#toc)
+
+---

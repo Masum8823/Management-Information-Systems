@@ -635,3 +635,25 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-impacts"></a>
+
+## 6.2 Positive and Negative Impacts of Information Systems
+
+| ✅ Positive Impacts | ❌ Negative Impacts |
+|--------------------|--------------------|
+| Faster calculations and paperwork | Automation leading to **job elimination** |
+| Analysis of customer purchase patterns and preferences | **Privacy** concerns |
+| More efficient business services | **System outages** and shutdowns |
+| **Medical advances** | **Health problems**, repetitive stress injury (RSI) |
+| **Instant global distribution** of information | **Illegal distribution** of intellectual property |
+
+**💡 Example:**
+- Positive: Online banking saves time.
+- Negative: Pirated movies/software spread easily online.
+
+> 🎓 **Exam Tip:** Always give **both sides** in answers. Examiner likes balanced answers.
+
+[⬆ Back to Contents](#toc)
+
+---

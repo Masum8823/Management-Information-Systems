@@ -704,3 +704,39 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="questions"></a>
+
+# ❓ Important Questions
+
+### 📗 Short Questions
+
+1. What is an information system?
+2. Define data and information. Give one example.
+3. What is a digital firm?
+4. What are the functions of an information system?
+5. What is the difference between e-commerce and e-business?
+6. What are complementary assets?
+7. What is an intranet? What is an extranet?
+8. What is the sociotechnical view of IS?
+9. Name the three levels of management.
+10. Name the components of IT infrastructure.
+
+### 📘 Broad Questions
+
+1. Explain the **four powerful worldwide changes** that altered the business environment.
+2. What is an information system? Explain its functions with a diagram.
+3. Differentiate between **IS literacy and computer literacy**.
+4. Describe the **technical and behavioral approaches** to IS.
+5. Explain **complementary assets** with their three types.
+6. Describe how the **Internet** has changed business and organizations.
+7. How is IS **widening in scope** over the decades?
+8. Discuss the **positive and negative impacts** of information systems.
+9. Explain the **major management challenges** of building and using IS.
+10. Discuss the **key elements of an organization** and their relation to IS.
+
+[⬆ Back to Top](#top)
+
+---
+
+<p align="center"><b>✨ End of Chapter 1 — Best of luck for your exam! ✨</b></p>

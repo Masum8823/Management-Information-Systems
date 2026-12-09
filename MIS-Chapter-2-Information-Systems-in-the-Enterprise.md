@@ -1,0 +1,44 @@
+<a id="top"></a>
+
+# 📗 MIS – Chapter 2: Information Systems in the Enterprise
+
+> **Course:** Management Information Systems (MIS)
+> **Book:** Essentials of Management Information Systems, 6e (Prentice Hall)
+
+---
+
+<a id="toc"></a>
+
+## 📑 Table of Contents
+
+1. [Chapter Objectives & Management Challenges](#sec-0)
+2. [Section 1: Major Types of Systems in Organizations](#sec-1)
+   - [1.1 Three Levels of Systems](#t-levels)
+   - [1.2 Four Major Types of Systems (Overview)](#t-four-types)
+   - [1.3 Transaction Processing System (TPS)](#t-tps)
+   - [1.4 Management Information System (MIS)](#t-mis)
+   - [1.5 Decision-Support System (DSS)](#t-dss)
+   - [1.6 Executive-Support System (ESS)](#t-ess)
+   - [1.7 Comparison of TPS, MIS, DSS and ESS](#t-compare)
+   - [1.8 Interrelationships Among Systems](#t-inter)
+3. [Section 2: Systems from a Functional Perspective](#sec-2)
+   - [2.1 Sales and Marketing Systems](#t-sales)
+   - [2.2 Manufacturing and Production Systems](#t-manufacturing)
+   - [2.3 Finance and Accounting Systems](#t-finance)
+   - [2.4 Human Resource Systems](#t-hr)
+   - [2.5 Employee Self-Service (Window on Management)](#t-self-service)
+4. [Section 3: Enterprise Applications](#sec-3)
+   - [3.1 Business Processes](#t-bp)
+   - [3.2 Functional vs Cross-Functional Processes](#t-cross)
+   - [3.3 Enterprise Applications (Overview)](#t-ea)
+   - [3.4 Enterprise Systems (ERP)](#t-erp)
+   - [3.5 Supply Chain Management (SCM)](#t-scm)
+   - [3.6 Collaborative Commerce](#t-ccommerce)
+   - [3.7 Customer Relationship Management (CRM)](#t-crm)
+   - [3.8 Knowledge Management Systems (KMS)](#t-kms)
+5. [Section 4: International Information Systems](#sec-4)
+   - [4.1 Four Forms of Global Business Organization](#t-global)
+6. [📝 Revision Sheet](#revision)
+7. [❓ Important Questions](#questions)
+
+---

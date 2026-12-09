@@ -42,3 +42,26 @@
 7. [❓ Important Questions](#questions)
 
 ---
+
+<a id="sec-0"></a>
+
+## 🎯 Chapter Objectives & Management Challenges
+
+### Objectives (Ei chapter theke ki shikhbo)
+
+1. Major **types of systems** in a business and their roles.
+2. How IS supports the major **business functions**: sales & marketing, manufacturing & production, finance & accounting, human resources.
+3. Why managers must care about **business processes**, and why firms need to **integrate** them.
+4. What **enterprise applications** are, their role and **benefits**.
+5. What types of IS are used by companies that **operate internationally**.
+
+### Management Challenges (2 Challenges)
+
+| # | Challenge | Meaning |
+|---|-----------|---------|
+| 1 | **Integration** | Different systems serve different functions. Connecting all organizational levels is **difficult and costly**. |
+| 2 | **Enlarging scope of management thinking** | Systems need **huge investment** and **long development time**, so they must be guided by **common objectives**. |
+
+[⬆ Back to Contents](#toc)
+
+---

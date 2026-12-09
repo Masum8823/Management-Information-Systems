@@ -657,3 +657,50 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="revision"></a>
+
+# 📝 Revision Sheet (Quick Look)
+
+### 🔑 One-Line Keywords
+
+| Topic | Must-Remember |
+|-------|---------------|
+| 4 changes | Globalization, Information economy, Transformation of enterprise, Digital firm |
+| Information system | Collect, process, store, distribute → decision making & control |
+| Data | Raw facts |
+| Information | Meaningful, useful data |
+| IS functions | Input → Processing → Output (+ Feedback) |
+| IS literacy | Behavioral + technical knowledge |
+| Computer literacy | Technology knowledge only |
+| Business functions | Sales & Marketing, Manufacturing, Finance, Accounting, HR |
+| Org elements | People, Structure, Procedures, Politics, Culture |
+| Management levels | Senior (strategic), Middle (plans), Operational (daily) |
+| IT infrastructure | Hardware, Software, Storage, Communications |
+| Complementary assets | Organizational, Managerial, Social |
+| Approaches | Technical, Behavioral → Sociotechnical |
+| Scope of IS | 1950s technical → 60s-70s managerial → 80s-90s core → today digital webs |
+| E-commerce | Online buying/selling |
+| E-business | All processes via Internet tech |
+| Intranet | Private, employees only |
+| Extranet | Intranet + authorized outsiders |
+
+### 🧠 Memory Tricks
+
+- **S-M-F-A-H** → Sales, Manufacturing, Finance, Accounting, HR
+- **P-S-O-P-C** → People, Structure, Operating procedures, Politics, Culture
+- **G-I-T-E** → Globalization, Information economy, Transformation, Emergence of digital firm
+- **Hardware-Software-Storage-Communication** → IT infrastructure
+
+### ⚠️ Commonly Confused
+
+- Data ≠ Information
+- IS literacy ≠ Computer literacy
+- E-commerce ≠ E-business
+- Intranet ≠ Extranet
+- Internet ≠ World Wide Web
+- Flattening ≠ Decentralization
+
+[⬆ Back to Contents](#toc)
+
+---

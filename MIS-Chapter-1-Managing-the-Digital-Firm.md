@@ -589,3 +589,24 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-intranet"></a>
+
+## 5.6 Intranet vs Extranet
+
+**📌 Easy Definition:**
+- **Intranet** = private, secure business network using Internet technology.
+- **Extranet** = intranet extended to **authorized outsiders**.
+
+| Point | Intranet | Extranet |
+|-------|---------|----------|
+| Users | Employees only | Employees + authorized outsiders (suppliers, partners, customers) |
+| Access | Internal | Internal + limited external |
+| Technology | Internet technology | Internet technology |
+| Example | University staff portal | Supplier portal of a company |
+
+> 🎓 **Exam Tip:** Both are **private**, not public. Difference is **who can access**.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -610,3 +610,28 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-6"></a>
+
+# ⚖️ Section 6: Challenges and Impacts of Information Systems
+
+<a id="t-challenges"></a>
+
+## 6.1 Management Challenges
+
+**📌 Easy Definition:** Problems managers face when building and using IS.
+
+**🔑 Key Points:**
+1. Design **competitive and effective** systems
+2. Understand needs of the **global business environment**
+3. Create **information architecture** supporting organization goals
+4. Determine **business value** of IS
+5. Design systems that are **controllable, understandable** and used in a **socially and ethically responsible** way
+
+**💡 Example:** A company builds a great app (challenge 1) but cannot prove it increased profit (challenge 4).
+
+> 🎓 **Exam Tip:** Likhte hole 5ta challenge **numbered list**-e likho.
+
+[⬆ Back to Contents](#toc)
+
+---

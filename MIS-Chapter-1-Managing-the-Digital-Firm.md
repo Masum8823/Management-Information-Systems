@@ -567,3 +567,25 @@ a id="sec-2"></a>
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-ecommerce"></a>
+
+## 5.5 E-Commerce, E-Business and Digital Market
+
+**📌 Easy Definition:**
+- **E-commerce** = buying and selling online.
+- **E-business** = running **all** business processes using Internet technology.
+- **Digital market** = IS that connects buyers and sellers to exchange information, products, services and payments.
+
+| Point | E-Commerce | E-Business |
+|-------|-----------|------------|
+| Meaning | Buying and selling goods/services electronically | Executing **all** business processes using Internet tech |
+| Scope | Narrow (sales side) | Wide (whole firm) |
+| Includes | Online shop, online payment | E-commerce + supply chain, HR, accounting, etc. |
+| Example | Selling shirts on a website | Website + online inventory + online payroll + supplier portal |
+
+> 🎓 **Exam Tip:** **E-commerce is a part of e-business.** E-business is bigger.
+
+[⬆ Back to Contents](#toc)
+
+---

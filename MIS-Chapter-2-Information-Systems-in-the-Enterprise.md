@@ -207,3 +207,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-compare"></a>
+
+## 1.7 Comparison of TPS, MIS, DSS and ESS
+
+| Point | **TPS** | **MIS** | **DSS** | **ESS** |
+|-------|---------|---------|---------|---------|
+| Level | Operational | Management | Management | Strategic |
+| Input | Transactions, events | Summary transaction data, high-volume data, simple models | Low-volume data / massive databases, analytic models, analysis tools | External + internal aggregate data |
+| Processing | Sorting, listing, merging, updating | Routine reports, simple models, low-level analysis | Interactive, simulations, analysis | Graphics, simulations, interactive |
+| Output | Detailed reports, lists, summaries | Summary and exception reports | Special reports, decision analyses, query responses | Projections, query responses |
+| Users | Operations personnel, supervisors | Middle managers | Professionals, staff managers | Senior managers |
+| Example | Payroll | Monthly sales report | Voyage-estimating | CEO dashboard |
+
+> 🎓 **Exam Tip:** Eta **most important table**. Input-Processing-Output-Users 4ta column dhore mukhosto koro.
+
+[⬆ Back to Contents](#toc)
+
+---

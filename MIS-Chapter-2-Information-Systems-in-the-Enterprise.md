@@ -65,3 +65,28 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-1"></a>
+
+# 🏛️ Section 1: Major Types of Systems in Organizations
+
+<a id="t-levels"></a>
+
+## 1.1 Three Levels of Systems (Three Main Categories)
+
+**📌 Easy Definition:** Information systems are divided by the **organizational level** they serve.
+
+**📖 Explanation:** A company has different managers at different levels. Each level needs a different kind of system (Figure 2-1).
+
+**🔑 Key Points:**
+1. **Operational-level systems** – support daily work and transactions
+2. **Management-level systems** – support monitoring, control and decision making
+3. **Strategic-level systems** – support long-term planning
+
+**💡 Example (University):** Admission entry system (operational) → Department result report (management) → 5-year growth plan (strategic).
+
+> 🎓 **Exam Tip:** Levels: **Operational → Management → Strategic**. Ager chapter-er Operational/Middle/Senior managers-er sathe milao.
+
+[⬆ Back to Contents](#toc)
+
+---

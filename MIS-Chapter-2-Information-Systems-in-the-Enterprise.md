@@ -226,3 +226,19 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-inter"></a>
+
+## 1.8 Interrelationships Among Systems
+
+**📌 Easy Definition:** The four systems are **connected**. Data flows from lower systems to higher systems (Figure 2-9).
+
+**📖 Explanation:** TPS is the main **source of data** for MIS, DSS and ESS. MIS and DSS data also goes up to ESS. In turn, higher systems can also feed back into lower ones.
+
+**💡 Example:** Daily sales entries (TPS) → monthly report (MIS) → sales analysis (DSS) → CEO strategy view (ESS).
+
+> 🎓 **Exam Tip:** **TPS is the major producer of data** for other systems.
+
+[⬆ Back to Contents](#toc)
+
+---

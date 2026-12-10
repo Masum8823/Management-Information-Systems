@@ -115,3 +115,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-tps"></a>
+
+## 1.3 Transaction Processing System (TPS)
+
+**📌 Easy Definition:** Basic business system that records and processes **daily transactions** at the **operational level**.
+
+**📖 Explanation:** TPS keeps track of routine events like sales, payments and deliveries. It is the **base** of all other systems (Figure 2-3 payroll TPS, Figure 2-4 typical TPS applications).
+
+**🔑 Key Points:**
+- **Input:** Transactions, events
+- **Processing:** Sorting, listing, merging, updating
+- **Output:** Detailed reports, lists, summaries
+- **Users:** Operations personnel, supervisors
+- Serves **operational level**
+
+**💡 Example:** Payroll system, ATM withdrawal, order entry, bus ticket counter system.
+
+> 🎓 **Exam Tip:** TPS = **detailed** data. Keyword: "basic business systems." Payroll TPS is the standard diagram example.
+
+[⬆ Back to Contents](#toc)
+
+---

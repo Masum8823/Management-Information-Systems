@@ -162,3 +162,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-dss"></a>
+
+## 1.5 Decision-Support System (DSS)
+
+**📌 Easy Definition:** System that helps managers make **non-routine decisions** using data analysis and models.
+
+**📖 Explanation:** DSS is **interactive**. The user can ask "what if" questions and run simulations (Figure 2-7 voyage-estimating DSS).
+
+**🔑 Key Points:**
+- **Input:** Low-volume data or massive databases, analytic models, data analysis tools
+- **Processing:** **Interactive**, simulations, analysis
+- **Output:** Special reports, decision analyses, responses to queries
+- **Users:** Professionals, staff managers
+
+**💡 Example:** Voyage-estimating DSS: a shipping company checks how much a voyage costs and takes how many days if the ship speed or route changes.
+
+> 🎓 **Exam Tip:** DSS = **interactive + analysis**. MIS = **routine reports**. Remember the **voyage-estimating** example.
+
+[⬆ Back to Contents](#toc)
+
+---
+

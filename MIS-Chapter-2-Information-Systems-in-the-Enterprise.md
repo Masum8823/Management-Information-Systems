@@ -90,3 +90,28 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-four-types"></a>
+
+## 1.2 Four Major Types of Systems (Overview)
+
+**📌 Easy Definition:** Four main systems serve the three levels: **TPS, MIS, DSS, ESS**.
+
+**🔑 Key Points:**
+1. **Transaction Processing Systems (TPS)**
+2. **Management Information Systems (MIS)**
+3. **Decision-Support Systems (DSS)**
+4. **Executive-Support Systems (ESS)**
+
+| System | Level Served | Main Users |
+|--------|-------------|------------|
+| **TPS** | Operational | Operations personnel, supervisors |
+| **MIS** | Management | Middle managers |
+| **DSS** | Management | Professionals, staff managers |
+| **ESS** | Strategic | Senior managers |
+
+> 🎓 **Exam Tip:** Memory trick: **T-M-D-E** (bottom to top). **MIS and DSS both** serve the management level.
+
+[⬆ Back to Contents](#toc)
+
+---

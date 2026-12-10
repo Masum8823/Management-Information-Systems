@@ -138,3 +138,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-mis"></a>
+
+## 1.4 Management Information System (MIS)
+
+**📌 Easy Definition:** System that gives **middle managers** routine **summary reports** from TPS data.
+
+**📖 Explanation:** MIS takes data from TPS, summarizes it and shows reports so managers can monitor and control (Figures 2-5, 2-6).
+
+**🔑 Key Points:**
+- **Input:** Summary transaction data, high-volume data, simple models
+- **Processing:** Routine reports, simple models, low-level analysis
+- **Output:** **Summary and exception reports**
+- **Users:** Middle managers
+- Gets data **from TPS**
+
+**💡 Example:** Monthly sales report by region; **exception report** showing only products with stock below minimum.
+
+> 🎓 **Exam Tip:** Don't confuse **summary report** (overall picture) with **exception report** (only problem/unusual items).
+
+[⬆ Back to Contents](#toc)
+
+---

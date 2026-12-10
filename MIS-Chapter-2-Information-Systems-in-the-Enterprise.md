@@ -185,3 +185,25 @@
 
 ---
 
+<a id="t-ess"></a>
+
+## 1.6 Executive-Support System (ESS)
+
+**📌 Easy Definition:** System that gives **senior managers** a communication and computing environment for **strategic decisions**.
+
+**📖 Explanation:** ESS uses both **external** (market, competitors) and **internal** data, shown in simple graphs and summaries (Figure 2-8).
+
+**🔑 Key Points:**
+- **Input:** External and internal **aggregate** data
+- **Processing:** Graphics, simulations, interactive
+- **Output:** **Projections**, responses to queries
+- **Users:** **Senior managers**
+- Serves **strategic level**
+
+**💡 Example:** A CEO's dashboard showing 5-year trends, competitor prices and national economy data.
+
+> 🎓 **Exam Tip:** ESS is the **only** one using a lot of **external data**. Keyword: "strategic level."
+
+[⬆ Back to Contents](#toc)
+
+---

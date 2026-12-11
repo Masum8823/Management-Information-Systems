@@ -259,3 +259,28 @@
 > 🎓 **Exam Tip:** Prottek function-er **3 level example** (Operational, Management, Strategic) ashe. Tables gulo mone rakho.
 
 ---
+
+<a id="t-sales"></a>
+
+## 2.1 Sales and Marketing Systems
+
+**📌 Easy Definition:** Systems that help to **find, attract, sell to and support customers**.
+
+**🔑 Key Points:**
+- Help **identify customers**
+- **Develop** products and services
+- **Promote** products and services
+- **Sell** products and services
+- Provide **ongoing customer support**
+
+| System | Description | Level |
+|--------|-------------|-------|
+| **Order processing** | Enter, process and track orders | Operational |
+| **Pricing analysis** | Determine prices for products and services | Management |
+| **Sales trend forecasting** | Prepare 5-year sales forecasts | Strategic |
+
+**💡 Example:** Daraz order tracking (operational), price discount planning (management), next 5 years sales forecast (strategic).
+
+[⬆ Back to Contents](#toc)
+
+---

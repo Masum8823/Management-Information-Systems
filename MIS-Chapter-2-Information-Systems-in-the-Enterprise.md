@@ -311,3 +311,28 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-finance"></a>
+
+## 2.3 Finance and Accounting Systems
+
+**📌 Easy Definition:** Systems that manage a firm's **money and financial records**.
+
+**🔑 Key Points:**
+- Manage **financial assets**: cash, stocks, bonds etc.
+- Manage **capitalization** of the firm and find new financial assets
+- Maintain and manage **financial records**
+
+| System | Description | Level |
+|--------|-------------|-------|
+| **Accounts receivable** | Track money owed to the firm | Operational |
+| **Budgeting** | Prepare short-term budgets | Management |
+| **Profit planning** | Plan long-term profits | Strategic |
+
+**💡 Example:** Tracking unpaid customer bills (operational), yearly department budget (management), 10-year profit plan (strategic).
+
+> 🎓 **Exam Tip:** **Accounts receivable** = money **others owe us**. Don't mix with accounts payable (money **we owe**).
+
+[⬆ Back to Contents](#toc)
+
+---

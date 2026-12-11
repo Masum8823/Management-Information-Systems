@@ -435,3 +435,24 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-ea"></a>
+
+## 3.3 Enterprise Applications (Overview)
+
+**📌 Easy Definition:** Large systems that **integrate business processes across the whole organization** (and sometimes outside it).
+
+**📖 Explanation:** In the **traditional view** (Figure 2-14), each department has its own separate system, so data is repeated and not shared. Enterprise applications fix this by connecting everything (Figure 2-13 architecture).
+
+**🔑 Key Points – 4 Types:**
+1. **Enterprise Systems** (ERP)
+2. **Supply Chain Management** (SCM) systems
+3. **Customer Relationship Management** (CRM) systems
+4. **Knowledge Management** (KMS) systems
+
+> 🎓 **Exam Tip:** Memory trick: **E-S-C-K** (Enterprise, Supply chain, Customer, Knowledge).
+
+[⬆ Back to Contents](#toc)
+
+---

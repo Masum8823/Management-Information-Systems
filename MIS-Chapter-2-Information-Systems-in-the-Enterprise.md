@@ -284,3 +284,30 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-manufacturing"></a>
+
+## 2.2 Manufacturing and Production Systems
+
+**📌 Easy Definition:** Systems that help to **plan, make and control** products.
+
+**🔑 Key Points:**
+- Planning, development and production of products/services
+- Planning, development and maintenance of **production facilities**
+- **Acquisition, storage and availability** of materials
+- **Scheduling** materials, facilities and labor
+- **Controlling the flow** of production
+
+| System | Description | Level |
+|--------|-------------|-------|
+| **Machine control** | Control actions of machines and equipment | Operational |
+| **Production planning** | Decide when and how many products to produce | Management |
+| **Facilities location** | Decide where to locate new facilities | Strategic |
+
+**💡 Example:** Garment factory: sewing machine control (operational), monthly production plan (management), deciding to open a new factory in a new city (strategic).
+
+> 🎓 **Exam Tip:** **Inventory system** (Figure 2-10) is a common manufacturing example. It tracks stock levels and reorders when stock is low.
+
+[⬆ Back to Contents](#toc)
+
+---

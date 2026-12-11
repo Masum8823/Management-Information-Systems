@@ -360,3 +360,24 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-self-service"></a>
+
+## 2.5 Employee Self-Service Systems (Window on Management)
+
+**📌 Easy Definition:** Online HR systems where **employees handle their own HR tasks** (benefits, records) by themselves.
+
+**📖 Explanation:** Employees update their address, check leave or choose benefits through a web portal. HR staff are free for more important work (Figure 2-11 employee record-keeping system).
+
+**🔑 Key Points:**
+- **Management benefits:** less paperwork, lower HR cost, faster service
+- **Business value:** saves time and money, more accurate records
+- **Issues to address:** Management (rules, training), Organization (changing HR roles), Technology (security, integration with other systems)
+
+**💡 Example:** A company employee logs in to the portal to apply for leave without visiting the HR office.
+
+> 🎓 **Exam Tip:** Answer-e **Management–Organization–Technology (M-O-T)** issues alada kore likhle bhalo number pabe.
+
+[⬆ Back to Contents](#toc)
+
+---

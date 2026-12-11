@@ -413,3 +413,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+<a id="t-cross"></a>
+
+## 3.2 Functional vs Cross-Functional Business Processes
+
+**📌 Easy Definition:**
+- **Functional process** = done inside **one** department.
+- **Cross-functional process** = crosses the boundary of **many** departments.
+
+| Point | Functional Process | Cross-Functional Process |
+|-------|-------------------|--------------------------|
+| Scope | One function | Many functions together |
+| Teams | Same specialty | Employees from different functional specialties |
+| Goal | Finish one department's task | Complete **one full piece of work** |
+| Example | Paying creditors (Accounting) | **Order fulfillment** |
+
+**Order Fulfillment Process (Figure 2-12):** Customer order → Sales checks order → Accounting checks credit/payment → Manufacturing produces or checks stock → Warehouse ships → Accounting sends invoice.
+
+> 🎓 **Exam Tip:** **Order fulfillment** is the standard cross-functional example. Cross-functional processes **transcend boundaries** of sales, marketing, manufacturing and R&D.
+
+[⬆ Back to Contents](#toc)
+
+---

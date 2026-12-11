@@ -381,3 +381,35 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-3"></a>
+
+# 🏭 Section 3: Enterprise Applications
+
+<a id="t-bp"></a>
+
+## 3.1 Business Processes
+
+**📌 Easy Definition:** The **way work is organized, coordinated and focused** to produce a product or service.
+
+**📖 Explanation:** A business process is a set of steps (workflow) that moves **material, information and knowledge** through the firm.
+
+**🔑 Key Points:**
+- Manner in which work is **organized, coordinated and focused**
+- **Concrete workflows** of material, information and knowledge
+- **Unique ways** to coordinate work, information and knowledge
+
+**Examples of Functional Business Processes:**
+
+| Function | Example Processes |
+|----------|-------------------|
+| **Manufacturing & Production** | Assembling product, checking quality, producing bills of materials |
+| **Sales & Marketing** | Identifying customers, creating customer awareness, selling |
+| **Finance & Accounting** | Paying creditors, creating financial statements, managing cash accounts |
+| **Human Resources** | Hiring employees, evaluating performance, enrolling employees in benefit plans |
+
+> 🎓 **Exam Tip:** Business process ≠ Information system. Process = **how work is done**. IS = **tool that supports** it.
+
+[⬆ Back to Contents](#toc)
+
+---

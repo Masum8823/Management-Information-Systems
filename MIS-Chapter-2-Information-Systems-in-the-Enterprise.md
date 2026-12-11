@@ -336,3 +336,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-hr"></a>
+
+## 2.4 Human Resource Systems
+
+**📌 Easy Definition:** Systems that help to **hire, track, train and plan** for employees.
+
+**🔑 Key Points:**
+- **Identify** potential employees
+- Maintain **employee records**
+- Track employee **skills, job performance and training**
+- Support planning for **compensation and career development**
+
+| System | Description | Level |
+|--------|-------------|-------|
+| **Training and development** | Track employee training, skills and performance | Operational |
+| **Compensation analysis** | Monitor wages, salaries, benefits | Management |
+| **Human resources planning** | Plan long-term labor force needs | Strategic |
+
+**💡 Example:** Training record (operational), salary comparison (management), planning how many engineers to hire in 5 years (strategic).
+
+[⬆ Back to Contents](#toc)
+
+---

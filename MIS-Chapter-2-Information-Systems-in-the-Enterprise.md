@@ -242,3 +242,20 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="sec-2"></a>
+
+# 🧩 Section 2: Systems from a Functional Perspective
+
+**📌 Easy Definition:** Another way to group systems is by **business function**.
+
+**🔑 Four Major Functions:**
+1. Sales and Marketing Systems
+2. Manufacturing and Production Systems
+3. Finance and Accounting Systems
+4. Human Resource Systems
+
+> 🎓 **Exam Tip:** Prottek function-er **3 level example** (Operational, Management, Strategic) ashe. Tables gulo mone rakho.
+
+---

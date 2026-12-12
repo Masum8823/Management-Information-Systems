@@ -600,3 +600,15 @@
 
 > 🎓 **Exam Tip:** KMS steps: **A-S-D-A** (Acquire, Store, Distribute, Apply).
 
+### 🔍 Comparison of the Four Enterprise Applications
+
+| Point | **ERP** | **SCM** | **CRM** | **KMS** |
+|-------|---------|---------|---------|---------|
+| Focus | Whole organization's processes | Suppliers and delivery | Customers | Knowledge |
+| Main goal | Integration and coordination | Optimize production and delivery | Satisfaction, retention, profit | Acquire, store, distribute, apply knowledge |
+| Connects with | All departments | Suppliers, distributors | Existing and potential customers | Employees and digital knowledge objects |
+| Example | One database for sales, HR, finance | Supplier stock sharing | Customer interaction tracking | Company knowledge portal |
+
+[⬆ Back to Contents](#toc)
+
+---

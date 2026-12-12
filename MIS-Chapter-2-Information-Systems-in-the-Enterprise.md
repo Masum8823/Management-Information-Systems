@@ -678,3 +678,25 @@
 - **A-S-D-A** → KMS: Acquire, Store, Distribute, Apply
 - **D-M-F-T** → Domestic exporter, Multinational, Franchiser, Transnational
 - **O-M-S** → Operational, Management, Strategic
+
+### 📊 Function × Level Quick Table
+
+| Function | Operational | Management | Strategic |
+|----------|-------------|------------|-----------|
+| **Sales & Marketing** | Order processing | Pricing analysis | Sales trend forecasting |
+| **Manufacturing** | Machine control | Production planning | Facilities location |
+| **Finance & Accounting** | Accounts receivable | Budgeting | Profit planning |
+| **Human Resources** | Training and development | Compensation analysis | HR planning |
+
+### ⚠️ Commonly Confused
+
+- MIS ≠ DSS (MIS = routine reports, DSS = interactive analysis)
+- Summary report ≠ Exception report
+- Functional process ≠ Cross-functional process
+- SCM ≠ CRM (suppliers vs customers)
+- SCM ≠ Collaborative commerce (collaborative commerce is wider)
+- Accounts receivable ≠ Accounts payable
+
+[⬆ Back to Contents](#toc)
+
+---

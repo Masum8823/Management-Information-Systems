@@ -485,3 +485,34 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-scm"></a>
+
+## 3.5 Supply Chain Management (SCM)
+
+**📌 Easy Definition:** Systems that **automate the flow of information between a firm and its suppliers** to improve production and delivery.
+
+**📖 Explanation:** A **supply chain** is a network of organizations and processes that make and distribute a product, from raw materials to the customer (Figure 2-16).
+
+**🔑 Key Terms:**
+- **SCM systems:** Automate information flow between firm and suppliers to optimize production and delivery
+- **Supply Chain Management:** Close linkage of activities in **buying, making and moving** a product
+- **Supply Chain:** Network of organizations and business processes for production and distribution
+
+**How IS helps supply chain participants:**
+- Decide **when and what** to produce, store and move
+- Rapidly **communicate orders**
+- **Track status** of orders
+- Check and monitor **inventory**
+- **Reduce** inventory, transportation and warehousing costs
+- **Track shipments**
+- Plan production based on **actual customer demand**
+- Rapidly communicate **changes in product design**
+
+**💡 Example:** A T-shirt brand sends sales data to its cotton-cloth supplier, so the supplier makes the right amount of cloth at the right time.
+
+> 🎓 **Exam Tip:** SCM main goal = **right product, right place, right time, lower cost**. Keywords: **suppliers, inventory, delivery**.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -516,3 +516,42 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-ccommerce"></a>
+
+## 3.6 Collaborative Commerce
+
+**📌 Easy Definition:** Using digital technology so **many organizations work together** to design, make, move and manage products.
+
+**📖 Explanation:** It goes beyond SCM. Partners **share design, plans and forecasts** (Figure 2-17).
+
+**🔑 Key Points:**
+- Multiple organizations **collaborate** on design, development, building, moving and managing products
+- Increases efficiency by:
+  - Reducing **product design life cycles**
+  - Minimizing **excess inventory**
+  - Forecasting **demand**
+  - Keeping **partners and customers informed**
+
+**Related concepts:**
+
+| Term | Meaning |
+|------|---------|
+| **CPFR** (Collaborative Planning, Forecasting and Replenishment) | Partners together make **demand forecasts**, **production plans**, and coordinate **shipping, warehousing, stocking** |
+| **Private Industrial Networks** | **Web-enabled networks** to coordinate business processes **across organizations** |
+
+**How businesses use collaborative commerce:**
+- Product design and development
+- Service and support
+- Supply chain coordination
+- Logistics
+- Sales support and training
+- Channel management
+
+**💡 Example:** A car company and its parts suppliers share designs online and build a new model together.
+
+> 🎓 **Exam Tip:** **SCM** = information flow with **suppliers**. **Collaborative commerce** = **joint work** by many firms, wider than SCM.
+
+[⬆ Back to Contents](#toc)
+
+---

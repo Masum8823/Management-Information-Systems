@@ -456,3 +456,32 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-erp"></a>
+
+## 3.4 Enterprise Systems (ERP)
+
+**📌 Easy Definition:** **ERP** = **Enterprise Resource Planning**. One single system for the **whole organization** to coordinate and integrate key business processes.
+
+**📖 Explanation:** Instead of separate systems for sales, production, finance and HR, ERP keeps **one common database**. When one department enters data, everyone sees it (Figure 2-15).
+
+**🔑 Key Points:**
+- **Single information system** for organization-wide coordination
+- **Integrates** key business processes
+- **Models and automates** many business processes
+- Removes separate, disconnected systems
+
+**💡 Example:** Customer places an order → stock automatically reduces → accounts automatically create the invoice → production gets a new order. All from one system.
+
+| Point | Traditional Separate Systems | Enterprise System (ERP) |
+|-------|-----------------------------|-------------------------|
+| Data | Separate databases, repeated data | **One central** database |
+| Coordination | Poor between departments | Strong, organization-wide |
+| Information flow | Slow, manual | Fast, automatic |
+| Example | Sales & accounts have their own software | SAP-like integrated system |
+
+> 🎓 **Exam Tip:** ERP full form **Enterprise Resource Planning**. Keywords: **single system, integration, organization-wide**.
+
+[⬆ Back to Contents](#toc)
+
+---

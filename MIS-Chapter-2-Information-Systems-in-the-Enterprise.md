@@ -643,3 +643,38 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="revision"></a>
+
+# 📝 Revision Sheet (Quick Look)
+
+### 🔑 One-Line Keywords
+
+| Topic | Must-Remember |
+|-------|---------------|
+| 3 system levels | Operational, Management, Strategic |
+| 4 system types | TPS, MIS, DSS, ESS |
+| TPS | Daily transactions, operational level, detailed reports |
+| MIS | Middle managers, summary and exception reports |
+| DSS | Interactive, analysis, "what-if", professionals |
+| ESS | Senior managers, external + internal data, projections |
+| Functional systems | Sales & Marketing, Manufacturing & Production, Finance & Accounting, HR |
+| Business process | Workflow of material, information and knowledge |
+| Cross-functional process | Crosses departments, e.g. Order fulfillment |
+| Enterprise applications | ERP, SCM, CRM, KMS |
+| ERP | One system, one database, organization-wide integration |
+| SCM | Information flow between firm and suppliers |
+| Supply chain | Network of organizations for production and distribution |
+| Collaborative commerce | Many firms together design, build, move, manage products |
+| CPFR | Partners jointly forecast, plan, ship, stock |
+| CRM | Track customer interactions, improve satisfaction and retention |
+| KMS | Acquire, Store, Distribute, Apply knowledge |
+| Global forms | Domestic exporter, Multinational, Franchiser, Transnational |
+
+### 🧠 Memory Tricks
+
+- **T-M-D-E** → TPS, MIS, DSS, ESS (bottom to top)
+- **E-S-C-K** → ERP, SCM, CRM, KMS
+- **A-S-D-A** → KMS: Acquire, Store, Distribute, Apply
+- **D-M-F-T** → Domestic exporter, Multinational, Franchiser, Transnational
+- **O-M-S** → Operational, Management, Strategic

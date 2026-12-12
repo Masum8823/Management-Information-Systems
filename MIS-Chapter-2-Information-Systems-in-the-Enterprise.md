@@ -555,3 +555,29 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-crm"></a>
+
+## 3.7 Customer Relationship Management (CRM)
+
+**📌 Easy Definition:** Managing **all the ways a firm deals with its existing and potential customers**.
+
+**📖 Explanation:** CRM is **both a business and a technology discipline**. It uses IS to coordinate customer contact in **sales, marketing and service** (Figure 2-18).
+
+**🔑 Key Points:**
+- Manages dealings with **existing and potential** customers
+- **Business + technology** discipline
+- **Tracks all customer interactions**
+- **Analyzes data** to improve:
+  - Revenue
+  - Profitability
+  - Customer satisfaction
+  - Customer retention
+
+**💡 Example:** A telecom company records every customer call and purchase. It then offers a special package to customers who may leave.
+
+> 🎓 **Exam Tip:** CRM main goals = **satisfaction + retention + profit**. It focuses on **customers**, SCM focuses on **suppliers**.
+
+[⬆ Back to Contents](#toc)
+
+---

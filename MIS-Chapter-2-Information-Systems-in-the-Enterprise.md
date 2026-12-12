@@ -581,3 +581,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-kms"></a>
+
+## 3.8 Knowledge Management Systems (KMS)
+
+**📌 Easy Definition:** Systems that **collect, store and share knowledge and experience** of a firm to support business processes and decisions.
+
+**📖 Explanation:** Employee knowledge is valuable. KMS **manages and distributes documents and other digital knowledge objects**, so that others can reuse it.
+
+**🔑 Key Points – Role of KMS (4 steps):**
+1. **Acquire** knowledge
+2. **Store** knowledge
+3. **Distribute** knowledge
+4. **Apply** knowledge
+
+**💡 Example:** A software company keeps old project reports, code solutions and best practices in a shared portal, so new team members learn quickly.
+
+> 🎓 **Exam Tip:** KMS steps: **A-S-D-A** (Acquire, Store, Distribute, Apply).
+

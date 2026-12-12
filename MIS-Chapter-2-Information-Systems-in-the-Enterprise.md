@@ -700,3 +700,43 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="questions"></a>
+
+# ❓ Important Questions
+
+### 📗 Short Questions
+
+1. What are the three levels of information systems?
+2. Define TPS. Give two examples.
+3. What is an exception report?
+4. What is a DSS? Give an example.
+5. Who are the users of ESS?
+6. What is a business process? Give an example.
+7. What is a cross-functional business process?
+8. What is ERP?
+9. What is a supply chain?
+10. What is CPFR?
+11. What is CRM?
+12. What are the four forms of international business organization?
+
+### 📘 Broad Questions
+
+1. Describe the **four major types** of information systems with input, processing, output and users.
+2. Differentiate between **TPS, MIS, DSS and ESS** in a table.
+3. Explain the **interrelationship** among the four types of systems with a diagram.
+4. Explain how IS supports the **four major business functions**, with examples at each level.
+5. What are **business processes**? Why do firms need to **integrate** them?
+6. What are **enterprise applications**? Explain their role and benefits.
+7. Explain **Enterprise Systems (ERP)** and how they differ from the traditional view of systems.
+8. Describe **Supply Chain Management** and how IS helps supply chain participants.
+9. What is **collaborative commerce**? Explain how businesses engage in it.
+10. Explain **CRM** and **KMS** with their goals and importance.
+11. Discuss the **management challenges** of IS in the enterprise (integration and enlarging scope).
+12. Explain the **four forms of global business organization**.
+
+[⬆ Back to Top](#top)
+
+---
+
+<p align="center"><b>✨ End of Chapter 2 — Best of luck for your exam! ✨</b></p>

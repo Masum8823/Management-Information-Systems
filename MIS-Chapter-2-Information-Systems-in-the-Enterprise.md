@@ -612,3 +612,34 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-4"></a>
+
+# 🌐 Section 4: International Information Systems
+
+<a id="t-global"></a>
+
+## 4.1 Four Forms of Global Business Organization
+
+**📌 Easy Definition:** There are **four main ways** to organize a business internationally.
+
+**🔑 Four Types:**
+1. **Domestic exporter**
+2. **Multinational**
+3. **Franchiser**
+4. **Transnational**
+
+| Type | Easy Meaning | Example |
+|------|-------------|---------|
+| **Domestic exporter** | Main work and control stay in the **home country**. Products are exported abroad. | Bangladeshi garment maker exporting to Europe |
+| **Multinational** | **Production and operations in many countries**, but financial control stays at the home office. | Coca-Cola, Unilever |
+| **Franchiser** | Product is made in the home country, but **foreign franchisees make and sell using the brand**. Some core processes are centralized. | KFC, McDonald's |
+| **Transnational** | **No single national headquarters**. Management and operations are spread across the world. | Nestlé |
+
+> 📌 **Note:** Slides-e shudhu 4ta name deya ache (Figure 2-19: Global business organization and systems configurations). Definition gulo textbook-er standard bujhano, exam-e book check kore nio.
+
+> 🎓 **Exam Tip:** Four names mone rakho: **D-M-F-T**. Questions-e "Name four forms" ashle shudhu name likhlei hoy.
+
+[⬆ Back to Contents](#toc)
+
+---

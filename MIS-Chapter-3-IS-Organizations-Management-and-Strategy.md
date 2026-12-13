@@ -51,3 +51,26 @@
 7. [❓ Important Questions](#questions)
 
 ---
+
+<a id="sec-0"></a>
+
+## 🎯 Chapter Objectives & Management Challenges
+
+### Objectives (Ei chapter theke ki shikhbo)
+
+1. What managers must know about **organizations** to build and use IS successfully.
+2. What **impact** IS has on organizations.
+3. How IS supports the **activities of managers**.
+4. How businesses use IS for **competitive advantage**.
+5. Why it is so **difficult** to build successful IS, including systems for competitive advantage.
+
+### Management Challenges (2 Challenges)
+
+| # | Challenge | Meaning |
+|---|-----------|---------|
+| 1 | **Sustainability of competitive advantages** | An advantage gained from IS can be **copied by competitors**, so it may not last long. |
+| 2 | **Fitting technology to the organization (or vice versa)** | Technology and organization must **adjust to each other**. |
+
+[⬆ Back to Contents](#toc)
+
+---

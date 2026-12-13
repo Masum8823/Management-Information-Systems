@@ -141,3 +141,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-types"></a>
+
+## 1.4 Organizational Types
+
+**📌 Easy Definition:** Organizations are different in structure and size. Five types are listed.
+
+| Type | Example (from slides) | Easy Idea |
+|------|----------------------|-----------|
+| **Entrepreneurial** | **Start-up business** | Small, one boss controls everything |
+| **Machine bureaucracy** | **Midsize manufacturing firm** | Rules, standard work, many procedures |
+| **Divisionalized bureaucracy** | **Fortune 500 firms** | Big firm divided into divisions |
+| **Professional bureaucracy** | **Law firms, hospitals, school systems** | Run by skilled professionals |
+| **Adhocracy** | **Consulting firm** | Temporary expert teams for projects |
+
+> 🎓 **Exam Tip:** Type + example jora mukhosto koro. Memory: **E-M-D-P-A**.
+
+[⬆ Back to Contents](#toc)
+
+---

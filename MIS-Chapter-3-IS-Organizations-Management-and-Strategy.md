@@ -94,3 +94,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-org-def"></a>
+
+## 1.2 What Is an Organization?
+
+**📌 Easy Definition:** A group of people working together in a structured way to reach goals. It has **two definitions**.
+
+| Point | Technical Definition | Behavioral Definition |
+|-------|---------------------|----------------------|
+| Meaning | A **stable, formal social structure** that takes **resources from the environment** and **processes them to produce outputs** | A **collection of rights, privileges, obligations and responsibilities**, delicately balanced over time through **conflict and conflict resolution** |
+| Focus | Inputs → Process → Outputs | People, power and relationships |
+| View | Like a machine (Figure 3-2 microeconomic) | Like a living group of people (Figure 3-3) |
+| Example | Factory takes raw cotton and produces cloth | Employees and managers negotiating work rules |
+
+> 🎓 **Exam Tip:** Technical = **resources → outputs**. Behavioral = **rights, obligations, conflict**. Both keywords must be written.
+
+[⬆ Back to Contents](#toc)
+
+---

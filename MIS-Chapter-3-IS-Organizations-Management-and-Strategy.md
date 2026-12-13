@@ -113,3 +113,31 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-common"></a>
+
+## 1.3 Common Features of Organizations
+
+**📌 Easy Definition:** Features found in **almost all** organizations.
+
+**🔑 Structural Characteristics (Bureaucracy features):**
+- **Clear division of labor** (each person has a specific job)
+- **Hierarchy** (levels of authority)
+- **Explicit rules and procedures**
+- **Impartial judgments** (no favoritism)
+- **Technical qualifications** for positions
+- **Maximum organizational efficiency**
+
+**🔑 Additional Features:**
+
+| Feature | Meaning | Example |
+|---------|---------|---------|
+| **Standard Operating Procedures (SOPs)** | Precise procedures to cope with **all expected situations** | University exam rules for cheating cases |
+| **Organizational Politics** | **Struggle** to resolve **different viewpoints** inside the organization | Two departments fighting for budget |
+| **Organizational Culture** | **Fundamental assumptions** about what products the organization should produce (and how it works) | "Customer first" culture |
+
+> 🎓 **Exam Tip:** Structural characteristics 6ta: **Division of labor, Hierarchy, Rules, Impartial judgments, Technical qualifications, Efficiency**. SOPs ar Politics ar Culture alada.
+
+[⬆ Back to Contents](#toc)
+
+---

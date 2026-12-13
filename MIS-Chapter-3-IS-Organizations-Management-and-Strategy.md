@@ -74,3 +74,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-1"></a>
+
+# 🏢 Section 1: Organizations and Information Systems
+
+<a id="t-twoway"></a>
+
+## 1.1 Two-Way Relationship Between Organizations and IT
+
+**📌 Easy Definition:** Organizations **affect** IS, and IS also **affects** organizations (Figure 3-1).
+
+**📖 Explanation:** The organization's structure, culture, politics and decisions shape the IS it builds. Then the new IS changes how the organization works.
+
+**💡 Example:** A bank wants faster service → builds mobile app → customers use less branch → bank closes some branches.
+
+> 🎓 **Exam Tip:** It is a **reciprocal (two-way)** relationship. Chapter 1-er "interdependence" er sathe link kore likho.
+
+[⬆ Back to Contents](#toc)
+
+---

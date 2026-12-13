@@ -177,3 +177,29 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-unique"></a>
+
+## 1.6 Unique Features of Organizations
+
+**📌 Easy Definition:** Even if organizations share common features, each one is **different** in these ways.
+
+**🔑 All organizations have different:**
+- **Organizational type**
+- **Environments**
+- **Goals**
+- **Power**
+- **Constituencies** (groups affected by the organization)
+- **Function**
+- **Leadership**
+- **Tasks**
+- **Technology**
+- **Business processes**
+
+**💡 Example:** A hospital and a garment factory both have rules and hierarchy, but their goals, tasks and technology are completely different.
+
+> 🎓 **Exam Tip:** Because of this, **one IS does not fit all** organizations. IS must be **customized**.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -161,3 +161,19 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-env"></a>
+
+## 1.5 Environments and Organizations
+
+**📌 Easy Definition:** The **environment** (outside world) and the organization **influence each other** (Figure 3-4).
+
+**📖 Explanation:** Organization takes resources and information from the environment. The organization can also change the environment, for example by launching a new product.
+
+**💡 Example:** Mobile banking in Bangladesh changed customer habits (environment), then banks changed their own services in response.
+
+> 🎓 **Exam Tip:** Keyword: **reciprocal relationship**. Organizations are **open systems**.
+
+[⬆ Back to Contents](#toc)
+
+---

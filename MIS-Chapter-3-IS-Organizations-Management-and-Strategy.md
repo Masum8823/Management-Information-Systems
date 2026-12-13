@@ -1,0 +1,53 @@
+<a id="top"></a>
+
+# 📙 MIS – Chapter 3: Information Systems, Organizations, Management, and Strategy
+
+> **Course:** Management Information Systems (MIS)
+> **Book:** Essentials of Management Information Systems, 6e (Prentice Hall)
+
+---
+
+<a id="toc"></a>
+
+## 📑 Table of Contents
+
+1. [Chapter Objectives & Management Challenges](#sec-0)
+2. [Section 1: Organizations and Information Systems](#sec-1)
+   - [1.1 Two-Way Relationship](#t-twoway)
+   - [1.2 What Is an Organization?](#t-org-def)
+   - [1.3 Common Features of Organizations](#t-common)
+   - [1.4 Organizational Types](#t-types)
+   - [1.5 Environments and Organizations](#t-env)
+   - [1.6 Unique Features of Organizations](#t-unique)
+3. [Section 2: The Changing Role of Information Systems](#sec-2)
+   - [2.1 Information Services Department](#t-isdept)
+   - [2.2 Economic Theories (Transaction Cost & Agency Theory)](#t-economic)
+   - [2.3 Behavioral Theories](#t-behavioral)
+   - [2.4 The Internet and Organizations](#t-internet)
+4. [Section 3: Managers, Decision Making, and IS](#sec-3)
+   - [3.1 Classical Model: 5 Functions of Managers](#t-classical)
+   - [3.2 Behavioral Models: 5 Attributes of Managers](#t-attr)
+   - [3.3 Managerial Role Categories (Mintzberg)](#t-roles)
+   - [3.4 Levels of Decision Making](#t-levels)
+   - [3.5 Structured vs Unstructured Decisions](#t-struct)
+   - [3.6 Stages of Decision Making](#t-stages)
+   - [3.7 Models of Decision Making](#t-models)
+   - [3.8 Implications for Designing IS](#t-implications)
+5. [Section 4: Information Systems and Business Strategy](#sec-4)
+   - [4.1 Strategic Information System](#t-sis)
+   - [4.2 Three Business Competitive Strategies](#t-strategies)
+   - [4.3 Value Chain Model](#t-vc)
+   - [4.4 Value Web](#t-vw)
+   - [4.5 Product Differentiation](#t-diff)
+   - [4.6 Focused Differentiation](#t-focused)
+   - [4.7 Efficient Customer Response Systems](#t-ecr)
+   - [4.8 Switching Costs](#t-switching)
+   - [4.9 Firm-Level Strategy](#t-firm)
+   - [4.10 Industry-Level Strategy](#t-industry)
+   - [4.11 Porter's Competitive Forces Model](#t-porter)
+   - [4.12 Impact of Internet on Competitive Forces](#t-net-forces)
+   - [4.13 Management Issues: Strategic Transitions](#t-transitions)
+6. [📝 Revision Sheet](#revision)
+7. [❓ Important Questions](#questions)
+
+---

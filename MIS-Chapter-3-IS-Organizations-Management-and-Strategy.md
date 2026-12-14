@@ -263,3 +263,24 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-behavioral"></a>
+
+## 2.3 Behavioral Theories
+
+**📌 Easy Definition:** Behavioral theories explain IS impact in terms of **people and power**.
+
+**🔑 Key Points:**
+- IT could change the **hierarchy of decision making** by **lowering the cost of information acquisition and distribution**
+- Organization shape could **"flatten"** as decision making becomes **more decentralized**
+- Growth of **"virtual organizations"**
+- IS is seen as an **outcome of political competition** between subgroups
+- **Organizational resistance:** people resist change, so technology and organization **adjust to each other** (Figure 3-8)
+
+**💡 Example:** A new attendance software is resisted by some staff because they fear being monitored.
+
+> 🎓 **Exam Tip:** Mone rakho: **Flattening, Decentralization, Virtual organizations, Politics, Resistance**.
+
+[⬆ Back to Contents](#toc)
+
+---

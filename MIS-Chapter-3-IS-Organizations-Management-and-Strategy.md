@@ -250,3 +250,16 @@
 - **IT reduces agency costs** because managers can **oversee more employees** easily.
 
 **💡 Example:** One manager monitors 50 employees using a software dashboard.
+
+
+| Point | Transaction Cost Theory | Agency Theory |
+|-------|------------------------|---------------|
+| Main idea | Cost of **market participation** | Cost of **supervising employees** |
+| Effect of IT | Lowers market transaction cost | Lowers agency and coordination cost |
+| Result | Firm can rely more on outside market | Firm can grow without hiring many managers |
+
+> 🎓 **Exam Tip:** **Transaction cost = market cost**. **Agency cost = employee supervision cost**. Dui ta alada!
+
+[⬆ Back to Contents](#toc)
+
+---

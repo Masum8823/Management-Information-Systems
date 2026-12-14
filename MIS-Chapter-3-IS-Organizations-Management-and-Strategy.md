@@ -203,3 +203,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="sec-2"></a>
+
+# 🔄 Section 2: The Changing Role of Information Systems in Organizations
+
+<a id="t-isdept"></a>
+
+## 2.1 Information Services Department
+
+**📌 Easy Definition:** The department that builds, manages and supports an organization's IT (Figure 3-5: IT services).
+
+| Point | Past | Today |
+|-------|------|-------|
+| Staff | Mostly **programmers** | Growing number of **specialists** |
+| Work | Built **own software**, managed **own computing facilities** | Acts as a **powerful change agent** |
+| Role | Technical support | Strategic partner |
+
+> 🎓 **Exam Tip:** Keyword: **"change agent."**
+
+[⬆ Back to Contents](#toc)
+
+---

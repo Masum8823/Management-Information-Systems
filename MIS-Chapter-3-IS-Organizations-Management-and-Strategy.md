@@ -226,3 +226,19 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-economic"></a>
+
+## 2.2 Economic Theories (How IS Affects Organizations)
+
+**📌 Easy Definition:** Economic theories explain IS impact in terms of **cost and money**.
+
+**🔑 Key Points:**
+- IS technology is a **factor of production**, which can be **freely substituted for capital and labor**.
+
+### 🔸 Transaction Cost Theory (Figure 3-6)
+
+- **Definition:** IT can **lower the cost of market participation** (cost of finding suppliers, negotiating, buying).
+- **Result:** Firms can use outside suppliers more, so firms need **fewer employees**.
+
+**💡 Example:** Instead of making all parts itself, a company finds suppliers online at low cost.

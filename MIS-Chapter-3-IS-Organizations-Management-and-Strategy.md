@@ -301,3 +301,28 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-3"></a>
+
+# 👔 Section 3: Managers, Decision Making, and Information Systems
+
+<a id="t-classical"></a>
+
+## 3.1 Classical Model: Five Functions of Managers
+
+**📌 Easy Definition:** The traditional view of what managers do.
+
+**🔑 Five Functions:**
+1. **Planning**
+2. **Organizing**
+3. **Coordinating**
+4. **Deciding**
+5. **Controlling**
+
+**💡 Example (Class Representative):** Plans class event → organizes groups → coordinates teachers and students → decides date → controls the budget.
+
+> 🎓 **Exam Tip:** Memory: **P-O-C-D-C**. Classical model describes what managers **should** do, not what they **actually** do.
+
+[⬆ Back to Contents](#toc)
+
+---

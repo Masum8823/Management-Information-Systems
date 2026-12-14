@@ -326,3 +326,28 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-attr"></a>
+
+## 3.2 Behavioral Models: Five Attributes of Managers
+
+**📌 Easy Definition:** Real-life observation of how managers **actually** work.
+
+**🔑 Five Attributes:**
+1. Perform much work at a **non-stop pace**
+2. **Fragmented** activities (many short tasks)
+3. Prefer **speculation, hearsay, current and ad-hoc information**
+4. Prefer **oral communication** (talking, meetings, calls)
+5. Maintain a **diverse web of contacts** as an **informal information system**
+
+> 🎓 **Exam Tip:** **Classical** = ideal. **Behavioral** = real.
+
+| Point | Classical Model | Behavioral Model |
+|-------|----------------|------------------|
+| View | What managers should do | What managers actually do |
+| Key idea | 5 functions: Planning, Organizing, Coordinating, Deciding, Controlling | 5 attributes: non-stop, fragmented, hearsay, oral, informal contacts |
+| Nature | Orderly, planned | Busy, scattered |
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -351,3 +351,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-roles"></a>
+
+## 3.3 Managerial Role Categories
+
+**📌 Easy Definition:** The 10 roles managers play, grouped in 3 categories.
+
+| Category | Roles | Easy Meaning |
+|----------|-------|--------------|
+| **Interpersonal** | Figurehead, Leader, Liaison | Dealing with **people** |
+| **Informational** | Nerve center, Disseminator, Spokesperson | Handling **information** |
+| **Decisional** | Entrepreneur, Disturbance handler, Resource allocator, Negotiator | Making **decisions** |
+
+**💡 Example:** A department head attends a ceremony (figurehead), shares news with staff (disseminator), and solves a staff conflict (disturbance handler).
+
+> 🎓 **Exam Tip:** **3 categories, 10 roles** (3 + 3 + 4). Informational roles are where IS helps the most.
+
+[⬆ Back to Contents](#toc)
+
+---

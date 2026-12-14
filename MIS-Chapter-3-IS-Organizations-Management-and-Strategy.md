@@ -284,3 +284,20 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-internet"></a>
+
+## 2.4 The Internet and Organizations
+
+**🔑 Key Points:**
+- Internet can **dramatically reduce transaction and agency costs**
+- Businesses are **rebuilding key business processes** using Internet technology
+- Internet technology is becoming a **key component of IT infrastructure**
+
+**💡 Example:** Online supplier portals, online HR systems, e-commerce.
+
+> 🎓 **Exam Tip:** Internet = **lower transaction + agency costs**.
+
+[⬆ Back to Contents](#toc)
+
+---

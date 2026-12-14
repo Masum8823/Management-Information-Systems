@@ -242,3 +242,11 @@
 - **Result:** Firms can use outside suppliers more, so firms need **fewer employees**.
 
 **💡 Example:** Instead of making all parts itself, a company finds suppliers online at low cost.
+
+### 🔸 Agency Theory (Figure 3-7)
+
+- **Agents (employees)** need **supervision** by owners.
+- As the firm grows, **agency and coordination costs rise**.
+- **IT reduces agency costs** because managers can **oversee more employees** easily.
+
+**💡 Example:** One manager monitors 50 employees using a software dashboard.

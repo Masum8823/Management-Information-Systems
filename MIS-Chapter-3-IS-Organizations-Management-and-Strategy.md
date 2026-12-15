@@ -411,3 +411,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-stages"></a>
+
+## 3.6 Stages of Decision Making
+
+**📌 Easy Definition:** The four steps managers follow to make a decision (Figure 3-10).
+
+| Stage | Meaning | Example |
+|-------|---------|---------|
+| **1. Intelligence** | **Collect information**, identify the problem | Sales are falling, find out why |
+| **2. Design** | **Conceive alternative solutions** | Discount, new ad, new product |
+| **3. Choice** | **Select** among the alternatives | Choose the discount |
+| **4. Implementation** | **Put decision into effect**, report progress | Run the discount, track sales |
+
+> 🎓 **Exam Tip:** Memory: **I-D-C-I** (Intelligence, Design, Choice, Implementation).
+
+[⬆ Back to Contents](#toc)
+
+---

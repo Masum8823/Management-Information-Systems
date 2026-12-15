@@ -489,3 +489,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-4"></a>
+
+# ♟️ Section 4: Information Systems and Business Strategy
+
+<a id="t-sis"></a>
+
+## 4.1 Strategic Information System
+
+**📌 Easy Definition:** A computer system at **any level** of an organization that **changes goals, operations, products, services or environmental relationships** and **helps gain competitive advantage**.
+
+**🔑 Key Points:**
+- Can be at **any level** of the organization
+- **Changes** goals, operations, products, services or relations with the environment
+- Gives **competitive advantage**
+
+**💡 Example:** ATM network, Amazon's online ordering system, bKash mobile money.
+
+> 🎓 **Exam Tip:** Strategic IS ≠ ESS. Strategic IS can be at **any level**, not only strategic level.
+
+[⬆ Back to Contents](#toc)
+
+---

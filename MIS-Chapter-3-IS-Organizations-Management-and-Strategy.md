@@ -371,3 +371,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-levels"></a>
+
+## 3.4 Levels of Decision Making
+
+**📌 Easy Definition:** Decisions are classified by **organizational level** (Figure 3-9).
+
+| Level | What it decides | Example |
+|-------|----------------|---------|
+| **Strategic** | Long-term **objectives, resources, policies** | Opening a new branch abroad |
+| **Management control** | Monitors **effective use of resources** and **performance** | Checking if the department is within budget |
+| **Operational control** | **How to perform tasks** and ways to **distribute information** | Scheduling today's delivery |
+
+> 🎓 **Exam Tip:** Link it with ESS (strategic), MIS/DSS (management), TPS (operational) from Chapter 2.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -512,3 +512,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-strategies"></a>
+
+## 4.2 Three Business Competitive Strategies
+
+**📌 Easy Definition:** Three main ways a business can compete (Figure 3-14: business-level strategy).
+
+| # | Strategy | Meaning | Example |
+|---|----------|---------|---------|
+| 1 | **Low-cost producer** | Sell at the **lowest price** | Wholesale-type store |
+| 2 | **Differentiate product or service** | Make it **unique** | Apple products |
+| 3 | **Change scope of competition** | **Enlarge or narrow the market** | Selling globally online |
+
+> 🎓 **Exam Tip:** Memory: **Cost – Differentiate – Scope**.
+
+[⬆ Back to Contents](#toc)
+
+---

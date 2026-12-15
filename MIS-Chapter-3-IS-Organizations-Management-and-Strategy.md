@@ -430,3 +430,35 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-models"></a>
+
+## 3.7 Models of Decision Making
+
+**📌 Easy Definition:** Different theories explain **how** people actually make decisions.
+
+### 🔸 Rational Model
+- People make **consistent, rational** decisions.
+- They **rank all alternatives** and select the one that best serves their goal.
+- **Critics:** People can't rank all possible alternatives, they tend to pick the **first viable alternative**.
+- **Built-in biases** and **frame of reference** distort decision making.
+
+### 🔸 Cognitive Style
+- Describes **personality dispositions** toward decision making.
+- **Systematic** decision makers: follow a step-by-step method.
+- **Intuitive** decision makers: trust gut feeling, use many approaches.
+
+### 🔸 Organizational Models
+
+| Model | Easy Meaning |
+|-------|-------------|
+| **Bureaucratic** | Decisions follow **rules and SOPs** |
+| **Political** | Decisions result from **power struggle** between groups |
+| **"Garbage can"** | Decisions happen **randomly**, when problems, solutions and people just come together |
+
+> 🎓 **Exam Tip:** Rational model's weakness = **first viable alternative** + **bias**. Cognitive style = **Systematic vs Intuitive**.
+
+[⬆ Back to Contents](#toc)
+
+---

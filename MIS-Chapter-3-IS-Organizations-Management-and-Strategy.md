@@ -530,3 +530,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-vc"></a>
+
+## 4.3 Value Chain Model
+
+**📌 Easy Definition:** Sees a firm as a **chain of activities**, where each activity **adds value** to the product or service.
+
+**🔑 Key Points:**
+- Firm is a **series or "chain" of activities** adding a **margin of value**
+- Shows **where competitive strategies are best applied**
+- Has **primary activities** and **support activities**
+- Firm's value chain is **linked** to the value chains of **partners** (Figure 3-11: firm vs industry value chain)
+
+**💡 Example:** Garment firm: buying cotton → stitching → quality check → packing → delivery. Each step adds value.
+
+> 🎓 **Exam Tip:** Value chain = **activities that add value**. Use IS to improve activities where **strategy matters most**.
+
+[⬆ Back to Contents](#toc)
+
+---

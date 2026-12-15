@@ -389,3 +389,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-struct"></a>
+
+## 3.5 Structured vs Unstructured Decisions
+
+**📌 Easy Definition:**
+- **Structured** = routine decisions with a **fixed procedure**.
+- **Unstructured** = new, non-routine decisions needing **judgment**.
+
+| Point | Structured | Unstructured |
+|-------|-----------|--------------|
+| Nature | **Repetitive, routine** | **Non-routine** |
+| Procedure | **Definite procedure** exists | **No agreed-upon procedure** |
+| Needs | Rules and calculation | Judgment, evaluation and insights into problem definition |
+| Level | Mostly operational | Mostly strategic |
+| Example | Reordering stock when below minimum | Deciding to enter a new market |
+
+> 🎓 **Exam Tip:** Strategic level = mostly **unstructured**. Operational level = mostly **structured**.
+
+[⬆ Back to Contents](#toc)
+
+---

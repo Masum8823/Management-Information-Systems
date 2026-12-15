@@ -462,3 +462,30 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-implications"></a>
+
+## 3.8 Implications for the Design and Understanding of IS
+
+**📌 Easy Definition:** What managers should **think about when planning new systems**.
+
+**🔑 Organizational Factors in Planning New Systems:**
+- Organization's **environment**
+- **Structure** of organization
+- Organization's **culture and politics**
+- **Type** of organization and **leadership style**
+- **Principal interest groups** and **attitudes of workers**
+- **Kinds of tasks, decisions and processes** the system will assist
+
+**🔑 Optimal Information Systems should be:**
+- **Flexible**, giving many options to handle and evaluate data
+- Supporting **a variety of styles, skills and knowledge**, and keeping track of many alternatives
+- **Sensitive to the organization's bureaucratic and political requirements**
+
+**💡 Example:** A university result system must work with the exam office's rules (bureaucratic) and also be accepted by teachers (political).
+
+> 🎓 **Exam Tip:** Systems that ignore culture and politics **often fail**.
+
+[⬆ Back to Contents](#toc)
+
+---

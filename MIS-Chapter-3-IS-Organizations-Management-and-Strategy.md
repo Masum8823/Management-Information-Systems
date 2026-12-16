@@ -550,3 +550,29 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-vw"></a>
+
+## 4.4 Value Web
+
+**📌 Easy Definition:** A value chain **extended by Internet technology** to connect **all suppliers, partners and customers**.
+
+**🔑 Key Points:**
+- Collection of **independent firms** using IT to **coordinate value chains** and produce a product/service together
+- **More customer-driven**, **less linear** than value chain
+- **Flexible and adaptive** to changes in supply and demand (Figure 3-12)
+
+| Point | Value Chain | Value Web |
+|-------|------------|-----------|
+| Shape | **Linear**, step by step | **Network**, non-linear |
+| Driver | Firm-driven | **Customer-driven** |
+| Scope | One firm (linked with partners) | Many independent firms together |
+| Flexibility | Less | **High**, adapts to demand and supply |
+| Technology | IS | **Internet technology** |
+
+> 🎓 **Exam Tip:** Value web = **Internet + network + customer-driven**.
+
+[⬆ Back to Contents](#toc)
+
+---

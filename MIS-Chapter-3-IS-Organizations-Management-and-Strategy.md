@@ -790,3 +790,11 @@
 | Network economics | Adding user costs little, gains a lot |
 | Porter's 5 forces | Competitors, New entrants, Substitutes, Customers, Suppliers |
 | Strategic transition | Move between sociotechnical levels |
+
+### 🧠 Memory Tricks
+
+- **P-O-C-D-C** → Planning, Organizing, Coordinating, Deciding, Controlling
+- **I-D-C-I** → Intelligence, Design, Choice, Implementation
+- **E-M-D-P-A** → Entrepreneurial, Machine, Divisionalized, Professional, Adhocracy
+- **I-I-D** → Interpersonal, Informational, Decisional
+- **S-S-O** → Strategic, (Management) control, Operational control levels

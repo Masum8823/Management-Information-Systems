@@ -758,3 +758,35 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="revision"></a>
+
+# 📝 Revision Sheet (Quick Look)
+
+### 🔑 One-Line Keywords
+
+| Topic | Must-Remember |
+|-------|---------------|
+| Organization (Technical) | Stable formal social structure, resources → outputs |
+| Organization (Behavioral) | Rights, privileges, obligations, responsibilities, balanced through conflict |
+| Common features | Division of labor, hierarchy, rules, impartial judgments, technical qualifications, efficiency |
+| SOPs | Precise procedures for all expected situations |
+| Org types | Entrepreneurial, Machine bureaucracy, Divisionalized bureaucracy, Professional bureaucracy, Adhocracy |
+| Transaction cost theory | IT lowers market participation cost |
+| Agency theory | IT lowers supervision cost |
+| Behavioral theories | Flattening, decentralization, virtual organizations, politics |
+| Classical model | Planning, Organizing, Coordinating, Deciding, Controlling |
+| Manager roles | Interpersonal, Informational, Decisional |
+| Decision levels | Strategic, Management control, Operational control |
+| Decision types | Structured (routine), Unstructured (non-routine) |
+| Decision stages | Intelligence, Design, Choice, Implementation |
+| Cognitive style | Systematic vs Intuitive |
+| Org models | Bureaucratic, Political, Garbage can |
+| Strategic IS | Changes goals/operations, gives competitive advantage |
+| Strategies | Low-cost, Differentiation, Scope change |
+| Value chain | Chain of activities adding value |
+| Value web | Internet-based, customer-driven network |
+| Switching costs | Cost of changing to competitor; IS raises it |
+| Network economics | Adding user costs little, gains a lot |
+| Porter's 5 forces | Competitors, New entrants, Substitutes, Customers, Suppliers |
+| Strategic transition | Move between sociotechnical levels |

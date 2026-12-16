@@ -671,3 +671,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-industry"></a>
+
+## 4.10 Industry-Level Strategy and Information Technology
+
+**📌 Easy Definition:** How **groups of firms in the same industry** use IT together.
+
+**🔑 Industry-Level Strategies:**
+- **Information partnerships**
+- **Competitive forces model**, e.g., developing **industry standards**
+- **Network economics:** cost of adding a **new participant is negligible**, but it adds **great marginal gain**
+
+**💡 Example:** Many banks share one ATM network. Adding one more bank costs little but makes the network more valuable for all.
+
+> 🎓 **Exam Tip:** Network economics = **small cost, big gain**.
+
+[⬆ Back to Contents](#toc)
+
+---

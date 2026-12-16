@@ -63,3 +63,31 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-1"></a>
+
+# 🌐 Section 1: Electronic Business, Electronic Commerce and the Emerging Digital Firm
+
+<a id="t-internet"></a>
+
+## 1.1 Internet Technology and the Digital Firm
+
+**📌 Easy Definition:** The Internet is becoming the **main infrastructure** for modern business.
+
+**📖 Explanation:** It is a universal, easy technology that every company can use, so it makes doing business cheaper and faster.
+
+**🔑 Key Points:**
+- Rapidly becoming the **infrastructure of choice**
+- **Universal, easy-to-use** set of technologies and standards
+- Web sites available **24/7**
+- **Extended distribution channels**
+- **Reduced transaction costs**
+- **Reduced network and coordination costs**
+
+**💡 Example:** An online shop never closes, sells to the whole country, and needs no physical showroom in every city.
+
+> 🎓 **Exam Tip:** Mone rakho: **24/7, extended channels, lower transaction cost, lower coordination cost**.
+
+[⬆ Back to Contents](#toc)
+
+---

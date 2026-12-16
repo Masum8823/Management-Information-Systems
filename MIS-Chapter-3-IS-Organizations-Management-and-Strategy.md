@@ -633,3 +633,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-switching"></a>
+
+## 4.8 Switching Costs
+
+**📌 Easy Definition:** The **cost a customer pays to move** to a competitor's product. **Higher switching cost** = customer stays.
+
+**🔑 Key Points:**
+- Higher switching costs **discourage customers from going to competitors**
+- IS gives **convenience and ease of use**, which raises switching costs
+- **Example:** **Stockless inventory systems** (Figure 3-13: compared with traditional and just-in-time supply)
+
+**💡 Example:** If you keep all your photos, contacts and payments in one app, changing to another app is hard. That is a switching cost.
+
+> 🎓 **Exam Tip:** Keyword: **"lock in customers."**
+
+[⬆ Back to Contents](#toc)
+
+---

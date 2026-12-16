@@ -91,3 +91,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-models"></a>
+
+## 1.2 New Business Models and Value Propositions
+
+**📌 Easy Definition:** The Internet **separated (unbundled) information from the physical product**, creating new ways of doing business.
+
+| Point | Past | Today |
+|-------|------|-------|
+| Information | **Bundled** with the product's **physical value chain** | **Unbundled** from the traditional value chain |
+| Result | Need physical shop/agent to get information | New **business models** created |
+| Example | Go to a travel agent to know flight prices | Check flight prices online yourself |
+
+> 🎓 **Exam Tip:** Key word: **"unbundling of information."**
+
+[⬆ Back to Contents](#toc)
+
+---

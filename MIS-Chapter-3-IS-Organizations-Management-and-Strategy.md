@@ -691,3 +691,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-porter"></a>
+
+## 4.11 Porter's Competitive Forces Model
+
+**📌 Easy Definition:** A model showing the **forces that create competition** in an industry (Figure 3-15).
+
+**🔑 The Five Forces (standard Porter model):**
+1. **Traditional competitors** (rivalry in the industry)
+2. **New market entrants**
+3. **Substitute products and services**
+4. **Customers** (bargaining power)
+5. **Suppliers** (bargaining power)
+
+**💡 Example (Mobile operator):** Competitors = other operators, New entrants = new telecom license, Substitutes = Wi-Fi calling apps, Customers = subscribers, Suppliers = tower and equipment providers.
+
+> 📌 **Note:** Slide-e shudhu "Porter's competitive forces model Figure 3-15" likha ache. 5 ta force er name book-er standard model theke deya.
+
+> 🎓 **Exam Tip:** Diagram draw korle full marks. Firm ke majhkhane rekhe 5 force arrow diye dekhao.
+
+[⬆ Back to Contents](#toc)
+
+---

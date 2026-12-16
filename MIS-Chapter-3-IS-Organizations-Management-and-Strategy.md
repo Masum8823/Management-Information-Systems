@@ -798,3 +798,60 @@
 - **E-M-D-P-A** → Entrepreneurial, Machine, Divisionalized, Professional, Adhocracy
 - **I-I-D** → Interpersonal, Informational, Decisional
 - **S-S-O** → Strategic, (Management) control, Operational control levels
+
+### ⚠️ Commonly Confused
+
+- Technical definition ≠ Behavioral definition of organization
+- Transaction cost theory ≠ Agency theory
+- Classical model (should do) ≠ Behavioral model (actually do)
+- Structured ≠ Unstructured decision
+- Value chain ≠ Value web
+- Product differentiation ≠ Focused differentiation
+- Strategic IS ≠ ESS
+
+[⬆ Back to Contents](#toc)
+
+---
+
+<a id="questions"></a>
+
+# ❓ Important Questions
+
+### 📗 Short Questions
+
+1. Define organization (technical and behavioral).
+2. What are Standard Operating Procedures (SOPs)?
+3. Name the five types of organizations with examples.
+4. What is transaction cost theory?
+5. What is agency theory?
+6. What are the five functions of a manager (classical model)?
+7. What are the three managerial role categories?
+8. Differentiate between structured and unstructured decisions.
+9. Name the four stages of decision making.
+10. What is a strategic information system?
+11. What is a value chain? What is a value web?
+12. What are switching costs?
+13. What is network economics?
+14. What are strategic transitions?
+
+### 📘 Broad Questions
+
+1. Explain the **two-way relationship** between organizations and information technology.
+2. Describe the **common and unique features** of organizations.
+3. Explain how IS affects organizations with **economic and behavioral theories**.
+4. Discuss the **classical vs behavioral models** of managers' work.
+5. Explain the **managerial roles** (interpersonal, informational, decisional) with examples.
+6. Describe the **four stages of decision making** with a diagram.
+7. Explain the **models of decision making** (rational, cognitive style, organizational models).
+8. What should managers consider when **planning new information systems**? Describe optimal IS.
+9. Explain the **three business competitive strategies** and how IS supports them.
+10. Explain the **value chain model and value web** with differences.
+11. Explain **Porter's competitive forces model** and the **impact of the Internet** on it.
+12. Discuss **firm-level and industry-level strategies** using IT.
+13. Why is it difficult to build successful IS? Discuss the **management challenges** and **strategic transitions**.
+
+[⬆ Back to Top](#top)
+
+---
+
+<p align="center"><b>✨ End of Chapter 3 — Best of luck for your exam! ✨</b></p>

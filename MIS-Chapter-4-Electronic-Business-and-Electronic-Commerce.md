@@ -1,0 +1,42 @@
+<a id="top"></a>
+
+# 📕 MIS – Chapter 4: The Digital Firm – Electronic Business and Electronic Commerce
+
+> **Course:** Management Information Systems (MIS)
+> **Book:** Essentials of Management Information Systems, 6e (Prentice Hall)
+
+---
+
+<a id="toc"></a>
+
+## 📑 Table of Contents
+
+1. [Chapter Objectives & Management Challenges](#sec-0)
+2. [Section 1: E-Business, E-Commerce and the Emerging Digital Firm](#sec-1)
+   - [1.1 Internet Technology and the Digital Firm](#t-internet)
+   - [1.2 New Business Models and Value Propositions](#t-models)
+   - [1.3 Information Asymmetry](#t-asymmetry)
+   - [1.4 Richness and Reach](#t-richness)
+   - [1.5 Internet Business Models](#t-bmodels)
+3. [Section 2: Electronic Commerce](#sec-2)
+   - [2.1 Categories of E-Commerce (B2C, B2B, C2C)](#t-categories)
+   - [2.2 Direct Sales: Disintermediation & Reintermediation](#t-disinter)
+   - [2.3 Interactive Marketing and Personalization](#t-interactive)
+   - [2.4 Customer Self-Service](#t-selfservice)
+   - [2.5 Business-to-Business E-Commerce](#t-b2b)
+   - [2.6 Private Industrial Network](#t-pin)
+   - [2.7 Net Marketplace](#t-netmarket)
+   - [2.8 Exchanges](#t-exchanges)
+   - [2.9 Comparison of B2B Selling Methods](#t-b2b-compare)
+   - [2.10 E-Commerce Payment Systems](#t-payment)
+4. [Section 3: Electronic Business and the Digital Firm](#sec-3)
+   - [3.1 How Intranets Support E-Business](#t-intranet)
+   - [3.2 Intranet Applications by Function](#t-intranet-apps)
+   - [3.3 Business Process Integration](#t-integration)
+5. [Section 4: Management Challenges and Opportunities](#sec-4)
+   - [4.1 Five Challenges of E-Business](#t-challenges)
+   - [4.2 Window on Organizations: Online Brokers](#t-window)
+6. [📝 Revision Sheet](#revision)
+7. [❓ Important Questions](#questions)
+
+---

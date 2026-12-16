@@ -592,3 +592,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-focused"></a>
+
+## 4.6 Focused Differentiation
+
+**📌 Easy Definition:** Developing **new market niches** for **specialized products and services**.
+
+**🔑 Key Points:**
+- IS produces **data for sales and marketing** and **analyzes customer behavior**
+- **Examples:** **One-to-one** and **customized marketing**
+
+**💡 Example:** An online shop suggests products based on each customer's past purchases.
+
+| Point | Product Differentiation | Focused Differentiation |
+|-------|------------------------|-------------------------|
+| Goal | **Brand loyalty** through unique products | Serve **specialized niche markets** |
+| IS use | Create new IT-based products | Analyze customer behavior and data |
+| Example | ATMs, reservation systems | One-to-one, customized marketing |
+
+> 🎓 **Exam Tip:** Product = **unique product**. Focused = **niche market**.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -576,3 +576,19 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-diff"></a>
+
+## 4.5 Product Differentiation
+
+**📌 Easy Definition:** Creating **brand loyalty** by making **new, unique products** that competitors cannot easily copy.
+
+**🔑 Key Points:**
+- IS is used to create **new IT-based products and services**
+- **Examples:** ATMs, computerized reservation services
+
+**💡 Example:** Online ticket booking made a bus company different from others.
+
+[⬆ Back to Contents](#toc)
+
+---

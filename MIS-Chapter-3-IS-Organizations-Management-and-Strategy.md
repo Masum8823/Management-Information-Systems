@@ -652,3 +652,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-firm"></a>
+
+## 4.9 Firm-Level Strategy and Information Technology
+
+**📌 Easy Definition:** How IT helps a **whole company** with many business units.
+
+**🔑 At firm level, IT can:**
+- Promote **synergies** between business units and **pool resources**
+- **Tie together operations** of disparate (different) business units
+- Improve **core competencies**
+
+**💡 Example:** A group of companies uses one shared HR and finance system for all its businesses.
+
+> 🎓 **Exam Tip:** Keywords: **Synergy, Core competency**.
+
+[⬆ Back to Contents](#toc)
+
+---

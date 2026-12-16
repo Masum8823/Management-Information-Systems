@@ -714,3 +714,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-net-forces"></a>
+
+## 4.12 Impact of the Internet on Competitive Forces
+
+**📌 Easy Definition:** The Internet **changes the power of each competitive force** (Figure 3-16: the new competitive forces model).
+
+| Force | Impact of Internet |
+|-------|--------------------|
+| **New entrants** | **Reduces barriers to entry** (easier to start a business) |
+| **Substitutes** | **Enables new substitute products and services** |
+| **Customers** | **Shifts bargaining power to customers** (they compare prices easily) |
+| **Suppliers (firm's power over them)** | **Raises firm's bargaining power over suppliers** |
+| **Suppliers (their own benefit)** | Suppliers benefit from **reduced barriers to entry** and **elimination of intermediaries** |
+| **Competition overall** | **Widens geographic market**, **increases number of competitors**, **reduces differentiation** among competitors |
+
+**💡 Example:** A customer can compare 10 online shops' prices in 1 minute, so customers get more power.
+
+> 🎓 **Exam Tip:** Internet = **more competition + more customer power + less differentiation**.
+
+[⬆ Back to Contents](#toc)
+
+---

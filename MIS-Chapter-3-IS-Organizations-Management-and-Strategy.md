@@ -616,3 +616,20 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-ecr"></a>
+
+## 4.7 Efficient Customer Response Systems
+
+**📌 Easy Definition:** Systems that **link consumer behavior back to distribution, production and supply chains**.
+
+**🔑 Key Points:**
+- IS links the **customer's value chain** to the **firm's value chain**
+- **Reduces inventory costs**
+- **Delivers product or service faster** to the customer
+
+**💡 Example:** When a customer buys a jeans pair in a store, the sale data goes automatically to the factory to make a new one.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -40,3 +40,26 @@
 7. [❓ Important Questions](#questions)
 
 ---
+
+<a id="sec-0"></a>
+
+## 🎯 Chapter Objectives & Management Challenges
+
+### Objectives (Ei chapter theke ki shikhbo)
+
+1. How Internet technology changed **value propositions** and **business models**.
+2. What **e-commerce** is, and how it changed **consumer retailing** and **B2B** transactions.
+3. The principal **payment systems** for e-commerce.
+4. How Internet technology helps manage **internal and interorganizational** business processes.
+5. The major **managerial and organizational challenges** of e-business and e-commerce.
+
+### Management Challenges (2 Challenges)
+
+| # | Challenge | Meaning |
+|---|-----------|---------|
+| 1 | **Digitally integrating the enterprise needs a complete change of mind-set** | Not only technology, the **way of thinking** must change |
+| 2 | **Finding a successful Internet business model** | Many models are new and **unproven** |
+
+[⬆ Back to Contents](#toc)
+
+---

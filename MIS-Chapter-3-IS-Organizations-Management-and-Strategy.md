@@ -737,3 +737,24 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-transitions"></a>
+
+## 4.13 Management Issues: Strategic Transitions
+
+**📌 Easy Definition:** Moving from **one level of sociotechnical system to another** when adopting strategic systems.
+
+**🔑 Key Points:**
+- Strategic systems need changes in both **social** (people, culture, processes) and **technical** elements
+- So transition is **often difficult and costly**
+- Connects with the **Chapter 1 sociotechnical** concept and the **challenge of sustaining competitive advantage**
+
+**💡 Example:** A traditional shop moving to full online business must change staff skills, work rules, and technology all together.
+
+> 📌 **Note:** Tomar slide-er content ekhane shesh hoye gese. Chapter-er baki ongsho (jodi thake) pathale add kore dibo.
+
+> 🎓 **Exam Tip:** Keyword: **"strategic transition = change in both social and technical elements."**
+
+[⬆ Back to Contents](#toc)
+
+---

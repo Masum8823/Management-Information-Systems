@@ -276,3 +276,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-pin"></a>
+
+## 2.6 Private Industrial Network
+
+**📌 Easy Definition:** A **private exchange** where a **large firm uses an extranet** to link with its **suppliers and business partners**.
+
+**🔑 Key Points:**
+- Typically **one large firm** + its suppliers/partners
+- Share **product design, development, marketing, scheduling, inventory management** and **unstructured communication**
+- **Fastest-growing type** of B2B commerce (Figure 4-5)
+
+**💡 Example:** A big car company's private network with all its parts suppliers.
+
+> 🎓 **Exam Tip:** Private = **one owner, invited partners only**.
+
+[⬆ Back to Contents](#toc)
+
+---

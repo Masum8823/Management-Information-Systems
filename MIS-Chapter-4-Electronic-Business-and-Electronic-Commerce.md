@@ -194,3 +194,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-disinter"></a>
+
+## 2.2 Customer-Centered Retailing: Direct Sales (Disintermediation & Reintermediation)
+
+**📌 Easy Definition:**
+- **Disintermediation** = **removing middlemen** and selling directly to consumers.
+- **Reintermediation** = **shifting the middleman function** to a **new source**, like a "service hub."
+
+| Point | Disintermediation | Reintermediation |
+|-------|------------------|------------------|
+| Meaning | **Removal of intermediary steps** in value chain | **Shifting intermediary function** to a new source |
+| Effect | **Significantly lowers purchase transaction costs** | New online middlemen appear (service hubs) |
+| Example | Buying directly from the manufacturer's website | A travel comparison/booking website replacing local travel agent |
+| Direction | Middleman **removed** | Middleman **reborn in new form** |
+
+**📖 Explanation (Figure 4-2):** When the middleman is removed, the **consumer gets a lower price**, because wholesaler and retailer margins are gone.
+
+> 🎓 **Exam Tip:** **Dis** = remove, **Re** = come back in new form. Dui ta oppose.
+
+[⬆ Back to Contents](#toc)
+
+---

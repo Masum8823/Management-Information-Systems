@@ -109,3 +109,19 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-asymmetry"></a>
+
+## 1.3 Information Asymmetry
+
+**📌 Easy Definition:** When **one party has more important information** about a transaction than the other party.
+
+**📖 Explanation:** The Internet **shrinks** this gap, because buyers can now easily find prices, reviews and details.
+
+**💡 Example:** Earlier, a car dealer knew the real price and cost, but the buyer did not. Now buyer compares prices online before visiting.
+
+> 🎓 **Exam Tip:** Internet = **reduces information asymmetry**, so power shifts toward the buyer.
+
+[⬆ Back to Contents](#toc)
+
+---

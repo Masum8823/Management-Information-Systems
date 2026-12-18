@@ -237,3 +237,20 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-selfservice"></a>
+
+## 2.4 Customer Self-Service
+
+**📌 Easy Definition:** Customers **solve their own queries** using the website, without calling a person.
+
+**🔑 Key Points:**
+- Web-based answers cost **a fraction of the cost** of phone live-agent service
+- Examples: **airline flight information sites**
+- **Phone-based call centers** are being **integrated with the Web**
+
+**💡 Example:** Checking flight status or tracking a parcel online instead of calling customer care.
+
+[⬆ Back to Contents](#toc)
+
+---

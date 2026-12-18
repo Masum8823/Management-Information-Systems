@@ -125,3 +125,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-richness"></a>
+
+## 1.4 Richness and Reach
+
+**📌 Easy Definition:**
+- **Richness** = depth and detail of information.
+- **Reach** = how many people you can connect with, and how many products offered to them.
+
+| Point | Richness | Reach |
+|-------|----------|-------|
+| Meaning | **Depth and detail** of information | **Number of people** connected, **number of products** offered |
+| Question | How detailed is the message? | How many people can I reach? |
+| Example | Salesperson explains face-to-face with demo | TV ad / website seen by millions |
+
+**📖 Explanation (Figure 4-1: changing economics of information):** Traditionally, you had to choose either **high richness (few people)** or **high reach (shallow detail)**. The **Internet allows much richer communication with farther reach**.
+
+> 🎓 **Exam Tip:** Before Internet = **trade-off between richness and reach**. After Internet = **both together**.
+
+[⬆ Back to Contents](#toc)
+
+---

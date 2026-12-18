@@ -254,3 +254,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-b2b"></a>
+
+## 2.5 Business-to-Business Electronic Commerce
+
+**📌 Easy Definition:** Businesses using the Internet to **buy and sell from each other**.
+
+**🔑 Key Points:**
+- Web and Internet **streamline the procurement process**
+- **E-procurement** removes **inefficient, paper-based processes**
+- Selling is done through:
+  1. **Web sites**
+  2. **Private industrial networks**
+  3. **Net marketplaces**
+
+**💡 Example (Window on Technology, Figure 4-4): Lightnin** — a mixer maker used **Web-based order configuration software**. Customers configure their own product online. Orders are faster and more accurate, with fewer errors. This gives value to both the company and customers.
+
+> 🎓 **Exam Tip:** **Before-after diagram** of Lightnin's order process is a common question (Figure 4-4).
+
+[⬆ Back to Contents](#toc)
+
+---

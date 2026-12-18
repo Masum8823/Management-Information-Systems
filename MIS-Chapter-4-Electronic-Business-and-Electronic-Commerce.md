@@ -148,3 +148,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-bmodels"></a>
+
+## 1.5 Internet Business Models
+
+**📌 Easy Definition:** The different ways a company **makes money** using the Internet.
+
+| # | Model | What It Does | Revenue | Example |
+|---|-------|--------------|---------|---------|
+| 1 | **Virtual storefront** | **Sells physical products directly** to consumers or businesses | Product sales | Online shop (e.g., Amazon-type store) |
+| 2 | **Information broker** | Gives **product pricing and availability information** | **Advertising** or directing buyers to sellers | Price comparison sites |
+| 3 | **Transaction broker** | **Processes online sales transactions** | **Fee** per transaction | Online stock trading / booking services |
+| 4 | **Online marketplace** | **Digital environment where buyers and sellers meet** | Fees/commissions | eBay-type marketplace |
+| 5 | **Content provider** | Provides **digital content**, like news | **Fees or advertising** | Online newspaper |
+| 6 | **Online service provider** | Provides **connectivity** | **Fees, advertising or marketing information** | Internet service provider |
+| 7 | **Virtual community** | **Online meeting place** for people with **similar interests** | Ads/membership | Facebook-type community, forums |
+| 8 | **Portal** | **Initial point of entry to the Web** with specialized content and services | Ads, services | Yahoo-type portal |
+| 9 | **Syndicator** | **Aggregates content or applications** to **resell as a package** to third-party Web sites | Package fees | Content bundles sold to other sites |
+
+> 🎓 **Exam Tip:** **9 models**. Memory: **V-I-T-O-C-O-V-P-S** (Virtual storefront, Information broker, Transaction broker, Online marketplace, Content provider, Online service provider, Virtual community, Portal, Syndicator). Model name + short meaning + example likhle full marks.
+
+[⬆ Back to Contents](#toc)
+
+---

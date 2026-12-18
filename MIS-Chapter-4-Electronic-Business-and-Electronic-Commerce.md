@@ -217,3 +217,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-interactive"></a>
+
+## 2.3 Interactive Marketing and Personalization
+
+**📌 Easy Definition:** Using the website to **understand and serve each customer better**.
+
+**🔑 Key Points:**
+- **Web site auditing tools** collect customer information, **cheaper than surveys and focus groups**
+- **Web personalization technology** customizes site content by the **individual's profile and purchase history** (Figure 4-3)
+- Web sites and marketing **shorten the sales cycle** and **reduce time spent in customer education**
+
+**💡 Example:** An online store shows "Recommended for you" products based on your past purchases.
+
+> 🎓 **Exam Tip:** Keyword: **personalization = profile + purchase history**.
+
+[⬆ Back to Contents](#toc)
+
+---

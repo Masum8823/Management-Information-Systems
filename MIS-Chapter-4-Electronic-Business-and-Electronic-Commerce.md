@@ -172,3 +172,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-2"></a>
+
+# 🛒 Section 2: Electronic Commerce
+
+<a id="t-categories"></a>
+
+## 2.1 Categories of Electronic Commerce
+
+**📌 Easy Definition:** E-commerce is divided by **who is selling to whom**.
+
+| Category | Full Form | Meaning | Example |
+|----------|-----------|---------|---------|
+| **B2C** | Business-to-Consumer | **Retailing products/services to individual shoppers** | Online clothing shop |
+| **B2B** | Business-to-Business | **Sales of goods and services among businesses** | Factory buying raw materials from supplier online |
+| **C2C** | Consumer-to-Consumer | **Consumers selling directly to consumers** | Used phone selling on an online marketplace |
+
+> 🎓 **Exam Tip:** B2B is usually **bigger in money value** than B2C.
+
+[⬆ Back to Contents](#toc)
+
+---

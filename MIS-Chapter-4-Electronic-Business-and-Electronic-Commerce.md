@@ -313,3 +313,21 @@
 
 ---
 
+<a id="t-exchanges"></a>
+
+## 2.8 Exchanges
+
+**📌 Easy Definition:** **Third-party Net marketplaces** connecting **thousands of suppliers and buyers** for **spot purchasing**.
+
+**🔑 Key Points:**
+- Spread widely in the **early years of e-commerce**
+- Encouraged **competitive bidding**, which **drove prices down**
+- **Suppliers became reluctant to join**
+
+**💡 Example:** A website where thousands of sellers bid to supply the same commodity at the lowest price.
+
+> 🎓 **Exam Tip:** Exchanges have a problem: **price war**, so suppliers do not like them.
+
+[⬆ Back to Contents](#toc)
+
+---

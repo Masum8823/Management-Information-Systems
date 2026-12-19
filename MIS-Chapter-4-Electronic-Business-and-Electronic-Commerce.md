@@ -516,3 +516,11 @@
 | Intranet benefits | Connectivity, scalable, easy, low cost, rich info |
 | Process integration | Intranet = internal, Extranet = customers and partners |
 | Challenges (5) | Unproven models, process change, channel conflict, legal, trust-security-privacy |
+
+### 🧠 Memory Tricks
+
+- **R-R** → **R**ichness (depth) and **R**each (breadth)
+- **Dis-Re** → **Dis**intermediation = remove, **Re**intermediation = return in new form
+- **P-N-E** → Private network, Net marketplace, Exchange (B2B selling)
+- **U-B-C-L-T** → 5 e-business challenges
+- **S-S** → **S**tored value = pay **now**, Accumulated balance = **s**end bill later

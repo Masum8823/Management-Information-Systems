@@ -331,3 +331,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-b2b-compare"></a>
+
+## 2.9 Comparison of B2B Selling Methods
+
+| Point | **Private Industrial Network** | **Net Marketplace** | **Exchange** |
+|-------|-------------------------------|---------------------|--------------|
+| Owner | One large firm | Industry or independent intermediary | Third party |
+| Access | **Private**, invited suppliers/partners | Open to many buyers and sellers | Open to thousands of buyers and sellers |
+| Purpose | Share design, scheduling, inventory and communication | Transaction-oriented trading | **Spot purchasing** |
+| Technology | **Extranet** | Internet-based **e-hub** | Internet-based |
+| Weakness/Note | Fastest-growing type | Revenue from transactions | Competitive bidding lowers prices, suppliers reluctant |
+
+> 🎓 **Exam Tip:** Eta khub common comparison. **Private = closed**, **Net marketplace/Exchange = open**.
+
+[⬆ Back to Contents](#toc)
+
+---

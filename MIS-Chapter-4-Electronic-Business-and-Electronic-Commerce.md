@@ -524,3 +524,17 @@
 - **P-N-E** → Private network, Net marketplace, Exchange (B2B selling)
 - **U-B-C-L-T** → 5 e-business challenges
 - **S-S** → **S**tored value = pay **now**, Accumulated balance = **s**end bill later
+
+### ⚠️ Commonly Confused
+
+- Disintermediation ≠ Reintermediation
+- Richness ≠ Reach
+- B2B ≠ B2C ≠ C2C
+- Private industrial network ≠ Net marketplace ≠ Exchange
+- Stored value ≠ Accumulated balance payment
+- Intranet ≠ Extranet
+- E-commerce ≠ E-business (Chapter 1)
+
+[⬆ Back to Contents](#toc)
+
+---

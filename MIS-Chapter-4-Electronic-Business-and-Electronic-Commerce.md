@@ -538,3 +538,41 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="questions"></a>
+
+# ❓ Important Questions
+
+### 📗 Short Questions
+
+1. What is information asymmetry?
+2. Define richness and reach.
+3. What is disintermediation? What is reintermediation?
+4. What is web personalization?
+5. What is e-procurement?
+6. What is a private industrial network?
+7. What is a Net marketplace (e-hub)?
+8. What are exchanges?
+9. What is a digital wallet?
+10. Differentiate between B2B, B2C and C2C.
+11. Name the Internet business models.
+12. Name the five challenges of e-business.
+
+### 📘 Broad Questions
+
+1. How has the **Internet changed value propositions and business models**? Explain unbundling, information asymmetry, richness and reach.
+2. Describe the **Internet business models** with revenue sources and examples.
+3. Explain the **categories of e-commerce** with examples.
+4. Explain **customer-centered retailing**: direct sales, interactive marketing and self-service.
+5. Describe **B2B e-commerce**: private industrial networks, Net marketplaces and exchanges. Compare them.
+6. Explain the **principal payment systems** for e-commerce.
+7. How do **intranets support electronic business**? Give functional applications.
+8. How can Internet technology help in **business process integration**?
+9. Discuss the **managerial and organizational challenges** of e-business and e-commerce.
+10. Is an **online brokerage** a viable business model? Discuss.
+
+[⬆ Back to Top](#top)
+
+---
+
+<p align="center"><b>✨ End of Chapter 4 — Best of luck for your exam! ✨</b></p>

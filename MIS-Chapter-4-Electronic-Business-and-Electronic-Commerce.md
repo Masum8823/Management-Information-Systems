@@ -472,3 +472,20 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-window"></a>
+
+## 4.2 Window on Organizations: Can Online Brokers Survive in Europe?
+
+**📌 Question from slide:** Is providing **online financial services** over the Internet a **viable business model**? Why or why not?
+
+**📖 How to answer (point-wise):**
+- ✅ **Why viable:** Low cost, 24/7 access, wide reach, customers can trade and compare easily.
+- ❌ **Why difficult:** Strong competition, price pressure, need for **trust and security**, legal rules differ by country, and customers may still prefer personal advice from banks.
+- **Conclusion:** It can work if the firm builds **trust, strong brand, security and differentiated services**.
+
+> 📌 **Note:** Slide-e shudhu question ache, case study text nai. Upore je answer likhlam eta general business model concept diye. Class-e case-er detail thakle seta add kore nio.
+
+[⬆ Back to Contents](#toc)
+
+---

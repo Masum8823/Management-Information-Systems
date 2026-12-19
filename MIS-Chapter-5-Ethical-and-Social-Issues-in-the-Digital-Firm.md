@@ -43,3 +43,26 @@
 9. [❓ Important Questions](#questions)
 
 ---
+
+<a id="sec-0"></a>
+
+## 🎯 Chapter Objectives & Management Challenges
+
+### Objectives (Ei chapter theke ki shikhbo)
+
+1. What **ethical, social and political issues** IS raises.
+2. Whether there are **principles of conduct** to guide ethical dilemmas.
+3. Why modern IS technology challenges **privacy** and **intellectual property** protection.
+4. How IS has affected **everyday life**.
+5. How organizations can develop **corporate policies for ethical conduct**.
+
+### Management Challenges (2 Challenges)
+
+| # | Challenge | Meaning |
+|---|-----------|---------|
+| 1 | **Understanding the moral risks of new technology** | Every new technology can create new ethical problems |
+| 2 | **Establishing corporate ethics policies that include IS issues** | Companies need clear written rules for IS use |
+
+[⬆ Back to Contents](#toc)
+
+---

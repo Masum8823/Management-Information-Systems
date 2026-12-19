@@ -92,3 +92,24 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-moral"></a>
+
+## 1.2 Moral Dimensions of the Information Age
+
+**📌 Easy Definition:** The five main areas where IS creates ethical problems.
+
+| # | Moral Dimension | Easy Meaning | Example |
+|---|-----------------|--------------|---------|
+| 1 | **Information rights and obligations** | What information about ourselves do we have a right to protect? | Privacy of your email |
+| 2 | **Property rights and obligations** | How to protect intellectual property in digital form? | Software piracy |
+| 3 | **Accountability and control** | Who is responsible and who pays if something goes wrong? | Who is liable if a system harms a user? |
+| 4 | **System quality** | What level of quality is acceptable for a system? | A buggy banking app |
+| 5 | **Quality of life** | What values should be protected in an information society? | Job loss, health risks |
+
+> 🎓 **Exam Tip:** Memory: **I-P-A-S-Q** (Information, Property, Accountability, System quality, Quality of life). Exam-e eta **must**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

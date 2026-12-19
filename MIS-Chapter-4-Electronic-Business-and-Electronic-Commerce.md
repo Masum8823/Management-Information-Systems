@@ -349,3 +349,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-payment"></a>
+
+## 2.10 Electronic Commerce Payment Systems
+
+**📌 Easy Definition:** The different ways to **pay online** (Figure 4-7: e-commerce information flows).
+
+| # | Payment System | Meaning | Example |
+|---|----------------|---------|---------|
+| 1 | **Digital credit card payment system** | **Secure credit card payment** over the Web | Paying on a website with a Visa card |
+| 2 | **Digital wallet** | **Stores credit card info, owner identification and shipping information** to speed up payment | Browser autofill wallet |
+| 3 | **Accumulated balance digital payment system** | **Collects micropayments as a debit balance**, paid periodically on **credit card or telephone bill** | Paying small amounts for articles, billed monthly |
+| 4 | **Stored value payment system** | Instant payments from **value stored in a digital account** | Prepaid account, mobile wallet balance |
+| 5 | **Digital cash** | **Digital currency** for **micropayments or larger purchases** | Electronic currency |
+| 6 | **Peer-to-Peer (P2P) payment system** | Payments to **vendors not set up for credit-card payments** | Sending money from person to person online |
+| 7 | **Digital checking** | **Electronic check** with a **secure digital signature** | Online bank check payment |
+| 8 | **Electronic billing presentment and payment (EBPP)** | Supports electronic payment for **online and physical store purchases after the purchase** has happened | Paying electricity bill online |
+
+> 🎓 **Exam Tip:** **8 payment systems**. Confusion: **Accumulated balance** = pay **later** in periodic bill. **Stored value** = pay **now** from pre-loaded money.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -1,0 +1,45 @@
+<a id="top"></a>
+
+# 📒 MIS – Chapter 5: Ethical and Social Issues in the Digital Firm
+
+> **Course:** Management Information Systems (MIS)
+> **Book:** Essentials of Management Information Systems, 6e (Prentice Hall)
+
+---
+
+<a id="toc"></a>
+
+## 📑 Table of Contents
+
+1. [Chapter Objectives & Management Challenges](#sec-0)
+2. [Section 1: Understanding Ethical and Social Issues](#sec-1)
+   - [1.1 Ethics & the "Rock in a Pond" Model](#t-ethics)
+   - [1.2 Moral Dimensions of the Information Age](#t-moral)
+   - [1.3 Key Technology Trends That Raise Ethical Issues](#t-trends)
+   - [1.4 Profiling and NORA](#t-nora)
+3. [Section 2: Ethics in an Information Society](#sec-2)
+   - [2.1 Basic Concepts: Responsibility, Accountability, Liability, Due Process](#t-basic)
+   - [2.2 Three Basic Ideas Behind Ethics in IS](#t-three)
+   - [2.3 Five-Step Ethical Analysis](#t-analysis)
+   - [2.4 Six Candidate Ethical Principles](#t-principles)
+4. [Section 3: Information Rights – Privacy and Freedom](#sec-3)
+   - [3.1 Internet Challenges to Privacy](#t-privacy)
+   - [3.2 Cookies, Web Bugs, Spyware](#t-cookies)
+   - [3.3 Technical Solution: P3P](#t-p3p)
+   - [3.4 Privacy Protection Tools](#t-tools)
+   - [3.5 Ethical, Social and Political Issues of Privacy](#t-esp)
+5. [Section 4: Property Rights – Intellectual Property](#sec-4)
+   - [4.1 Intellectual Property](#t-ip)
+   - [4.2 Trade Secret, Copyright, Patent](#t-three-ip)
+   - [4.3 Comparison of Trade Secret, Copyright and Patent](#t-ip-compare)
+   - [4.4 Challenges to Intellectual Property Rights](#t-ip-challenges)
+6. [Section 5: Quality of Life – Equity, Access and Boundaries](#sec-5)
+   - [5.1 Internet Crime and Abuse](#t-crime)
+   - [5.2 Window on Management: Spamming](#t-spam)
+   - [5.3 Employment, Equity & Access, Health Risks](#t-life)
+   - [5.4 Window on Organizations: Offshore Outsourcing](#t-offshore)
+7. [Section 6: Management Actions – Corporate Code of Ethics](#sec-6)
+8. [📝 Revision Sheet](#revision)
+9. [❓ Important Questions](#questions)
+
+---

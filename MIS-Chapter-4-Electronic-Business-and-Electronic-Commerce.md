@@ -444,3 +444,31 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-4"></a>
+
+# ⚠️ Section 4: Management Challenges and Opportunities
+
+<a id="t-challenges"></a>
+
+## 4.1 Challenges of Electronic Business
+
+**📌 Easy Definition:** Problems a business must handle when going digital.
+
+**🔑 Five Challenges:**
+
+| # | Challenge | Easy Meaning |
+|---|-----------|--------------|
+| 1 | **Unproven business models** | Many Internet business models have not proved they can make profit |
+| 2 | **Business process change requirements** | Old processes must be redesigned |
+| 3 | **Channel conflicts** | Selling online may **compete with** the firm's own shops/distributors |
+| 4 | **Legal issues** | Laws about online contracts, tax, copyright are unclear |
+| 5 | **Trust, security and privacy** | Customers fear fraud and data misuse |
+
+**💡 Example:** A company starts online selling at low price, and its own retail shops get angry (channel conflict).
+
+> 🎓 **Exam Tip:** Memory: **U-B-C-L-T** (Unproven, Business process change, Channel conflict, Legal, Trust-security-privacy).
+
+[⬆ Back to Contents](#toc)
+
+---

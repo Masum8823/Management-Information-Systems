@@ -401,3 +401,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-intranet-apps"></a>
+
+## 3.2 Intranet Applications for Electronic Business
+
+**📌 Easy Definition:** How each department uses an intranet (Figure 4-8: functional applications of intranets).
+
+| Function | Intranet Use |
+|----------|--------------|
+| **Finance and Accounting** | **Integrated view** of financial and accounting information online |
+| **Human Resources** | **Rapid delivery of information** to employees, **online publishing** |
+| **Sales and Marketing** | **Collaborative place** to coordinate the **sales force** |
+| **Manufacturing and Production** | **Distribute manufacturing information** to different parts of the organization |
+
+**💡 Example:** HR posts a new leave policy on the intranet, so all employees see it instantly.
+
+[⬆ Back to Contents](#toc)
+
+---

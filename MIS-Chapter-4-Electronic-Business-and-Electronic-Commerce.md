@@ -295,3 +295,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-netmarket"></a>
+
+## 2.7 Net Marketplace
+
+**📌 Easy Definition:** An **e-hub**, a **single Internet-based marketplace** for **many buyers and sellers**.
+
+**🔑 Key Points:**
+- Owned by **industry** or **independent intermediaries**
+- **Transaction-oriented**
+- Revenue from **purchase and sales transactions** and other services (Figure 4-6)
+
+**💡 Example:** An online steel marketplace where many steel buyers and sellers trade.
+
+[⬆ Back to Contents](#toc)
+
+---
+

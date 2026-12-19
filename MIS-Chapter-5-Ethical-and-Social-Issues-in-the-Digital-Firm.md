@@ -66,3 +66,29 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-1"></a>
+
+# ⚖️ Section 1: Understanding Ethical and Social Issues Related to Systems
+
+<a id="t-ethics"></a>
+
+## 1.1 Ethics and the "Rock Thrown into a Pond" Model
+
+**📌 Easy Definition:** **Ethics** = principles of **right and wrong** that people, as **free moral agents**, use to **guide their behavior** and choices.
+
+**📖 Explanation:** A new information technology is like a **rock thrown into a pond**. It creates **ripples** (waves of effects) in the whole society. These ripples cause **ethical, social and political issues** (Figure 5-1).
+
+**🔑 Key Points:**
+- **Individual** → ethical issues
+- **Society** → social issues
+- **Political system** → political issues (laws)
+- All three are connected
+
+**💡 Example:** Facial recognition cameras (new technology) → ethical question (is it right to track people?) → social question (do people expect privacy?) → political question (should a law control it?).
+
+> 🎓 **Exam Tip:** Keyword: **"rock thrown into a pond"** + **"free moral agents"**.
+
+[⬆ Back to Contents](#toc)
+
+---

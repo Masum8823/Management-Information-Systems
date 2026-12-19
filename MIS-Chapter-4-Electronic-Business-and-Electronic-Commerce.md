@@ -373,3 +373,31 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-3"></a>
+
+# 🏢 Section 3: Electronic Business and the Digital Firm
+
+<a id="t-intranet"></a>
+
+## 3.1 How Intranets Support Electronic Business
+
+**📌 Easy Definition:** An **intranet** is a private company network using Internet technology. It makes internal business easier.
+
+**🔑 Key Points (Why intranets are good):**
+- **Connectivity:** accessible from **most platforms**
+- Can be **tied to internal corporate systems** and **core transaction data**
+- Can create **interactive applications** with **text, audio and video**
+- **Scalable** to larger or smaller computing platforms as needs change
+- **Easy to use, universal Web interface**
+- **Low start-up costs**
+- **Rich, responsive** information environment
+- **Reduced information distribution costs**
+
+**💡 Example:** A company's internal portal where staff read notices, watch training videos and see sales data.
+
+> 🎓 **Exam Tip:** Short answer-e **low cost, easy to use, scalable, connectivity** likhlei hoy.
+
+[⬆ Back to Contents](#toc)
+
+---

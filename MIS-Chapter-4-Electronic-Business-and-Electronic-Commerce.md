@@ -420,3 +420,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-integration"></a>
+
+## 3.3 Business Process Integration
+
+**📌 Easy Definition:** Connecting different business processes so they **work together**, using Internet technology.
+
+**🔑 Key Points:**
+- **Before Internet:** integration was **costly and difficult**
+- Internet technology is **cheaper than building enterprise systems**
+- **Intranets:** improve coordination among **internal** business processes
+- **Extranets:** coordinate processes shared with **customers and partners**
+- Intranet **promotes collaborative commerce**
+
+| Point | Intranet | Extranet |
+|-------|---------|----------|
+| Coordinates | **Internal** business processes | Processes shared with **customers and partners** |
+| Users | Employees | Employees + authorized outsiders |
+
+> 🎓 **Exam Tip:** Chapter 1 ar Chapter 2-er **Intranet/Extranet** ar **Enterprise systems (ERP)** er sathe connect kore likho.
+
+[⬆ Back to Contents](#toc)
+
+---

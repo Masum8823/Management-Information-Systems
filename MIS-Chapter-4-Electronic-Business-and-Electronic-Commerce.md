@@ -489,3 +489,30 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="revision"></a>
+
+# 📝 Revision Sheet (Quick Look)
+
+### 🔑 One-Line Keywords
+
+| Topic | Must-Remember |
+|-------|---------------|
+| Internet benefits | 24/7, extended channels, lower transaction and coordination cost |
+| Unbundling | Information separated from physical value chain |
+| Information asymmetry | One side knows more; Internet shrinks it |
+| Richness | Depth and detail of information |
+| Reach | How many people and products connected |
+| Business models (9) | Virtual storefront, Information broker, Transaction broker, Online marketplace, Content provider, Online service provider, Virtual community, Portal, Syndicator |
+| B2C / B2B / C2C | Business-Consumer / Business-Business / Consumer-Consumer |
+| Disintermediation | Remove middleman, sell direct |
+| Reintermediation | Middleman function moves to new source (service hub) |
+| Web personalization | Customize site by profile and purchase history |
+| E-procurement | Removes paper-based buying processes |
+| Private industrial network | Big firm + suppliers via extranet; fastest-growing B2B |
+| Net marketplace (e-hub) | One marketplace, many buyers/sellers, transaction revenue |
+| Exchange | Third-party, spot purchasing, price war |
+| Payment systems (8) | Digital credit card, Digital wallet, Accumulated balance, Stored value, Digital cash, P2P, Digital checking, EBPP |
+| Intranet benefits | Connectivity, scalable, easy, low cost, rich info |
+| Process integration | Intranet = internal, Extranet = customers and partners |
+| Challenges (5) | Unproven models, process change, channel conflict, legal, trust-security-privacy |

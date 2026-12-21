@@ -113,3 +113,23 @@
 
 ---
 
+<a id="t-trends"></a>
+
+## 1.3 Key Technology Trends That Raise Ethical Issues
+
+**📌 Easy Definition:** Four technology trends that make ethical problems bigger.
+
+| # | Trend | Why it raises ethical issues |
+|---|-------|------------------------------|
+| 1 | **Computing power doubles every month** (as written in slide) | More organizations can use computers for **monitoring and tracking** people |
+| 2 | **Rapidly declining data storage costs** | Cheap to **store huge personal data** forever |
+| 3 | **Data analysis advances** | Companies can **find hidden details** about individuals |
+| 4 | **Networking advances and the Internet** | Easy to **copy and move** personal data |
+
+> 📌 **Note:** Slide-e "doubles every month" likha. Textbook-e onno version-e ei number alada thakte pare. Exam-e **slide/book jemon bole shei moto** likho.
+
+> 🎓 **Exam Tip:** 4 trends: **Computing power, Storage cost, Data analysis, Networking**.
+
+[⬆ Back to Contents](#toc)
+
+---

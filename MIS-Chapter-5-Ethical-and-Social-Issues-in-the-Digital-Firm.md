@@ -265,3 +265,20 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-cookies"></a>
+
+## 3.2 Cookies, Web Bugs and Spyware
+
+| Tool | Easy Meaning | Example |
+|------|--------------|---------|
+| **Cookies** | **Small files** stored on your computer when you visit a website. They **identify the visitor** and track their activity (Figure 5-3) | Shopping site remembers you and shows your last viewed items |
+| **Web bugs** | **Tiny hidden graphics** in a web page or email that **secretly send data** about the visitor to another computer | Marketing email that tells sender you opened it |
+| **Spyware** | Program secretly installed on your computer that **monitors your activity** and sends information out | Free software that records your browsing and shows ads |
+
+> 🎓 **Exam Tip:** Figure 5-3 (**How cookies identify Web visitors**) draw korte parle bonus. Steps: user visits site → site writes cookie → next visit, site reads cookie and recognizes user.
+> 📌 **Note:** Slide-e shudhu name ache. Meaning gulo textbook-er standard.
+
+[⬆ Back to Contents](#toc)
+
+---

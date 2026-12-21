@@ -133,3 +133,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-nora"></a>
+
+## 1.4 Profiling and NORA
+
+**📌 Easy Definition:**
+- **Profiling** = using computers to **combine data from multiple sources** and create **electronic dossiers** (detailed records) of individuals.
+- **NORA (Nonobvious Relationship Awareness)** = a **new data analysis technique** for **even more powerful profiling**.
+
+**📖 Explanation (Figure 5-2):** NORA can take information from **many different sources** (job applications, phone records, customer lists, "wanted" lists) and **find hidden relationships** between people or events.
+
+| Point | Profiling | NORA |
+|-------|----------|------|
+| Meaning | Combines data from multiple sources to create dossiers | Finds **non-obvious** relationships between people/data |
+| Power | Strong | **Even more powerful** |
+| Result | Detailed electronic profile of a person | Reveals hidden connections |
+| Example | Online shop makes your buying profile | System finds two "unrelated" people share the same phone number and address |
+
+> 🎓 **Exam Tip:** NORA full form likhte hobe: **Nonobvious Relationship Awareness**.
+
+[⬆ Back to Contents](#toc)
+
+---

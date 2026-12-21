@@ -180,3 +180,20 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-three"></a>
+
+## 2.2 Three Basic Ideas Behind Ethics in IS
+
+**🔑 Key Points:**
+1. Information technologies are **filtered through social institutions, organizations and individuals**. Systems do not act alone, people use them.
+2. **Responsibility** falls on the **institutions, organizations and individuals who choose to use the technology**.
+3. In an **ethical, political society**, individuals and others can **recover damages** through a **set of laws**.
+
+**💡 Example:** If a hospital's software gives wrong data, the **hospital** (user) is responsible, not "the computer."
+
+> 🎓 **Exam Tip:** Short answer-e: **People are responsible, not machines**.
+
+[⬆ Back to Contents](#toc)
+
+---

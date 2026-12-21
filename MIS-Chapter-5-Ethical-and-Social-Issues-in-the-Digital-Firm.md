@@ -157,3 +157,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-2"></a>
+
+# 🧭 Section 2: Ethics in an Information Society
+
+<a id="t-basic"></a>
+
+## 2.1 Basic Concepts: Responsibility, Accountability, Liability, Due Process
+
+**📌 Easy Definition:** Four basic ideas to understand ethical choices.
+
+| Concept | Easy Meaning | Example |
+|---------|--------------|---------|
+| **Responsibility** | **Accepting the potential costs, duties and obligations** of your decisions | A manager accepts that a system he approved failed |
+| **Accountability** | **Who can be held responsible** for actions taken | The company is accountable if customer data leaks |
+| **Liability** | Laws that let individuals **recover damages** done to them by others | Customer sues the company for data loss |
+| **Due process** | Laws are **known, understood**, and there is a way to **appeal** to higher authorities to ensure laws were applied correctly | Employee can appeal a wrongful punishment |
+
+> 🎓 **Exam Tip:** Memory: **R-A-L-D**. Responsibility = **I accept**. Accountability = **who is answerable**. Liability = **pay damages**. Due process = **fair appeal**.
+
+[⬆ Back to Contents](#toc)
+
+---

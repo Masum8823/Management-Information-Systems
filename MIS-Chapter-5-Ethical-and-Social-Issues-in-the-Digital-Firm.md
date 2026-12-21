@@ -244,3 +244,24 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-3"></a>
+
+# 🔐 Section 3: Information Rights – Privacy and Freedom in the Internet Age
+
+<a id="t-privacy"></a>
+
+## 3.1 Internet Challenges to Privacy
+
+**📌 Easy Definition:** **Privacy** = the claim of individuals to be **left alone**, free from surveillance or interference.
+
+**📖 Explanation:** Computer systems can **monitor, capture and store** all communications passing through them.
+
+**🔑 Main threats (Monitoring tools):**
+- **Cookies**
+- **Web bugs**
+- **Spyware**
+
+[⬆ Back to Contents](#toc)
+
+---

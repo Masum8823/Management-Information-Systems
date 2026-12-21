@@ -197,3 +197,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-analysis"></a>
+
+## 2.3 Five-Step Ethical Analysis
+
+**📌 Easy Definition:** A step-by-step method to think through an ethical problem.
+
+| Step | Action | Example (Company reads employee emails) |
+|------|--------|-----------------------------------------|
+| **1** | **Identify and describe the facts** clearly | Company monitors all staff emails |
+| **2** | **Define the conflict** and identify the **higher-order values** involved | Company security vs employee privacy |
+| **3** | **Identify the stakeholders** | Employees, managers, owners, customers |
+| **4** | **Identify reasonable options** | No monitoring / limited monitoring / full monitoring |
+| **5** | **Identify potential consequences** of the options | Trust drops, or security improves |
+
+> 🎓 **Exam Tip:** Memory: **Facts → Conflict & values → Stakeholders → Options → Consequences**.
+
+[⬆ Back to Contents](#toc)
+
+---

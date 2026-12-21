@@ -217,3 +217,30 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-principles"></a>
+
+## 2.4 Six Candidate Ethical Principles
+
+**📌 Easy Definition:** Six well-known rules to help decide what is right.
+
+| # | Principle | Easy Meaning |
+|---|-----------|--------------|
+| 1 | **The "Golden Rule"** | **Do unto others as you would have them do unto you.** |
+| 2 | **Kant's Categorical Imperative** | **If an action is not right for everyone to take, it is not right for anyone.** |
+| 3 | **Descartes' rule of change** | **If an action cannot be taken repeatedly, it is not right to take at all** ("slippery slope" idea). |
+| 4 | **The Utilitarian Principle** | Take the action that achieves the **higher or greater value**. |
+| 5 | **The Risk Aversion Principle** | Take the action that produces the **least harm or lowest potential cost**. |
+| 6 | **Ethical "no free lunch" rule** | Assume that **everything (tangible or intangible) is owned by someone**, so the creator expects **payment** for it. |
+
+**💡 Examples:**
+- Golden Rule: Don't read others' email if you don't want yours read.
+- No free lunch: Don't copy paid software, the developer deserves payment.
+
+> 🎓 **Exam Tip:** 6 ta principle-er **name** must. **No free lunch** hocche **intellectual property** er sathe related.
+> 📌 **Note:** Slide-e shudhu 6 ta naam ache. Meaning gulo textbook-er standard definition.
+
+[⬆ Back to Contents](#toc)
+
+---

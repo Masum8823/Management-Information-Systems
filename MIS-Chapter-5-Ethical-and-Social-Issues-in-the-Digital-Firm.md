@@ -585,3 +585,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="questions"></a>
+
+# ❓ Important Questions
+
+### 📗 Short Questions
+
+1. Define ethics.
+2. What are the five moral dimensions of the information age?
+3. What is profiling? What is NORA?
+4. Define responsibility, accountability, liability and due process.
+5. Name the six candidate ethical principles.
+6. What are cookies and web bugs?
+7. What is P3P?
+8. What is intellectual property?
+9. Differentiate between copyright and patent.
+10. What is the digital divide?
+11. What are RSI, CTS and CVS?
+12. Name the types of Internet crime and abuse.

@@ -282,3 +282,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-p3p"></a>
+
+## 3.3 Technical Solution: Platform for Privacy Preferences (P3P)
+
+**📌 Easy Definition:** A standard that **automatically communicates privacy policies** between an e-commerce site and a visitor (Figure 5-4).
+
+**🔑 Key Points:**
+- **Automatic communication** of privacy policies
+- Compares the site's policy with the user's privacy preferences
+- **Only works with Web sites that have translated their policies into P3P format**
+
+**💡 Example:** Your browser reads a site's P3P policy and warns you if the site collects more data than you allow.
+
+> 🎓 **Exam Tip:** Limitation: **only works if the site uses P3P format**.
+
+[⬆ Back to Contents](#toc)
+
+---

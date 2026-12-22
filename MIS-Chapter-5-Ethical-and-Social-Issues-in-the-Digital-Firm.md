@@ -301,3 +301,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-tools"></a>
+
+## 3.4 Privacy Protection Tools
+
+**📌 Easy Definition:** Tools users can use to protect their own privacy.
+
+**🔑 Five tools:**
+1. **Managing cookies** (delete or block them)
+2. **Blocking ads**
+3. **Secure e-mail or data** (encryption)
+4. **Anonymous e-mail**
+5. **Anonymous surfing**
+
+**💡 Example:** Using browser settings to block third-party cookies and using encrypted messaging.
+
+[⬆ Back to Contents](#toc)
+
+---

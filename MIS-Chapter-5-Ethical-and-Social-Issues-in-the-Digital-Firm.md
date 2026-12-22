@@ -535,3 +535,30 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="revision"></a>
+
+# 📝 Revision Sheet (Quick Look)
+
+### 🔑 One-Line Keywords
+
+| Topic | Must-Remember |
+|-------|---------------|
+| Ethics | Principles of right and wrong for free moral agents |
+| Rock in pond | New IT creates ripples (ethical, social, political issues) |
+| 5 moral dimensions | Information rights, Property rights, Accountability and control, System quality, Quality of life |
+| 4 tech trends | Computing power, Storage cost, Data analysis, Networking |
+| Profiling | Combine data from many sources, electronic dossiers |
+| NORA | Nonobvious Relationship Awareness, powerful profiling |
+| 4 basic concepts | Responsibility, Accountability, Liability, Due process |
+| 5-step analysis | Facts, Conflict and values, Stakeholders, Options, Consequences |
+| 6 principles | Golden Rule, Kant, Descartes, Utilitarian, Risk Aversion, No free lunch |
+| Privacy tools | Cookies, Web bugs, Spyware (threats); P3P (solution) |
+| P3P | Automatic privacy policy communication, works only with P3P-format sites |
+| Intellectual property | Trade secret, Copyright, Patent |
+| Copyright | Life + 70 years (95 corporate), protects work not ideas |
+| Patent | 20 years, protects ideas, needs novelty and originality |
+| Internet crime | Spamming, Hacking, Jamming, Malicious software, Sniffing, Spoofing |
+| Digital divide | Unequal access to IS resources |
+| Health risks | RSI, CTS, CVS, Technostress, Radiation |
+| Code of ethics | Based on the 5 moral dimensions |

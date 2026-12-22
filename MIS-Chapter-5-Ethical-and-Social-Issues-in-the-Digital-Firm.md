@@ -562,3 +562,12 @@
 | Digital divide | Unequal access to IS resources |
 | Health risks | RSI, CTS, CVS, Technostress, Radiation |
 | Code of ethics | Based on the 5 moral dimensions |
+
+### 🧠 Memory Tricks
+
+- **I-P-A-S-Q** → Information, Property, Accountability, System quality, Quality of life
+- **R-A-L-D** → Responsibility, Accountability, Liability, Due process
+- **F-C-S-O-C** → Facts, Conflict, Stakeholders, Options, Consequences
+- **T-C-P** → Trade secret, Copyright, Patent
+- **C-W-S** → Cookies, Web bugs, Spyware
+- **S-H-J-M-S-S** → Spamming, Hacking, Jamming, Malicious software, Sniffing, Spoofing

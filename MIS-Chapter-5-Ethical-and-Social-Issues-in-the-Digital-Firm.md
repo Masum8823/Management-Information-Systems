@@ -604,3 +604,24 @@
 10. What is the digital divide?
 11. What are RSI, CTS and CVS?
 12. Name the types of Internet crime and abuse.
+
+### 📘 Broad Questions
+
+1. Explain the **relationship between ethical, social and political issues** using the "rock thrown into a pond" model.
+2. Discuss the **key technology trends** that raise ethical issues.
+3. Describe the **five-step ethical analysis** process.
+4. Explain the **six candidate ethical principles** with examples.
+5. How do **Internet tools** challenge privacy? Explain the **technical solutions and protection tools**.
+6. Explain **intellectual property** and compare **trade secret, copyright and patent**.
+7. What **challenges** does modern technology pose to intellectual property rights?
+8. Discuss **Internet crime and abuse** with examples.
+9. How has IS affected the **quality of life** (employment, equity, health)?
+10. How can an organization develop a **corporate code of ethics**?
+11. Is **offshore outsourcing** an ethical dilemma? Discuss.
+12. Is **spamming** an important management decision? Discuss.
+
+[⬆ Back to Top](#top)
+
+---
+
+<p align="center"><b>✨ End of Chapter 5 — Best of luck for your exam! ✨</b></p>

@@ -493,3 +493,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-offshore"></a>
+
+## 5.4 Window on Organizations: Offshore Outsourcing – Good or Bad?
+
+**📌 Question from slide:** Does offshore outsourcing create an **ethical dilemma**? Why or why not?
+
+**📖 How to answer (point-wise):**
+- **Offshore outsourcing** = giving company work (like software or support) to workers in **another country**, often at lower cost.
+- ✅ **Good side (for company):** lower cost, access to skilled people, faster work
+- ❌ **Bad side (ethical dilemma):** **job losses at home**, workers lose income, data privacy risks, unequal treatment of workers
+- **Why it is a dilemma:** It brings **benefits to the company and shareholders** but **harm to local employees**. Two **values conflict** (profit vs. employee welfare).
+- **Conclusion:** Yes, it is an ethical dilemma, because we must balance **efficiency and fairness**.
+
+> 📌 **Note:** Case text slide-e nai. Class-e case-er detail thakle add kore nio.
+
+[⬆ Back to Contents](#toc)
+
+---

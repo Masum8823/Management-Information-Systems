@@ -467,3 +467,13 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-life"></a>
+
+## 5.3 Employment, Equity & Access, and Health Risks
+
+| Issue | Meaning | Example |
+|-------|---------|---------|
+| **Employment** | **Reengineering work** may lead to **job losses**; also **offshore outsourcing** | Bank reduces staff after launching online banking |
+| **Equity and Access** | **Unequal access** to IS resources may create a **digital divide** | Rich city students use the Internet, village students cannot |
+| **Health risks** | Computer use can cause physical and mental health problems | See below |

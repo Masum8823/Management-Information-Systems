@@ -512,3 +512,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-6"></a>
+
+# 🏛️ Section 6: Management Actions – A Corporate Code of Ethics
+
+**📌 Easy Definition:** A **written set of rules** where a company states its ethical standards for IS use.
+
+**🔑 A code of ethics should cover the five moral dimensions:**
+1. **Information rights and obligations**
+2. **Property rights and obligations**
+3. **System quality**
+4. **Quality of life**
+5. **Accountability and control**
+
+**💡 Example:** A company policy: "Employee data is confidential, only licensed software is used, systems must pass quality tests, staff health is respected, and managers are accountable for system failures."
+
+> 📌 **Note:** Tomar slide-er shesh ta "Accountability and contro..." tei cut hoye gese, ar majhkhane kichu slide-o missing (Accountability, System quality, Quality of life er details). Oi slide gulo thakle pathaio, add kore dibo.
+
+> 🎓 **Exam Tip:** Code of ethics = **5 moral dimensions** er upor based. Mone rakho **I-P-S-Q-A**.
+
+[⬆ Back to Contents](#toc)
+
+---

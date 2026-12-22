@@ -320,3 +320,19 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-esp"></a>
+
+## 3.5 Ethical, Social and Political Issues of Privacy
+
+| Type | Questions from the slide |
+|------|--------------------------|
+| **Ethical Issues** | Under what conditions should privacy be **invaded**? What **legitimates unobtrusive surveillance**? |
+| **Social Issues** | **Expectations of privacy** and privacy norms. Should people expect privacy while using **e-mail, cell phones, bulletin boards, postal system**? Do privacy expectations extend to **criminal conspirators**? |
+| **Political Issues** | **Statutes** to govern the relationship between **record keepers and individuals**. Should the **FBI monitor e-mail**? Should **e-commerce sites keep personal data** about individuals? |
+
+> 🎓 **Exam Tip:** **Ethical = right or wrong (individual)**, **Social = norms and expectations (society)**, **Political = laws (government)**.
+
+[⬆ Back to Contents](#toc)
+
+---

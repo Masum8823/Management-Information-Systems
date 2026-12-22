@@ -355,3 +355,29 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-three-ip"></a>
+
+## 4.2 Trade Secret, Copyright and Patent
+
+### 🔸 Trade Secret
+- Any **intellectual work product used for a business purpose**; **cannot be based on information in the public domain**
+- Protects **both the ideas in the product and the product itself**
+- Applies to **software with unique elements, procedures, compilations**
+- **Difficult to prevent ideas** from falling into the public domain after distribution
+
+### 🔸 Copyright
+- **Statutory grant** that protects creators from having their work **copied**
+- Lasts **life of author + 70 years**; **95 years for corporate-owned property**
+- **Computer Software Copyright Act** protects **program code and product copies sold in commerce**
+- **Does NOT protect underlying ideas** behind the work
+
+### 🔸 Patent
+- Grants an **exclusive monopoly on the ideas behind an invention for 20 years**
+- Ensures inventors get **full rewards for their labor**, but also **prepares for widespread use** by providing detailed documents
+- Applies to the **underlying concept of software**
+- **Stringent criteria:** **nonobviousness, originality, novelty**, and a **lengthy application process**
+
+[⬆ Back to Contents](#toc)
+
+---

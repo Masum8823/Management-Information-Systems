@@ -571,3 +571,17 @@
 - **T-C-P** → Trade secret, Copyright, Patent
 - **C-W-S** → Cookies, Web bugs, Spyware
 - **S-H-J-M-S-S** → Spamming, Hacking, Jamming, Malicious software, Sniffing, Spoofing
+
+### ⚠️ Commonly Confused
+
+- Responsibility ≠ Accountability ≠ Liability
+- Copyright (protects expression) ≠ Patent (protects idea)
+- Cookies ≠ Web bugs ≠ Spyware
+- Sniffing (steal) ≠ Spoofing (fake) ≠ Jamming (block)
+- Profiling ≠ NORA
+- Ethical ≠ Social ≠ Political issues
+- RSI ≠ CTS (CTS is a type of RSI)
+
+[⬆ Back to Contents](#toc)
+
+---

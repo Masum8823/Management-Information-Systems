@@ -421,3 +421,29 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-5"></a>
+
+# 🌍 Section 5: Quality of Life – Equity, Access and Boundaries
+
+<a id="t-crime"></a>
+
+## 5.1 Internet Crime and Abuse
+
+**📌 Easy Definition:** Illegal or harmful activities done using the Internet and computers.
+
+| # | Crime/Abuse | Easy Meaning | Example |
+|---|-------------|--------------|---------|
+| 1 | **Spamming** | Sending **unwanted junk e-mail** in bulk | Advertising emails you never asked for |
+| 2 | **Hacking** | **Unauthorized access** to a computer system | Breaking into someone's account |
+| 3 | **Jamming** | **Flooding a website with useless traffic** so it stops working | Website crash due to fake traffic |
+| 4 | **Malicious software** | Harmful programs: **viruses, worms, trojans** | Virus that deletes files |
+| 5 | **Sniffing** | A program that **eavesdrops on network traffic** to steal information | Stealing passwords on public Wi-Fi |
+| 6 | **Spoofing** | **Faking identity** or redirecting users to a **fake website** | Fake bank login page |
+
+> 🎓 **Exam Tip:** Memory: **S-H-J-M-S-S**. **Jamming = block**, **Sniffing = steal**, **Spoofing = fake**.
+> 📌 **Note:** Slide-e shudhu name ache. Meaning gulo textbook-er standard.
+
+[⬆ Back to Contents](#toc)
+
+---

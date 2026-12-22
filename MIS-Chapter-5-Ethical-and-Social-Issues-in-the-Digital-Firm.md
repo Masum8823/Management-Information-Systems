@@ -447,3 +447,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-spam"></a>
+
+## 5.2 Window on Management: Can the Spamming Monster Be Tamed?
+
+**📌 Question from slide:** Is spamming an important management decision? Why or why not?
+
+**📖 How to answer (point-wise):**
+- ✅ **Yes, it is important:**
+  - Spam **wastes employee time** and **network resources**
+  - Spam can carry **viruses** and **phishing** threats (**security risk**)
+  - Company needs **policy and filtering tools**, which cost money (management decision)
+  - Sending spam can harm the **company's reputation** and bring **legal problems**
+- **Conclusion:** Spam affects **cost, productivity, security and reputation**, so it is a **management issue**.
+
+> 📌 **Note:** Case text slide-e nai, ei answer general concept theke.
+
+[⬆ Back to Contents](#toc)
+
+---

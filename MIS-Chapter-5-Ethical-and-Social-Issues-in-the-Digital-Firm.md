@@ -381,3 +381,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-ip-compare"></a>
+
+## 4.3 Comparison of Trade Secret, Copyright and Patent
+
+| Point | **Trade Secret** | **Copyright** | **Patent** |
+|-------|-----------------|---------------|-----------|
+| Protects | **Ideas and product** (kept secret) | **Expression** (code, text, music), **not ideas** | **Ideas behind an invention** |
+| Duration | As long as it stays secret | Life of author + **70 years** (**95 years** for corporate) | **20 years** |
+| Software use | Unique elements, procedures, compilations | **Program code** and product copies | **Underlying concept** of software |
+| Main weakness | Hard to keep ideas from becoming public after distribution | Does **not** protect underlying ideas | **Hard and slow** to get (strict criteria) |
+| Example | A company's secret search algorithm | Source code of a game | New patented technology |
+
+> 🎓 **Exam Tip:** Eta **most important table**. **Copyright protects the work (expression) but NOT the idea. Patent protects the idea.**
+
+[⬆ Back to Contents](#toc)
+
+---

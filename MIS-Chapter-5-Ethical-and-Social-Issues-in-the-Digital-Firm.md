@@ -477,3 +477,19 @@
 | **Employment** | **Reengineering work** may lead to **job losses**; also **offshore outsourcing** | Bank reduces staff after launching online banking |
 | **Equity and Access** | **Unequal access** to IS resources may create a **digital divide** | Rich city students use the Internet, village students cannot |
 | **Health risks** | Computer use can cause physical and mental health problems | See below |
+
+### 🩺 Health Risks
+
+| Term | Full Form | Meaning |
+|------|-----------|---------|
+| **RSI** | **Repetitive Stress Injury** | Damage from **repeating the same motions** (typing, mouse use) |
+| **CTS** | **Carpal Tunnel Syndrome** | Pain in the **wrist and hand** from pressure on a nerve |
+| **CVS** | **Computer Vision Syndrome** | **Eye strain** and vision problems from screen use |
+| **Technostress** | Technology stress | **Stress** from using or being overloaded by technology |
+| **Radiation** | Radiation from display screens | Concern about **radiation from screens** |
+
+> 🎓 **Exam Tip:** RSI-er **sub-type = CTS**. **Digital divide** definition mukhosto rakho.
+
+[⬆ Back to Contents](#toc)
+
+---

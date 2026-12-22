@@ -336,3 +336,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-4"></a>
+
+# 📜 Section 4: Property Rights – Intellectual Property
+
+<a id="t-ip"></a>
+
+## 4.1 Intellectual Property
+
+**📌 Easy Definition:** **Intangible property** (ideas, creations) created by **individuals or corporations**.
+
+**🔑 Key Points:**
+- Protected under **three legal traditions**: **Trade secret, Copyright, Patent law**
+
+**💡 Example:** A mobile app's source code, a song, or an invention.
+
+[⬆ Back to Contents](#toc)
+
+---

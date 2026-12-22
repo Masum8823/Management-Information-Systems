@@ -399,3 +399,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-ip-challenges"></a>
+
+## 4.4 Challenges to Intellectual Property Rights
+
+**📌 Easy Definition:** Why it is hard to protect intellectual property today.
+
+**🔑 Key Points:**
+- **Digital media is easy to replicate**
+- **Difficulties establishing uniqueness**
+- **Compactness of product** (a whole library fits on a small device)
+- **Proliferation of electronic networks**, including the **Internet and the World Wide Web**
+- **File-sharing software**
+- **Web site construction and framing**
+
+**💡 Example (Figure 5-5, Anatomy of a Web page):** One web page contains text, images, music and code, each owned by different people. So the question is: **"Who owns the pieces?"**
+
+> 🎓 **Exam Tip:** Mone rakho: **Easy copy, Uniqueness, Compact, Networks, File sharing, Framing**.
+
+[⬆ Back to Contents](#toc)
+
+---

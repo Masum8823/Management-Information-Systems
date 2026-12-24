@@ -138,3 +138,28 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-primary"></a>
+
+## 1.4 Primary Storage (RAM and ROM)
+
+**📌 Easy Definition:** Memory **located near the CPU** that holds data and programs currently in use (Figure 6-3: CPU and primary storage).
+
+**🔑 Key Points:**
+- Stores **all or part of the active software program**
+- Stores the **operating system software**
+- Stores the **data the program is using**
+- Made of **semiconductors**
+
+| Point | RAM | ROM |
+|-------|-----|-----|
+| Full form | **Random Access Memory** | **Read-Only Memory** |
+| Use | **Short-term, temporary** storage | **Semiconductor memory chips with program instructions** |
+| Data after power off | **Lost** | **Kept** |
+| Example | Open apps and files while working | Start-up instructions of a computer |
+
+> 🎓 **Exam Tip:** RAM = **temporary**. ROM = **permanent instructions**.
+
+[⬆ Back to Contents](#toc)
+
+---

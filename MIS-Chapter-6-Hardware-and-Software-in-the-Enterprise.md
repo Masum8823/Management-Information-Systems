@@ -53,3 +53,26 @@
 7. [❓ Important Questions](#questions)
 
 ---
+
+<a id="sec-0"></a>
+
+## 🎯 Chapter Objectives & Management Challenges
+
+### Objectives (Ei chapter theke ki shikhbo)
+
+1. What **processing and storage capability** our organization needs.
+2. What **arrangement of computers** would best benefit the organization.
+3. What **software and software tools** we need, and **criteria to select** software.
+4. What **new software technologies** are available and their benefits.
+5. How to **acquire and manage** hardware and software assets.
+
+### Management Challenges (2 Challenges)
+
+| # | Challenge | Meaning |
+|---|-----------|---------|
+| 1 | **Centralization vs decentralization debate** | Should computing be controlled by one central place or spread to many departments? |
+| 2 | **Application backlog** | Many requested applications are **waiting to be developed**, because IS staff cannot build them fast enough |
+
+[⬆ Back to Contents](#toc)
+
+---

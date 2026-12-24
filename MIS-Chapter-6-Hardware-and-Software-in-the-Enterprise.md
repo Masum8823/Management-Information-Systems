@@ -76,3 +76,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="sec-1"></a>
+
+# 🖥️ Section 1: Computer Hardware and Information Technology Infrastructure
+
+<a id="t-components"></a>
+
+## 1.1 Hardware Components of a Computer System
+
+**📌 Easy Definition:** The physical parts of a computer that **input, process, store and output** data (Figure 6-1).
+
+**🔑 Key Points:**
+- **Input devices** → **CPU** → **Primary storage** → **Secondary storage** → **Output devices**
+- Plus **communication devices** to connect to networks
+
+**💡 Example:** Keyboard (input) → CPU (processing) → RAM (primary storage) → hard disk (secondary storage) → monitor (output).
+
+> 🎓 **Exam Tip:** Figure 6-1 draw korte parle full marks.
+
+[⬆ Back to Contents](#toc)
+
+---

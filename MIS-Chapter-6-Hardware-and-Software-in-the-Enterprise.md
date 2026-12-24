@@ -181,3 +181,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-parallel"></a>
+
+## 1.6 Sequential vs Parallel Processing
+
+**📌 Easy Definition:**
+- **Sequential** = one instruction at a time.
+- **Parallel** = **multiple CPUs work together** on the same problem (Figure 6-4).
+
+| Point | Sequential Processing | Parallel Processing |
+|-------|----------------------|---------------------|
+| CPUs | One CPU | **Multiple CPUs** |
+| Instructions | One at a time | **More than one at a time** |
+| Speed | Slower | Faster |
+| Example | One cashier serving a queue | Many cashiers serving the same queue |
+
+**Massively parallel computers:** use **hundreds or thousands of processing chips**.
+
+> 🎓 **Exam Tip:** Keyword: **"simultaneously on the same problem."**
+
+[⬆ Back to Contents](#toc)
+
+---

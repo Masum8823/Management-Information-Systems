@@ -120,3 +120,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-cpu"></a>
+
+## 1.3 Central Processing Unit (CPU)
+
+**📌 Easy Definition:** The **brain** of the computer. It **controls the other parts** of the computer.
+
+**🔑 Two Main Parts:**
+- **Arithmetic-Logic Unit (ALU):** performs the **principal logical and mathematical operations**
+- **Control Unit:** **coordinates other parts**, such as **reading a stored program**
+
+**💡 Example:** When you add 5 + 3 in a calculator app, ALU calculates it, control unit manages the steps.
+
+> 🎓 **Exam Tip:** CPU = **ALU + Control Unit**.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -1,0 +1,55 @@
+<a id="top"></a>
+
+# 📓 MIS – Chapter 6: Hardware and Software in the Enterprise
+
+> **Course:** Management Information Systems (MIS)
+> **Book:** Essentials of Management Information Systems, 6e (Prentice Hall)
+
+---
+
+<a id="toc"></a>
+
+## 📑 Table of Contents
+
+1. [Chapter Objectives & Management Challenges](#sec-0)
+2. [Section 1: Computer Hardware and IT Infrastructure](#sec-1)
+   - [1.1 Hardware Components of a Computer System](#t-components)
+   - [1.2 Bit and Byte](#t-bit)
+   - [1.3 Central Processing Unit (CPU)](#t-cpu)
+   - [1.4 Primary Storage (RAM & ROM)](#t-primary)
+   - [1.5 Microprocessors and RISC](#t-micro)
+   - [1.6 Sequential vs Parallel Processing](#t-parallel)
+   - [1.7 Secondary Storage Technology](#t-secondary)
+   - [1.8 Storage Networking (DAS, NAS, SAN)](#t-storage-net)
+   - [1.9 Input Devices](#t-input)
+   - [1.10 Output Devices](#t-output)
+   - [1.11 Batch vs Online Processing](#t-batch)
+   - [1.12 Interactive Multimedia](#t-multimedia)
+3. [Section 2: Categories of Computers and Computer Systems](#sec-2)
+   - [2.1 Classifying Computers](#t-classify)
+   - [2.2 Distributed, Centralized & Client/Server Computing](#t-cs)
+   - [2.3 Network Computers, Peer-to-Peer & Grid Computing](#t-nc)
+4. [Section 3: Types of Software](#sec-3)
+   - [3.1 System Software vs Application Software](#t-types)
+   - [3.2 System Software & Operating Systems](#t-sys)
+   - [3.3 Operating System Capabilities](#t-os-cap)
+   - [3.4 PC Operating Systems & GUI](#t-pcos)
+   - [3.5 Window on Management: The Case for Linux](#t-linux)
+   - [3.6 Application Programming Languages](#t-langs)
+   - [3.7 Fourth-Generation Languages](#t-4gl)
+   - [3.8 Categories of 4GL](#t-4gl-cat)
+   - [3.9 Object-Oriented Programming](#t-oop)
+   - [3.10 Java](#t-java)
+   - [3.11 HTML, XML and XHTML](#t-html)
+   - [3.12 Application Software Packages & Productivity Software](#t-productivity)
+   - [3.13 Software for Enterprise Integration and E-Business](#t-eai)
+   - [3.14 Web Services, Web Server, Application Server](#t-webservices)
+5. [Section 4: Managing Hardware and Software Assets](#sec-4)
+   - [4.1 Capacity Planning & Scalability](#t-capacity)
+   - [4.2 Total Cost of Ownership (TCO)](#t-tco)
+   - [4.3 Rent or Build: Technology Service Providers](#t-rent)
+   - [4.4 Chapter 6 Case Study: Zurich North America](#t-zurich)
+6. [📝 Revision Sheet](#revision)
+7. [❓ Important Questions](#questions)
+
+---

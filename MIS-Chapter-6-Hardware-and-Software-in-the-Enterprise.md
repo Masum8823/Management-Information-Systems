@@ -163,3 +163,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+<a id="t-micro"></a>
+
+## 1.5 Microprocessors and RISC
+
+**📌 Easy Definition:** A **microprocessor** is a **semiconductor chip** that integrates **memory, logic and control circuits** for the **entire CPU**.
+
+**🔑 Speed of a microprocessor depends on:**
+1. **Number of bits processed at one time**
+2. **Amount of data that can be moved between devices**
+3. **Cycle speed (MHz)**
+
+**RISC (Reduced Instruction Set Computing):** **increases speed**; used for **scientific and workstation computing**.
+
+> 🎓 **Exam Tip:** 3 speed factors mone rakho: **Bits, Data movement, Cycle speed (MHz)**.
+
+[⬆ Back to Contents](#toc)
+
+---

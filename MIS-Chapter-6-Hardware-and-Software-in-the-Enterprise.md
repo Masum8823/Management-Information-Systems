@@ -204,3 +204,30 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-secondary"></a>
+
+## 1.7 Secondary Storage Technology
+
+**📌 Easy Definition:** Storage used for **relatively long-term storage of data outside the CPU**.
+
+| Type | Examples |
+|------|----------|
+| **Magnetic disk** | Floppies, **hard disks**, **RAID** |
+| **Optical disk** | **CD-ROM, CD-RW, DVD** |
+| **Magnetic tape** | Tape cartridges (used for backup and **batch** systems) |
+
+**💡 Example:** Your files stay in the hard disk even after the computer is switched off.
+
+| Point | Primary Storage | Secondary Storage |
+|-------|----------------|-------------------|
+| Location | **Near CPU** | **Outside CPU** |
+| Speed | Very fast | Slower |
+| Duration | Temporary | **Long-term** |
+| Example | RAM | Hard disk, CD, tape |
+
+> 🎓 **Exam Tip:** RAID = **Redundant Array of Independent (Inexpensive) Disks**, a group of disks working together (textbook-er full form).
+
+[⬆ Back to Contents](#toc)
+
+---

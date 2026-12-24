@@ -99,3 +99,24 @@
 [⬆ Back to Contents](#toc)
 
 ---
+<a id="t-bit"></a>
+
+## 1.2 Bit and Byte
+
+**📌 Easy Definition:**
+- **Bit** = **Binary digit**, represents **0 or 1**.
+- **Byte** = a string of **eight bits**.
+
+| Point | Bit | Byte |
+|-------|-----|------|
+| Full form | Binary digit | Group of 8 bits |
+| Value | 0 or 1 | Stores **one number, symbol, character, or part of a picture** |
+| Example | `1` | `01000001` (letter "A") |
+
+**📖 Explanation (Figure 6-2):** Computers understand only **0 and 1**. Every letter or number is converted into a byte.
+
+> 🎓 **Exam Tip:** **1 Byte = 8 bits**.
+
+[⬆ Back to Contents](#toc)
+
+---

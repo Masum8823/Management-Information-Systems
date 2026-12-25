@@ -328,3 +328,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-2"></a>
+
+# 🗂️ Section 2: Categories of Computers and Computer Systems
+
+<a id="t-classify"></a>
+
+## 2.1 Classifying Computers
+
+| Type | Meaning (from slide) | Example/Use |
+|------|---------------------|-------------|
+| **Mainframe** | **Largest computer**; handles **massive amounts of data**; for large business, scientific, military use | Big banks, government |
+| **Midrange computer** | **Smaller, less expensive** minicomputers or servers; for smaller organizations or managing networks | Medium company |
+| **Minicomputer** | Used in systems for **universities, factories, research labs** | University lab system |
+| **Server** | **Manages internal company networks or Web sites** | Web server |
+| **Personal computer (PC)** | **Portable or desktop microcomputer** | Laptop, desktop |
+| **Workstation** | **More powerful desktop** for **computation-intense tasks** | CAD, 3D design |
+| **Supercomputer** | **Sophisticated, powerful** computer for **rapid complex calculations** | **Weapons research, weather forecasting** |
+
+> 🎓 **Exam Tip:** Size order: **Supercomputer / Mainframe > Midrange (Mini, Server) > Workstation > PC**. **Midrange = Minicomputer + Server**.
+
+[⬆ Back to Contents](#toc)
+
+---

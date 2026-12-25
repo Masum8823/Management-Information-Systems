@@ -251,3 +251,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-input"></a>
+
+## 1.9 Input Devices
+
+**📌 Easy Definition:** Devices used to **enter data** into the computer.
+
+| # | Device | Easy Meaning | Example |
+|---|--------|--------------|---------|
+| 1 | **Keyboard and mouse** | Typing and pointing | Everyday PC |
+| 2 | **Touch screen** | Touch the display | ATM, tablet |
+| 3 | **Optical character recognition (OCR)** | Reads **printed characters** by light | Scanning a printed form into text |
+| 4 | **Magnetic ink character recognition (MICR)** | Reads characters printed in **magnetic ink** | **Bank cheques** |
+| 5 | **Pen-based input** | Write with a stylus | Tablet pen |
+| 6 | **Digital scanner** | Converts paper/image into digital | Document scanner |
+| 7 | **Audio input** | Voice and sound | Microphone, voice command |
+| 8 | **Sensors** | Collect data from environment | Temperature sensor |
+| 9 | **Radio-frequency identification (RFID)** | Uses **radio waves** to read tags | Product tag in a shop, toll card |
+
+> 🎓 **Exam Tip:** **MICR = bank cheque**. **RFID = radio tag**.
+
+[⬆ Back to Contents](#toc)
+
+---

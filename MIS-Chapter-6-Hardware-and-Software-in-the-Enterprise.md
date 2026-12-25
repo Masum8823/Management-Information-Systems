@@ -312,3 +312,19 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-multimedia"></a>
+
+## 1.12 Interactive Multimedia
+
+**📌 Easy Definition:** Combining **sound, video or animation, graphics and text** in one computer-based application.
+
+**🔑 Key Points:**
+- **Streaming technology** (play while downloading)
+- **New compression standards: MP3 (MPEG3)** make files smaller
+
+**💡 Example:** Watching a YouTube video or an online lecture.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -275,3 +275,18 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-output"></a>
+
+## 1.10 Output Devices
+
+**📌 Easy Definition:** Devices that **show or deliver results**.
+
+**🔑 Key Points:**
+- **Cathode-ray tube (CRT)** (monitor)
+- **Printers**
+- **Audio output** (speakers)
+
+[⬆ Back to Contents](#toc)
+
+---

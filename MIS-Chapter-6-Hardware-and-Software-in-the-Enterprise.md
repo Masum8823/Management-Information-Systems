@@ -231,3 +231,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-storage-net"></a>
+
+## 1.8 Storage Networking
+
+**📌 Easy Definition:** Ways to connect storage devices with computers over a network.
+
+| Type | Full Form | Easy Meaning |
+|------|-----------|--------------|
+| **DAS** | Direct-Attached Storage | Storage directly connected to **one computer/server** |
+| **NAS** | Network-Attached Storage | Storage attached to a **network** so many users can share files |
+| **SAN** | **Storage Area Network** | A **high-speed, separate network** connecting many storage devices and servers (Figure 6-5) |
+
+> 📌 **Note:** Slide-e shudhu 3 ta naam ache. Meaning gulo standard textbook er.
+
+> 🎓 **Exam Tip:** SAN-er figure (6-5) mone rakho. SAN = **dedicated storage network**.
+
+[⬆ Back to Contents](#toc)
+
+---

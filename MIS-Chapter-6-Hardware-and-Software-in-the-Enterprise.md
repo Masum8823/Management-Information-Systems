@@ -290,3 +290,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-batch"></a>
+
+## 1.11 Batch Processing vs Online Processing
+
+**📌 Easy Definition:**
+- **Batch** = collect transactions in a group, then process **later**.
+- **Online** = process transactions **immediately**.
+
+| Point | Batch Processing | Online Processing |
+|-------|-----------------|-------------------|
+| Meaning | **Accumulates and stores transactions** in a group until time to process | Transactions **processed immediately** |
+| Storage | Uses **tape** | Uses **disk** |
+| Found in | **Older systems** for **occasional reporting** | Modern systems |
+| Speed of result | Delayed | Instant |
+| Example | Monthly payroll run | ATM withdrawal |
+
+> 🎓 **Exam Tip:** **Batch = tape + delayed**. **Online = disk + immediate**.
+
+[⬆ Back to Contents](#toc)
+
+---

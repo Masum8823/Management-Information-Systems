@@ -376,3 +376,19 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-nc"></a>
+
+## 2.3 Network Computers, Peer-to-Peer and Grid Computing
+
+| Type | Meaning | Example |
+|------|---------|---------|
+| **Network computer (NC)** | **Simplified desktop computer** that **does not store data permanently** | Thin client in an office |
+| **Peer-to-peer (P2P) computing** | **Distributed processing** that links computers through the **Internet or private networks** | File-sharing between users |
+| **Grid computing** | Applies the **computational resources of many networked computers** to solve **one large, complex problem** | Many computers jointly analyze scientific data |
+
+> 🎓 **Exam Tip:** Grid = **many computers, one big problem**. NC = **no permanent storage**.
+
+[⬆ Back to Contents](#toc)
+
+---

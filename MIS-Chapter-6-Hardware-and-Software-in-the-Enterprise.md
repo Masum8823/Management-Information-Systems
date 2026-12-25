@@ -352,3 +352,27 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-cs"></a>
+
+## 2.2 Distributed, Centralized and Client/Server Computing
+
+**📌 Easy Definition:** Different ways to arrange computer processing in a network.
+
+| Type | Meaning | Example |
+|------|---------|---------|
+| **Centralized processing** | Done by **one large central computer** | Old bank mainframe with dumb terminals |
+| **Distributed processing** | Processing work is **distributed among multiple computers** | Many branch computers working together |
+| **Client/server computing** | **Splits processing between "clients" and "servers"** on a network (Figures 6-6, 6-7) | Your browser (client) asks a web server for a page |
+
+| Point | Centralized | Client/Server |
+|-------|------------|---------------|
+| Processing | One big computer | Shared between client and server |
+| Control | Strong central control | Distributed |
+| Flexibility | Low | High |
+
+> 🎓 **Exam Tip:** Connects with **Management Challenge 1: centralization vs decentralization**. **Client = requests**, **Server = provides**.
+
+[⬆ Back to Contents](#toc)
+
+---

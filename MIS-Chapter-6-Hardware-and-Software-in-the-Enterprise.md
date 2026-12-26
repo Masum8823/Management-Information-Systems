@@ -485,3 +485,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-langs"></a>
+
+## 3.6 Application Programming Languages
+
+| Language | Description (from slide) |
+|----------|--------------------------|
+| **Machine language** | **First generation; binary** |
+| **Assembly language** | **Second generation; close to machine language; system software** |
+| **C** | **Operating systems; application software** |
+| **C++** | **Object-oriented; application software** |
+| **COBOL** | **Business administration; alphanumeric processing** |
+| **Visual Basic** | **Visual tool; Windows applications** |
+| **FORTRAN** | **Processing numeric data; scientific and engineering programs** |
+| **BASIC** | **Used for teaching** |
+| **Pascal** | **Used primarily for teaching programming** |
+
+> 🎓 **Exam Tip:** Mone rakho: **COBOL = business**, **FORTRAN = science/engineering**, **BASIC and Pascal = teaching**, **C = operating systems**, **C++ = object-oriented**, **Visual Basic = Windows apps**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

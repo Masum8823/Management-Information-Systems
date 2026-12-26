@@ -534,3 +534,22 @@
 
 ---
 
+<a id="t-4gl-cat"></a>
+
+## 3.8 Categories of Fourth-Generation Languages
+
+| Category | What It Does | Examples (slide) |
+|----------|--------------|------------------|
+| **PC software tools** | General-purpose packages | **WordPerfect, Microsoft Access** |
+| **Query language** | **Retrieves data** stored in databases or files | **SQL** |
+| **Report generator** | Retrieves data, with **more formatting control** | **Crystal Reports** |
+| **Graphics language** | Retrieves data and shows in **graphics format** | **SAS Graph, Systat** |
+| **Application generator** | **Preprogrammed modules** | **FOCUS, Microsoft FrontPage** |
+| **Application software package** | **Commercial software** replacing the need for custom in-house software | **PeopleSoft HCM, SAP R/3** |
+| **Very high-level programming language** | Generates code with **fewer instructions**; **productivity tool for programmers** | **APL, Nomad2** |
+
+> 🎓 **Exam Tip:** 7 categories. **SQL = query language**. **SAP R/3 = application software package**.
+
+[⬆ Back to Contents](#toc)
+
+---

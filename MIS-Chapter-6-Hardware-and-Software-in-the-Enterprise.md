@@ -432,3 +432,20 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-os-cap"></a>
+
+## 3.3 Operating System Capabilities
+
+| Capability | Meaning |
+|------------|---------|
+| **Multiprogramming** | **Concurrent use of the CPU by multiple programs** |
+| **Virtual storage** | **Breaks programs into smaller portions** and reads them **as needed**, so big programs run in small memory |
+| **Time-sharing** | Allows **many users to share CPU time** |
+| **Multiprocessing** | **Links two or more CPUs to work in parallel** in a single computer system |
+
+> 🎓 **Exam Tip:** **Time-sharing = many users**. **Multiprogramming = many programs**. **Multiprocessing = many CPUs**. Eta confusing, careful!
+
+[⬆ Back to Contents](#toc)
+
+---

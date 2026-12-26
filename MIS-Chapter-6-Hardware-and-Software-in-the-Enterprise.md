@@ -414,3 +414,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-sys"></a>
+
+## 3.2 System Software and PC Operating Systems
+
+**📌 Three kinds of system software:**
+
+| Type | Meaning | Example |
+|------|---------|---------|
+| **Operating system software** | **Manages the computer system and resources**; controls **memory, input, output and task scheduling** | Windows, Linux |
+| **Computer language translation programs** | **Compile source code** of high-level language programs (C, FORTRAN) **into object code (machine language)** the computer can execute | Compiler |
+| **Utility programs** | Perform **routine, repetitive tasks** such as **copying, clearing primary storage** | Backup, disk cleanup |
+
+> 🎓 **Exam Tip:** Translation: **Source code → Object code**.
+
+[⬆ Back to Contents](#toc)
+
+---

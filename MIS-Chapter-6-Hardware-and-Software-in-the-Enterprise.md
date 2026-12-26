@@ -392,3 +392,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-3"></a>
+
+# 💿 Section 3: Types of Software
+
+<a id="t-types"></a>
+
+## 3.1 System Software vs Application Software
+
+**📌 Easy Definition:** A **software program** is a **series of statements or instructions** to the computer. There are **two major types** (Figure 6-8).
+
+| Point | System Software | Application Software |
+|-------|----------------|----------------------|
+| Meaning | **Generalized programs that manage the computer's resources** | **Programs written for or by users** to perform a **specific task** |
+| Purpose | Run and control the computer | Solve user's business/personal tasks |
+| Example | Operating system, utility programs | MS Word, payroll software |
+
+> 🎓 **Exam Tip:** System = **manage computer**. Application = **do user's work**.
+
+[⬆ Back to Contents](#toc)
+
+---

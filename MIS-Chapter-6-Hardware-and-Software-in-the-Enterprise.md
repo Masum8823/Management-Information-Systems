@@ -449,3 +449,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-pcos"></a>
+
+## 3.4 PC Operating Systems and GUI
+
+**🔑 Key Points:**
+- Software written for **one OS generally cannot run on another**
+- **Graphical User Interface (GUI)** = **dominant model** for user interface in operating systems and applications (icons, windows, mouse)
+
+**Leading PC Operating Systems (from slide):**
+- **Windows XP**, **Windows 2000**, **Windows Server 2003**, **Windows 98/ME**, **Windows CE**
+- **Unix**, **Linux**, **Mac OS**, **DOS**
+
+> 🎓 **Exam Tip:** **Linux and Unix** = widely used for **servers**. **Windows CE** = small devices.
+
+[⬆ Back to Contents](#toc)
+
+---

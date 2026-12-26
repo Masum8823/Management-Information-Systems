@@ -467,3 +467,21 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-linux"></a>
+
+## 3.5 Window on Management: The Case for Linux
+
+**📌 Questions from slide:** Should a company choose **Linux** for major business applications? What are the **management benefits**? What **business and technology issues** must be considered?
+
+**📖 How to answer (point-wise):**
+- ✅ **Management benefits:** low or **no license cost**, reliable and **stable**, **flexible** (source code is open), good for **servers**, **less dependence** on one vendor
+- ⚠️ **Business issues:** fewer ready-made business applications, **need for trained staff**, **support** may depend on third parties
+- ⚠️ **Technology issues:** compatibility with existing systems, **migration effort**, hardware drivers
+- **Conclusion:** Linux is a good choice for **server and cost-sensitive** needs, if the company has skilled staff.
+
+> 📌 **Note:** Slide-e shudhu question ache. Answer ta general concept theke.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -508,3 +508,29 @@
 
 ---
 
+<a id="t-4gl"></a>
+
+## 3.7 Fourth-Generation Languages (4GL) and Contemporary Tools
+
+**📌 Easy Definition:** Languages that let **end users develop applications with minimal or no help** from programmers. They are **less procedural**.
+
+| Term | Meaning |
+|------|---------|
+| **Fourth-generation languages** | Enable **end users** to develop applications with **minimal or no assistance** |
+| **Procedural languages** | Require a **sequence of steps** (how to do it) |
+| **Nonprocedural languages** | Specify the **task**, **not the details of the sequence** (what to do) |
+| **Natural languages** | **Nonprocedural languages resembling human speech** |
+| **Query languages** | **Software tools to give online answers** to information requests |
+
+| Point | Procedural | Nonprocedural |
+|-------|-----------|---------------|
+| Focus | **How** to do it (step by step) | **What** to do |
+| Programmer work | More | Less |
+| Example | COBOL, C | SQL (query language) |
+
+> 🎓 **Exam Tip:** Procedural = **how**. Nonprocedural = **what**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

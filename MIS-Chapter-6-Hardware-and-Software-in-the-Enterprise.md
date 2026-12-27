@@ -615,3 +615,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-productivity"></a>
+
+## 3.12 Application Software Packages and Productivity Software
+
+| Software | Meaning (from slide) | Example |
+|----------|---------------------|---------|
+| **Word processing** | **Create, format, print** documents (Figure 6-10) | MS Word |
+| **Desktop publishing** | **Professional-quality documents** with more formatting and design | Brochure/magazine design |
+| **Spreadsheets** | **Display data in a grid** for recalculating numerical data (Figure 6-11) | MS Excel |
+| **Data management software** | **Store and manipulate data** in lists and databases (Figure 6-12) | MS Access |
+| **Presentation graphics** | **Professional-quality graphics and multimedia presentations** | PowerPoint |
+| **Integrated software packages and suites** | **Combine two or more applications**; easy data transfer | MS Office |
+| **E-mail software** | **Computer exchange of messages** | Outlook, Gmail |
+| **Web browsers** | **Access and display Web and Internet resources** | Chrome, Firefox |
+| **Groupware** | **Support activities of workgroups** | Shared calendars, team collaboration tools |
+
+> 🎓 **Exam Tip:** **Groupware = teamwork**. **Suite = many apps combined**.
+
+[⬆ Back to Contents](#toc)
+
+---

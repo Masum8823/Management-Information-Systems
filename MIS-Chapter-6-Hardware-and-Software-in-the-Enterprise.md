@@ -575,3 +575,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-java"></a>
+
+## 3.10 Java
+
+**📌 Easy Definition:** An **object-oriented, platform-independent** programming language.
+
+**🔑 Key Points:**
+- **Object-oriented**
+- **Platform-independent** (runs on any OS)
+- **Robust**; handles **data, graphics, video, sound**
+- Can create **"applets"** (small programs often used on the Web)
+- **Weakness:** Java applications tend to **run slower** than "native" programs
+
+> 🎓 **Exam Tip:** Strength = **platform independence**. Weakness = **slower speed**.
+
+[⬆ Back to Contents](#toc)
+
+---

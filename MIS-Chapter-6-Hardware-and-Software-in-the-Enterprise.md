@@ -553,3 +553,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-oop"></a>
+
+## 3.9 Object-Oriented Programming (OOP)
+
+**📌 Easy Definition:** Programming that **combines data and methods (procedures) into one object**.
+
+**🔑 Key Points:**
+- **Objects** are **independent, reusable building blocks**
+- Based on the concepts of **class** and **inheritance** (Figure 6-9)
+
+| Concept | Easy Meaning | Example |
+|---------|--------------|---------|
+| **Object** | Data + methods together | A "Car" with color (data) and drive() (method) |
+| **Class** | A **template** that defines objects | "Vehicle" class |
+| **Inheritance** | A **subclass gets features** of its parent class | "Car" inherits from "Vehicle" |
+
+> 🎓 **Exam Tip:** OOP keywords: **Object, Class, Inheritance, Reusable**.
+
+[⬆ Back to Contents](#toc)
+
+---

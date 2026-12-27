@@ -594,3 +594,24 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-html"></a>
+
+## 3.11 HTML, XML and XHTML
+
+| Term | Full Form | Meaning |
+|------|-----------|---------|
+| **HTML** | Hypertext Markup Language | **Page description language** that creates **Web pages and hypermedia documents** |
+| **XML** | eXtensible Markup Language | **Describes the structure of a document**; gives a **standard format for data exchange** |
+| **XHTML** | Extensible HTML | **Reformulates HTML using XML document-type definitions** |
+
+| Point | HTML | XML |
+|-------|------|-----|
+| Focus | **Display** of data | **Structure and meaning** of data |
+| Use | Make web pages | **Exchange data** between systems |
+
+> 🎓 **Exam Tip:** HTML = **display**. XML = **data structure and exchange**.
+
+[⬆ Back to Contents](#toc)
+
+---

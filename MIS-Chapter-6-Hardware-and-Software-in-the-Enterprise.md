@@ -692,3 +692,24 @@
 > 🎓 **Exam Tip:** **Web server = handles web page requests**. **Application server = handles business logic**.
 
 [⬆ Back to Contents](#toc)
+
+---
+
+<a id="sec-4"></a>
+
+# 🛠️ Section 4: Managing Hardware and Software Assets
+
+<a id="t-capacity"></a>
+
+## 4.1 Hardware Requirements for E-Commerce: Capacity Planning and Scalability
+
+| Term | Meaning | Example |
+|------|---------|---------|
+| **Capacity planning** | Process of **predicting when a hardware system becomes saturated** (full) | Predicting website overload before Eid sale |
+| **Scalability** | Ability of a computer, product or system to **expand to serve more users without breaking down** | Website handles 10 times more visitors on sale day |
+
+> 🎓 **Exam Tip:** Capacity planning = **predict**. Scalability = **grow without crashing**.
+
+[⬆ Back to Contents](#toc)
+
+---

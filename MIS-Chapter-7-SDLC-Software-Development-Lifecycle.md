@@ -65,3 +65,23 @@
 
 ---
 
+
+---
+
+<a id="t-why"></a>
+
+## 1.2 Why SDLC Is Important
+
+**🔑 Key Points:**
+- Divides all tasks into **clear phases**, so the software is **most accurate and meets all requirements**
+- Makes **maintenance** of the software easier
+- **Without SDLC**, it is **tough for project managers to monitor progress** of the project
+
+**💡 Example:** A project manager can say "we completed Design, now Coding is going on" only if phases are defined.
+
+> 🎓 **Exam Tip:** Main reason: **monitoring progress + quality + maintenance**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

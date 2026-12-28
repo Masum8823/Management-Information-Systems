@@ -37,3 +37,31 @@
 5. [❓ Important Questions](#questions)
 
 ---
+
+<a id="sec-1"></a>
+
+# 🧱 Section 1: Introduction to SDLC
+
+<a id="t-sdlc"></a>
+
+## 1.1 What Is SDLC?
+
+**📌 Easy Definition:** **SDLC** = **Software Development Lifecycle**. A **set of planned activities** for developing any software product.
+
+**📖 Explanation:** SDLC divides all the tasks of making software into **different phases**. Every team follows these phases step by step, so the final software is **accurate and meets all requirements**.
+
+**🔑 Key Points:**
+- Full form: **Software Development Lifecycle**
+- A **planned set of activities** for software development
+- Divides the work into **phases**
+- Helps make software **accurate, perfect and requirement-satisfying**
+- Also helps in **maintenance** of the software
+
+**💡 Example:** Building a house: first plan, then design, then build, then check, then hand over. SDLC does the same for software.
+
+> 🎓 **Exam Tip:** Definition-e **"planned activities"** ar **"phases"** keyword duto likhbe.
+
+[⬆ Back to Contents](#toc)
+
+---
+

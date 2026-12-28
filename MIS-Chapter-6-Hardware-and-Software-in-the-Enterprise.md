@@ -836,3 +836,22 @@
 - **M-V-T-M** → Multiprogramming, Virtual storage, Time-sharing, Multiprocessing
 - **O-C-I** → OOP: Object, Class, Inheritance
 - **S-A-M** → Storage, Application, Management service providers
+
+
+### ⚠️ Commonly Confused
+
+- Bit ≠ Byte
+- RAM ≠ ROM
+- Primary storage ≠ Secondary storage
+- Batch ≠ Online processing
+- Sequential ≠ Parallel processing
+- Time-sharing (many users) ≠ Multiprogramming (many programs) ≠ Multiprocessing (many CPUs)
+- Procedural ≠ Nonprocedural languages
+- HTML ≠ XML
+- Web server ≠ Application server
+- Capacity planning ≠ Scalability
+- System software ≠ Application software
+
+[⬆ Back to Contents](#toc)
+
+---

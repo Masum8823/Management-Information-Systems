@@ -713,3 +713,37 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-tco"></a>
+
+## 4.2 Total Cost of Ownership (TCO) of Technology Assets
+
+**📌 Easy Definition:** The **full cost** of owning a technology, including **direct and indirect costs**, not only the purchase price.
+
+**🔑 Key Points:**
+- Includes **both direct and indirect costs**
+- **Hardware and software acquisition = only about 20% of TCO**
+- **TCO for a PC may run to three times the original purchase price**
+- **Hidden costs** can make **distributed architecture more expensive than centralized mainframes**
+
+**🔑 TCO Cost Components (9):**
+
+| # | Component |
+|---|-----------|
+| 1 | **Hardware acquisition** |
+| 2 | **Software acquisition** |
+| 3 | **Installation** |
+| 4 | **Training** |
+| 5 | **Support** |
+| 6 | **Maintenance** |
+| 7 | **Infrastructure** |
+| 8 | **Downtime** |
+| 9 | **Space and energy** |
+
+**💡 Example:** A PC costs 50,000 BDT. Over its life, with training, repair, electricity, downtime and support, the total may reach about 150,000 BDT.
+
+> 🎓 **Exam Tip:** **20%** ar **three times** number duto must mukhosto. Memory: **H-S-I-T-S-M-I-D-S**.
+
+[⬆ Back to Contents](#toc)
+
+---

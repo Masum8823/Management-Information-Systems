@@ -110,3 +110,27 @@
 
 ---
 
+<a id="t-planning"></a>
+
+## 2.2 Planning and Requirements
+
+**📌 Easy Definition:** The **first and most important phase** of SDLC. The **Business Analyst collects the client's requirements**.
+
+**🔑 Key Points:**
+- Done by the **Business Analyst**
+- Requirements come from the **client**
+- Information is used to plan:
+  - **Basic project approach**
+  - **Expenditure (cost)**
+  - **Risk analysis**
+  - **Technical analysis**
+- Output document: **BRS (Business Requirement Specification)**
+
+**💡 Example:** A university wants a result system. The analyst meets teachers and administrators, asks what they need, and estimates cost and risk.
+
+> 🎓 **Exam Tip:** Output = **BRS**. Phase 1 is "most important" because wrong requirements = wrong software.
+
+[⬆ Back to Contents](#toc)
+
+---
+

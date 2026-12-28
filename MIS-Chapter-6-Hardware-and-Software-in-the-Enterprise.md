@@ -855,3 +855,26 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="questions"></a>
+
+# ❓ Important Questions
+
+### 📗 Short Questions
+
+1. What is a bit? What is a byte?
+2. What are the parts of the CPU?
+3. Differentiate between RAM and ROM.
+4. What is parallel processing?
+5. What is SAN?
+6. Differentiate between batch and online processing.
+7. What is client/server computing?
+8. What is grid computing?
+9. Differentiate between system software and application software.
+10. What is GUI?
+11. What is a fourth-generation language?
+12. What is object-oriented programming?
+13. What is middleware? What is EAI?
+14. What is TCO?
+15. What is utility computing?
+

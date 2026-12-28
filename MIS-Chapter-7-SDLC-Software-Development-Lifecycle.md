@@ -85,3 +85,28 @@
 
 ---
 
+<a id="sec-2"></a>
+
+# 🔄 Section 2: Phases of SDLC
+
+<a id="t-phases"></a>
+
+## 2.1 Overview of the 6 Phases
+
+**📌 Easy Definition:** SDLC has **6 stages**.
+
+| # | Phase | One-Line Idea |
+|---|-------|---------------|
+| 1 | **Planning and Requirements** | Collect what the client wants and plan the project |
+| 2 | **Analysis** | Prepare detailed requirement documents |
+| 3 | **Designing** | Plan the software architecture |
+| 4 | **Development / Coding** | Write the code |
+| 5 | **Testing** | Find and fix defects |
+| 6 | **Deployment and Maintenance** | Release the software and keep it updated |
+
+> 🎓 **Exam Tip:** Memory: **P-A-D-D-T-D** → **P**lanning, **A**nalysis, **D**esign, **D**evelopment, **T**esting, **D**eployment and maintenance.
+
+[⬆ Back to Contents](#toc)
+
+---
+

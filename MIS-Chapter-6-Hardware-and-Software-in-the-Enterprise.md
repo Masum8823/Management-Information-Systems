@@ -878,3 +878,25 @@
 14. What is TCO?
 15. What is utility computing?
 
+### 📘 Broad Questions
+
+1. Describe the **hardware components** of a computer system with a diagram.
+2. Explain **primary and secondary storage technologies** with examples.
+3. Explain the **input and output devices** used in business.
+4. Classify **computers** with their uses.
+5. Explain **centralized, distributed and client/server** computing. Discuss the **centralization vs decentralization** debate.
+6. Describe **types of software** and the functions of **operating systems** (multiprogramming, virtual storage, time-sharing, multiprocessing).
+7. Explain **programming language generations** and **fourth-generation languages** with categories.
+8. Explain **object-oriented programming** and **Java**. Compare **HTML and XML**.
+9. Describe **application software packages and productivity software**.
+10. What is **enterprise application integration**? Explain **middleware, web services and application servers**.
+11. Explain **capacity planning, scalability and TCO**. Why is TCO higher than purchase price?
+12. Explain **rent or build decisions** using technology service providers.
+13. Should a company select **Linux**? Discuss the benefits and issues.
+14. Discuss the **Zurich North America** case: problems and solutions in IT asset management.
+
+[⬆ Back to Top](#top)
+
+---
+
+<p align="center"><b>✨ End of Chapter 6 — Best of luck for your exam! ✨</b></p>

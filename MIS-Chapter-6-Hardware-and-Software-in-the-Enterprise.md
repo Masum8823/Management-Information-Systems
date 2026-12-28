@@ -769,3 +769,23 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-zurich"></a>
+
+## 4.4 Chapter 6 Case Study: Zurich North America Hunts Down Its IT Assets
+
+**📌 Case Questions (from slide):**
+1. Evaluate Zurich North America using the **value chain** and **competitive forces models**. Why did **IT asset management** become so important?
+2. Why did Zurich have problems **managing its hardware and software assets**? How **serious** were they? What **management, organization and technology factors** caused them?
+3. How did Zurich **solve** its asset management problem? What **managerial and technology tools** did it use?
+
+**📖 How to answer (general points):**
+- **Q1:** Zurich is an **insurance company**, so IT supports **primary activities** (policy sales, claims) and **support activities**. Under **competitive forces**, strong IT gives an advantage against rivals, so **tracking IT assets** saves cost and avoids waste.
+- **Q2:** Problems: **no clear record** of what hardware/software it owned, **decentralized buying**, **extra licenses** or **missing licenses**, higher **TCO**. Causes: *Management* (weak control and policy), *Organization* (many separate units/departments), *Technology* (no central tracking tool).
+- **Q3:** Solution: **central inventory/asset tracking system**, clear **policies and processes**, **audit** of all assets, better **purchasing control**.
+
+> 📌 **Note:** Tomar slide-e case-er text nai, shudhu 3 ta question ache, ar Q3 shesh e cut hoye gese. Upore answer gulo general concept (TCO, value chain, competitive forces) diye. Class-e case-er detail thakle seta diye replace koro.
+
+[⬆ Back to Contents](#toc)
+
+---

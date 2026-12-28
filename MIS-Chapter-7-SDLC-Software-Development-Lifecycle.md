@@ -1,0 +1,39 @@
+<a id="top"></a>
+
+# 📔 MIS – Chapter 7: SDLC (Software Development Lifecycle)
+
+> **Course:** Management Information Systems (MIS)
+> **Topic:** SDLC phases and SDLC models (Waterfall, V, Iterative, Spiral, Agile, Prototype and more)
+
+---
+
+<a id="toc"></a>
+
+## 📑 Table of Contents
+
+1. [Section 1: Introduction to SDLC](#sec-1)
+   - [1.1 What Is SDLC?](#t-sdlc)
+   - [1.2 Why SDLC Is Important](#t-why)
+2. [Section 2: Phases of SDLC](#sec-2)
+   - [2.1 Overview of the 6 Phases](#t-phases)
+   - [2.2 Planning and Requirements](#t-planning)
+   - [2.3 Analysis](#t-analysis)
+   - [2.4 Designing](#t-design)
+   - [2.5 Development / Coding](#t-dev)
+   - [2.6 Testing](#t-testing)
+   - [2.7 Deployment and Maintenance](#t-deploy)
+   - [2.8 Documents Made in SDLC (Quick Table)](#t-docs)
+3. [Section 3: SDLC Models](#sec-3)
+   - [3.1 Overview of the 9 Models](#t-models)
+   - [3.2 Waterfall Model](#t-waterfall)
+   - [3.3 V-Model](#t-vmodel)
+   - [3.4 Iterative Model](#t-iterative)
+   - [3.5 Spiral Model](#t-spiral)
+   - [3.6 Agile Model](#t-agile)
+   - [3.7 Prototype Model](#t-prototype)
+   - [3.8 Fish, Big-Bang and RAD Models](#t-others)
+   - [3.9 Comparison of SDLC Models](#t-compare)
+4. [📝 Revision Sheet](#revision)
+5. [❓ Important Questions](#questions)
+
+---

@@ -637,3 +637,9 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-eai"></a>
+
+## 3.13 Software for Enterprise Integration and E-Business
+
+**📌 Easy Definition:** Software that **connects different systems** so the whole business works together.

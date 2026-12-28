@@ -643,3 +643,24 @@
 ## 3.13 Software for Enterprise Integration and E-Business
 
 **📌 Easy Definition:** Software that **connects different systems** so the whole business works together.
+
+
+| Term | Meaning |
+|------|---------|
+| **Enterprise software** | **Integrates multiple business processes** |
+| **Legacy system** | A system **in place for a long time** (old but still important) |
+| **Middleware** | Software that **connects two disparate (different) systems** |
+| **Enterprise application integration (EAI) software** | **Middleware that creates a hub** connecting applications and application clusters (Figure 6-13: EAI vs traditional integration) |
+
+**💡 Example:** A company's old accounting system (legacy) is connected to a new web store using middleware.
+
+| Point | Traditional Integration | EAI Software |
+|-------|------------------------|--------------|
+| Connection | Each system connected **point-to-point** (many links) | All systems connect to **one central hub** |
+| Cost/effort | High, complex | Lower, simpler |
+
+> 🎓 **Exam Tip:** Legacy + Middleware + EAI = **linked concepts**. EAI = **hub**.
+
+[⬆ Back to Contents](#toc)
+
+---

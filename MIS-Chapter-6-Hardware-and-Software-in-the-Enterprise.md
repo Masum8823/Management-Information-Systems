@@ -664,3 +664,31 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-webservices"></a>
+
+## 3.14 Web Services, Web Server and Application Server
+
+| Term | Meaning |
+|------|---------|
+| **Web services** | **Universal standards using Internet technology** for **exchanging data between systems** |
+| **Web server** | **Manages requests for Web pages** on the computer where they are stored |
+| **Application server** | **Middleware** that handles **application operations between the user and back-end business systems** |
+
+**📖 Multitiered architecture (Figure 6-14):** **Client (browser) → Web server → Application server → Back-end systems/databases**.
+
+### 🪟 Window on Technology: Application Integration to the Rescue
+
+**📌 Questions from slide:** How can **EAI and Web services** provide value? What **management, organization and technology issues** should be considered?
+
+**📖 How to answer (point-wise):**
+- ✅ **Value:** connects old and new systems without rebuilding, saves cost and time, faster information flow, supports e-business
+- ⚠️ **Management issues:** cost, need for clear integration plan, vendor choice
+- ⚠️ **Organization issues:** staff training, changes in work processes, resistance to change
+- ⚠️ **Technology issues:** compatibility with legacy systems, security, standards
+
+> 📌 **Note:** Slide-e shudhu question ache, answer general concept.
+
+> 🎓 **Exam Tip:** **Web server = handles web page requests**. **Application server = handles business logic**.
+
+[⬆ Back to Contents](#toc)

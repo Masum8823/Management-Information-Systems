@@ -789,3 +789,41 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="revision"></a>
+
+# 📝 Revision Sheet (Quick Look)
+
+### 🔑 One-Line Keywords
+
+| Topic | Must-Remember |
+|-------|---------------|
+| Bit / Byte | Binary digit (0 or 1) / 8 bits |
+| CPU | ALU + Control unit |
+| RAM / ROM | Temporary memory / Read-only program instructions |
+| RISC | Reduced instruction set, faster, for workstations |
+| Parallel processing | Many CPUs, same problem, at once |
+| Secondary storage | Magnetic disk, Optical disk, Magnetic tape |
+| Storage networking | DAS, NAS, SAN |
+| MICR | Bank cheque reading |
+| RFID | Radio-frequency identification tag |
+| Batch | Tape, delayed |
+| Online | Disk, immediate |
+| Computer types | Mainframe, Midrange (Mini, Server), PC, Workstation, Supercomputer |
+| Client/server | Processing split between client and server |
+| NC | Network computer, no permanent storage |
+| Grid computing | Many computers, one big problem |
+| System software | OS, translators, utilities |
+| OS capabilities | Multiprogramming, Virtual storage, Time-sharing, Multiprocessing |
+| GUI | Graphical User Interface |
+| 4GL | End users build apps with little help |
+| OOP | Object, Class, Inheritance |
+| Java | Object-oriented, platform-independent, slower |
+| HTML / XML | Display / Data structure and exchange |
+| Middleware | Connects two different systems |
+| EAI | Middleware hub for applications |
+| Capacity planning | Predict when hardware gets saturated |
+| Scalability | Grow without breaking down |
+| TCO | Direct + indirect; acquisition only 20% |
+| SSP / ASP / MSP | Storage / Application / Management service provider |
+| Utility computing | Pay only for what you use |

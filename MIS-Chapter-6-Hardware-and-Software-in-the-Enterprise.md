@@ -747,3 +747,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+<a id="t-rent"></a>
+
+## 4.3 Rent or Build Decisions: Using Technology Service Providers
+
+**📌 Easy Definition:** Instead of buying and building everything, a firm can **rent services** from outside providers.
+
+| Provider | Meaning (from slide) | Example |
+|----------|---------------------|---------|
+| **Storage service provider (SSP)** | Provides **online access to storage devices and SAN technology** | Renting online storage space |
+| **Application service provider (ASP)** | **Delivers applications over networks on a subscription basis** (Figure 6-15) | Renting accounting software monthly |
+| **Management service provider (MSP)** | **Manages applications, systems, security, storage, Web sites and system performance** | Outsourcing IT management |
+| **Business continuity provider** | Defines **procedures for recovery from system malfunctions and disaster recovery** | Backup site for emergencies |
+| **Utility computing** | Model where companies **pay only for resources used** in a specific time period | Like electricity bill, pay for what you use |
+
+**✅ Why rent?** Lower start-up cost, less need for in-house IT staff, easy to scale.
+**⚠️ Why careful?** Less control, depend on provider, security concern.
+
+> 🎓 **Exam Tip:** ASP = **software on subscription**. Utility computing = **pay-per-use**. Model of ASP (Figure 6-15) draw korte parle bhalo.
+
+[⬆ Back to Contents](#toc)
+
+---

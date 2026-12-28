@@ -827,3 +827,12 @@
 | TCO | Direct + indirect; acquisition only 20% |
 | SSP / ASP / MSP | Storage / Application / Management service provider |
 | Utility computing | Pay only for what you use |
+
+### 🧠 Memory Tricks
+
+- **ALU + CU** → CPU parts
+- **R-R** → **R**AM = **R**ecent/temporary, **R**OM = **R**ead-only
+- **D-N-S** → DAS, NAS, SAN
+- **M-V-T-M** → Multiprogramming, Virtual storage, Time-sharing, Multiprocessing
+- **O-C-I** → OOP: Object, Class, Inheritance
+- **S-A-M** → Storage, Application, Management service providers

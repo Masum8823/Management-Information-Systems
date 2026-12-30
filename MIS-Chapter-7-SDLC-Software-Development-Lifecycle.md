@@ -134,3 +134,29 @@
 
 ---
 
+<a id="t-analysis"></a>
+
+## 2.3 Analysis
+
+**📌 Easy Definition:** Turning the BRS into **detailed software requirements**.
+
+**🔑 Key Points:**
+- After requirement collection, the next step is to make **SRS (Software Requirement Specification)** based on **BRS**
+- **SRS** contains **all the product requirements** to be designed and developed during the project
+- Based on SRS, two more documents are made: **FRS** and **System Requirement Specification** (slide-e eta-o "SRS" likha ache)
+
+| Document | Full Form | Meaning |
+|----------|-----------|---------|
+| **BRS** | Business Requirement Specification | Client's **business needs** (from phase 1) |
+| **SRS** | Software Requirement Specification | **All product requirements** to build |
+| **FRS** | Functional Requirement Specification | What the software **should do (functions)** |
+| **System requirement specification** | (as given in slide) | **System-level** requirements |
+
+> 📌 **Note:** Slide-e "System requirement specification" ke-o **SRS** bola hoyeche, tai SRS dui jaygay dui meaning-e ashche. Exam-e confusion hole **Software Requirement Specification** likhei SRS bujhao. Slide-e ekhane "BSR" likha, eta typo, ashole **BRS**.
+
+> 🎓 **Exam Tip:** Flow: **BRS → SRS → FRS + System requirement spec**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

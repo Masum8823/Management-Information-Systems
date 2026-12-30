@@ -190,3 +190,26 @@
 
 ---
 
+
+<a id="t-dev"></a>
+
+## 2.5 Development / Coding
+
+**📌 Easy Definition:** The phase where programmers **write the actual code**.
+
+**🔑 Key Points:**
+- Coding starts **as per DDS**
+- DDS helps to finish the project **without much hassle**
+- Developers must follow **coding guidelines** set by the organization or manager
+- Tools used: **compilers, interpreters, debuggers**
+- **High-level languages** used: **C, C++, Pascal, Java, PHP**
+- Language is chosen according to the **type of software**
+
+**💡 Example:** A website → PHP/Java. A system program → C.
+
+> 🎓 **Exam Tip:** Tools: **compiler, interpreter, debugger**. Input = **DDS**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

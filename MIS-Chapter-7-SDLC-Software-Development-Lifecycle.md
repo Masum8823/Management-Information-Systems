@@ -231,5 +231,21 @@
 
 ---
 
+<a id="t-deploy"></a>
+
+## 2.7 Deployment and Maintenance
+
+| Part | Meaning | Key Points |
+|------|---------|------------|
+| **Deployment** | Releasing the tested software | Once tested and ready, it is **released in the market** |
+| **Maintenance** | Keeping the software updated after release | Client may want **updates or changes**; **user feedback** is resolved from time to time |
+
+**💡 Example:** Deployment = launching the app on the Play Store. Maintenance = fixing bugs and adding new features later.
+
+> 🎓 **Exam Tip:** Maintenance happens **after deployment**, based on **client changes and user feedback**.
+
+[⬆ Back to Contents](#toc)
+
+---
 
 

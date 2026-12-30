@@ -160,3 +160,33 @@
 
 ---
 
+
+<a id="t-design"></a>
+
+## 2.4 Designing
+
+**📌 Easy Definition:** Planning **how** the software will be built (its architecture).
+
+**🔑 Key Points:**
+- Based on the **requirements in SRS**, **product architecture** is proposed
+- Document made: **DDS (Design Document Specification)**
+- The **system architect** converts the design into:
+  - **HLD (High-Level Design)**
+  - **LLD (Low-Level Design)**
+- This can be done by a **third-party application** if required
+
+| Point | HLD | LLD |
+|-------|-----|-----|
+| Full form | High-Level Design | Low-Level Design |
+| Shows | **Overall structure**, main modules, big picture | **Detailed design** of each module |
+| Level | Overview | Detail |
+| Example | "System has login, result, and payment modules" | "Login module: fields, checks, database table" |
+
+> 📌 **Note:** Slide-e "LID" likha, eta typo, ashole **LLD**. HLD/LLD er definition slide-e khali chilo, ami standard bujhano diyechi.
+
+> 🎓 **Exam Tip:** Output = **DDS**. Design-er duita level: **HLD and LLD**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

@@ -248,4 +248,21 @@
 
 ---
 
+<a id="t-docs"></a>
 
+## 2.8 Documents Made in SDLC (Quick Table)
+
+| Phase | Document / Output |
+|-------|-------------------|
+| Planning and Requirements | **BRS** (Business Requirement Specification) |
+| Analysis | **SRS** (Software Requirement Specification), **FRS** (Functional Requirement Specification), System requirement specification |
+| Designing | **DDS** (Design Document Specification), **HLD** and **LLD** |
+| Development | Source code (following DDS) |
+| Testing | Defect reports, tested product |
+| Deployment and Maintenance | Released product, updates |
+
+> 🎓 **Exam Tip:** Eta table ta full mukhosto korle phases-er question easy hoye jabe.
+
+[⬆ Back to Contents](#toc)
+
+---

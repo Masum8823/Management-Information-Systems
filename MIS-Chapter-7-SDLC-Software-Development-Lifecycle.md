@@ -160,7 +160,6 @@
 
 ---
 
-
 <a id="t-design"></a>
 
 ## 2.4 Designing
@@ -212,4 +211,25 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-testing"></a>
+
+## 2.6 Testing
+
+**📌 Easy Definition:** Checking the software to **find and fix defects** until it reaches the required quality.
+
+**🔑 Key Points:**
+- Defects are **reported, tracked, fixed and retested**
+- Continues until the product reaches the **quality standards defined in SRS**
+- Testing can be **manual**, **automated (using tools)**, or both
+
+**💡 Example:** Tester finds that the "Forgot password" button does not work → reports bug → developer fixes → tester checks again.
+
+> 🎓 **Exam Tip:** Cycle: **Report → Track → Fix → Retest**. Quality standard = **SRS**.
+
+[⬆ Back to Contents](#toc)
+
+---
+
+
 

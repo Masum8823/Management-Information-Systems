@@ -266,3 +266,31 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="sec-3"></a>
+
+# 🧩 Section 3: SDLC Models
+
+<a id="t-models"></a>
+
+## 3.1 Overview of the 9 Models
+
+**📌 Easy Definition:** SDLC **models** are different ways (styles) to follow the SDLC phases. Each model has **a series of steps** to ensure success.
+
+**🔑 The 9 Models:**
+1. **Waterfall Model**
+2. **V-Model**
+3. **Iterative Model**
+4. **Spiral Model**
+5. **Agile Model**
+6. **Fish Model**
+7. **Big-Bang Model**
+8. **RAD Model** (Rapid Application Development)
+9. **Prototype Model**
+
+> 🎓 **Exam Tip:** Memory: **W-V-I-S-A-F-B-R-P**.
+
+[⬆ Back to Contents](#toc)
+
+---
+

@@ -322,3 +322,37 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="t-vmodel"></a>
+
+## 3.3 V-Model
+
+**📌 Easy Definition:** **V** stands for **Verification and Validation**. Testing is connected to **every phase**.
+
+**📖 Explanation:** It is shaped like the letter **V**. The **left side** has **verification** phases, the **right side** has **validation** phases, and the **coding phase is at the bottom**, joining them.
+
+**🔑 Key Points:**
+- **V = Verification and Validation**
+- **Left side = Verification**, **right side = Validation**, **bottom = Coding**
+- **Testing is associated with every phase** of development
+
+| Point | Verification | Validation |
+|-------|-------------|------------|
+| Meaning | **Reviewing without executing code**; checks whether the product development process meets specified requirements | **Testing after executing code** (functional and non-functional testing) |
+| Includes | **Requirement analysis, System design, Architecture design, Module design** | **Unit testing, Integration testing, System testing, Acceptance testing** |
+| Code run? | ❌ No | ✅ Yes |
+| Side of V | Left | Right |
+| Simple question | "Are we building the product **right**?" | "Are we building the **right** product?" |
+
+| ✅ Advantages | ❌ Disadvantages |
+|--------------|-----------------|
+| **Simple and easy** to understand and use | **Not suitable for large and complex** projects |
+| Works well for **small projects with well-understood requirements** | Once in testing stage, **difficult to go back and change functionality** (affects customer satisfaction) |
+| **Every component is tested in parallel at each phase**, so fewer errors | |
+
+> 🎓 **Exam Tip:** Verification = **review, no code run**. Validation = **testing, code run**. **V-shape diagram** draw korle full marks.
+> 📌 **Note:** Last row-er "right product" question gulo standard bujhano, slide-e nai.
+
+[⬆ Back to Contents](#toc)
+
+---

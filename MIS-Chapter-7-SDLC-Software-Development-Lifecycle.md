@@ -294,3 +294,31 @@
 
 ---
 
+<a id="t-waterfall"></a>
+
+## 3.2 Waterfall Model
+
+**📌 Easy Definition:** A model where all phases follow **one after another**, like a waterfall flowing downward.
+
+**📖 Explanation:** The output of one phase is the input of the next phase. Only after **100%** completion of a phase, the next starts. **We cannot go back.**
+
+**🔑 Key Points:**
+- Processes divided into **SDLC phases** (Planning and Requirement, Analysis, Designing, Development, Testing, Deployment and Maintenance)
+- **Output of one phase = input of next phase** (sequential)
+- Next phase starts **only when the previous is 100% complete**
+- **Cannot go back** to any phase
+
+| ✅ Advantages | ❌ Disadvantages |
+|--------------|-----------------|
+| **Simple and easy** to understand and use | If any change is needed, the **whole process must restart from the beginning** |
+| **Easy to manage** because of its rigidness | **Not suitable for complex/large projects** |
+| Phases are **completed one at a time** | Hard to change requirement once coding starts |
+| Processes and results are **well documented** | |
+
+**💡 Example:** If requirements change when the project is already in the coding phase, it becomes tough to go back and change it.
+
+> 🎓 **Exam Tip:** Waterfall = **sequential, no going back, good documentation**. Figure: Requirement → Analysis → Design → Code → Test → Deploy (draw as downward steps).
+
+[⬆ Back to Contents](#toc)
+
+---

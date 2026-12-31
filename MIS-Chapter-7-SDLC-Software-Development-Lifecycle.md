@@ -445,3 +445,33 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-prototype"></a>
+
+## 3.7 Prototype Model
+
+**📌 Easy Definition:** A **toy (dummy) model** of the project is made first, based on the client's requirement, to show the client.
+
+**📖 Explanation:** If the client **accepts** the prototype, work goes to the next phases: **Designing, Developing, Testing, Deploying and Maintenance**. If the client wants changes, they are done **at an early stage**.
+
+**🔑 Key Points:**
+- First make a **prototype (dummy model)** from the client's requirement
+- **Quick design → Build prototype → Client evaluates → Refine**
+- After **acceptance**: Design, Coding, Testing, Deployment, Maintenance (called **iterative development**)
+- Changes can be made **early**
+
+| ✅ Advantages | ❌ Disadvantages |
+|--------------|-----------------|
+| **Customer satisfaction** | **Can take a long time** |
+| **Reduces maintenance cost** | **Difficult if the customer is not clear about their idea** |
+| **Reduces time and cost** because **defects are found much earlier** | |
+
+**💡 Example:** Before building a full shopping app, make a few sample screens and show the client for approval.
+
+> 🎓 **Exam Tip:** Prototype = **dummy model first → client acceptance → full development**.
+> 📌 **Note:** Slide-er shesh ta ("difficult if the customer is not clear with their ide...") cut hoye gese, ami "idea" dhore nilam.
+
+[⬆ Back to Contents](#toc)
+
+---

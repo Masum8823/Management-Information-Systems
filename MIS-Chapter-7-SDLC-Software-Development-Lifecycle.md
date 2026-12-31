@@ -475,3 +475,22 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-others"></a>
+
+## 3.8 Fish, Big-Bang and RAD Models
+
+> 📌 **Note:** Tomar slide-e ei 3 ta model-er **shudhu naam** ache (list-e). Detail slide-e nai. Tai neeche **short standard definition** diyechi. Exam-e class-e ja pore thaka hoyeche seta follow koro.
+
+| Model | Easy Meaning (standard) | Example |
+|-------|------------------------|---------|
+| **Fish Model** | Development and verification/validation activities run **in parallel**, with review at each stage. Shape looks like a fish. | Projects where documents and testing are checked together |
+| **Big-Bang Model** | **Little or no planning.** Developers start coding directly with money and effort, and the product comes out at the end. | Small student or experimental projects |
+| **RAD Model** (Rapid Application Development) | **Very fast development** using **reusable components and quick prototypes** instead of long planning. | Business app that must be ready quickly |
+
+> 🎓 **Exam Tip:** **Big-Bang = no planning**. **RAD = fast + reusable components**. **Fish = parallel verification**.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -571,3 +571,41 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="questions"></a>
+
+# ❓ Important Questions
+
+### 📗 Short Questions
+
+1. What is SDLC?
+2. Why is SDLC important?
+3. Name the six phases of SDLC.
+4. What are BRS, SRS and FRS?
+5. What are HLD and LLD?
+6. What is the difference between verification and validation?
+7. Why is it called the V-Model?
+8. Why is the Iterative Model called the advanced version of Waterfall?
+9. Name the four quadrants of the Spiral Model.
+10. What does "Agile" mean?
+11. What is a prototype?
+12. Name the nine SDLC models.
+
+### 📘 Broad Questions
+
+1. Explain the **six phases of SDLC** with the documents made in each phase.
+2. Explain the **Waterfall Model** with a diagram, advantages and disadvantages.
+3. Explain the **V-Model**. Differentiate between verification and validation.
+4. Explain the **Iterative Model** with advantages and disadvantages.
+5. Explain the **Spiral Model** with its four quadrants.
+6. Explain the **Agile Model** with advantages and disadvantages.
+7. Explain the **Prototype Model** with advantages and disadvantages.
+8. **Compare** Waterfall, Iterative and Agile models.
+9. Which SDLC model is best for a **large, risky project**? Justify your answer.
+10. Which SDLC model is best for a project with **short deadline and changing requirements**? Justify.
+
+[⬆ Back to Top](#top)
+
+---
+
+<p align="center"><b>✨ End of Chapter 7 — Best of luck for your exam! ✨</b></p>

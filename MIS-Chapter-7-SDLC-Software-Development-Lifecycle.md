@@ -387,3 +387,29 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-spiral"></a>
+
+## 3.5 Spiral Model
+
+**📌 Easy Definition:** A model where the project **repeats 4 quadrants again and again** in a spiral (each loop is called a **spiral**), with special focus on **risk**.
+
+**🔑 The 4 Quadrants:**
+
+| # | Quadrant | What Happens |
+|---|----------|--------------|
+| 1 | **Objective determination and identifying alternative solutions** | Gather **business requirements** and understand **system requirements** through **continuous communication between customer and system analyst** |
+| 2 | **Identifying and resolving risks** | **Calculate and identify all risks** and prepare solutions **before developing** |
+| 3 | **Developing and verifying** | **Design, develop**, then the **testing team tests deeply** |
+| 4 | **Reviewing and planning for the next phase** | Developed project is **shown to the client or manager**. If refinement is needed, it **starts again from quadrant 1**, making one spiral |
+
+**📖 Explanation:** A software project **repeatedly passes through these phases in iterations called Spirals**.
+
+**💡 Example:** A big banking software built in rounds: each round finds new risks (security, speed) and fixes them before moving ahead.
+
+> 🎓 **Exam Tip:** Spiral = **4 quadrants + risk analysis + repeated loops**. Memory: **O-R-D-R** (Objectives, Risks, Develop, Review).
+
+[⬆ Back to Contents](#toc)
+
+---

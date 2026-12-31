@@ -413,3 +413,35 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-agile"></a>
+
+## 3.6 Agile Model
+
+**📌 Easy Definition:** **Agile = fast.** Used when the **project deadline is short**. Work is divided into small parts called **iterations**.
+
+**🔑 Key Points:**
+- Tasks divided into **smaller parts (iterations)**, delivered from time to time
+- A **working software build is delivered after each iteration**
+- The **final build** has **all features** the customer needs
+- **Customer interaction is the backbone** of Agile
+- Each iteration repeats **requirement analysis** (Iteration 1, 2, 3 ...)
+
+| ✅ Advantages | ❌ Disadvantages |
+|--------------|-----------------|
+| **Minimum resource** requirement | **Less documentation** may cause confusion and conflicts |
+| **Fast project delivery** | **Transferring knowledge to new team members is hard** due to lack of documentation |
+| **One-to-one communication** with client | **Depends heavily on customer interaction**. If customer is not clear, the team can go in the wrong direction |
+| **Changes can be done frequently** | |
+| **Little or no planning** required | |
+| **Easy to manage** | |
+| **Adaptive** software development methods | |
+
+**💡 Example:** A startup releases a basic app in 2 weeks, then adds features every 2 weeks based on user feedback.
+
+> 🎓 **Exam Tip:** Agile = **fast + iterations + customer involvement + less documentation**.
+
+[⬆ Back to Contents](#toc)
+
+---

@@ -524,3 +524,28 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+<a id="revision"></a>
+
+# 📝 Revision Sheet (Quick Look)
+
+### 🔑 One-Line Keywords
+
+| Topic | Must-Remember |
+|-------|---------------|
+| SDLC | Software Development Lifecycle, planned activities in phases |
+| Importance | Helps monitoring, quality, maintenance |
+| 6 phases | Planning and Requirements, Analysis, Designing, Development, Testing, Deployment and Maintenance |
+| Phase 1 | Most important; Business Analyst; output BRS |
+| Analysis | SRS, FRS (and system requirement spec) |
+| Design | DDS, HLD, LLD |
+| Development | Coding per DDS; compilers, interpreters, debuggers; C, C++, Pascal, Java, PHP |
+| Testing | Report, track, fix, retest; manual or automated |
+| Maintenance | Client changes and user feedback after release |
+| Waterfall | Sequential, no going back, 100% before next |
+| V-Model | Verification (left), Validation (right), testing at each phase |
+| Iterative | Advanced Waterfall, can go back |
+| Spiral | 4 quadrants, risk analysis, spirals |
+| Agile | Fast, iterations, customer interaction |
+| Prototype | Dummy model first, client acceptance |
+| Fish / Big-Bang / RAD | Parallel / no planning / rapid with reusable parts |

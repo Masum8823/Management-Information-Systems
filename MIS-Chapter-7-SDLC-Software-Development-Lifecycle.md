@@ -549,3 +549,25 @@
 | Agile | Fast, iterations, customer interaction |
 | Prototype | Dummy model first, client acceptance |
 | Fish / Big-Bang / RAD | Parallel / no planning / rapid with reusable parts |
+
+### 🧠 Memory Tricks
+
+- **P-A-D-D-T-D** → 6 phases of SDLC
+- **BRS → SRS → DDS** → document flow
+- **W-V-I-S-A-F-B-R-P** → 9 models
+- **O-R-D-R** → Spiral's 4 quadrants (Objectives, Risks, Develop, Review)
+- **Verification = Review (no code)**, **Validation = Test (code run)**
+
+### ⚠️ Commonly Confused
+
+- BRS ≠ SRS ≠ FRS
+- HLD ≠ LLD
+- Verification ≠ Validation
+- Waterfall (no going back) ≠ Iterative (can go back)
+- Iterative ≠ Agile (Agile = shorter cycles, working build each time, high customer involvement)
+- Prototype (dummy model first) ≠ Spiral (risk-driven loops)
+- Deployment ≠ Maintenance
+
+[⬆ Back to Contents](#toc)
+
+---

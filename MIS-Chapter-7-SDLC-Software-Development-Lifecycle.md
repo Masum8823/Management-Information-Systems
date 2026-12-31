@@ -356,3 +356,34 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-iterative"></a>
+
+## 3.4 Iterative Model
+
+**📌 Easy Definition:** Like Waterfall, but **we can go back** to the previous (or any earlier) phase if changes are needed.
+
+**📖 Explanation:** It is called the **advanced version of the Waterfall Model**. Because we do not restart from the beginning, it saves **time, cost and effort**.
+
+**🔑 Key Points:**
+- Similar to Waterfall, but **can go back to previous phase**
+- Can access **all earlier phases**, not only the last one
+- **Saves time, cost and effort**
+- Also called **Advanced version of Waterfall**
+- Diagram shows **change-request loops, feedback loops, verifying patches and forking updates to the next version**
+
+| ✅ Advantages | ❌ Disadvantages |
+|--------------|-----------------|
+| **Easy to understand and execute** | **Requirement changes can cause over budget** |
+| **Working functionality** can be developed **quickly and early** | **Project completion date is not confirmed** because requirements keep changing |
+| **Less costly to change scope/requirements** | |
+| **Testing and debugging are easy** in smaller iterations | |
+
+**💡 Example:** Build a basic version of a mobile app first, then improve it version by version.
+
+> 🎓 **Exam Tip:** Iterative = **Waterfall + going back**.
+
+[⬆ Back to Contents](#toc)
+
+---

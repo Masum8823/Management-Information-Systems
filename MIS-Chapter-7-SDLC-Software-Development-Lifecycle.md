@@ -494,3 +494,33 @@
 [⬆ Back to Contents](#toc)
 
 ---
+
+
+<a id="t-compare"></a>
+
+## 3.9 Comparison of SDLC Models
+
+| Model | Main Idea | Go Back? | Best For | Biggest Weakness |
+|-------|-----------|----------|----------|------------------|
+| **Waterfall** | Phases in sequence, 100% complete before next | ❌ No | Simple, small projects with fixed requirements | Change restarts everything; bad for large projects |
+| **V-Model** | Verification (left) + Validation (right), testing at every phase | ❌ No | Small projects with clear requirements | Hard to change after testing starts |
+| **Iterative** | Waterfall + can return to earlier phases | ✅ Yes | Projects where requirements may change | Budget and deadline uncertain |
+| **Spiral** | 4 quadrants repeated, risk analysis | ✅ Yes (loops) | Risky, large projects | Needs strong risk handling |
+| **Agile** | Short iterations, working build each time | ✅ Yes | Short deadline, changing needs | Less documentation, depends on customer |
+| **Prototype** | Dummy model first, client accepts | ✅ Yes (refine) | Unclear requirements | Can take long if customer is unclear |
+
+> 🎓 **Exam Tip:** Eta **most important table**. Exam-e "Differentiate Waterfall and Agile/Iterative" ashle ekhan theke likhte parba.
+
+### 🔍 Waterfall vs Iterative vs Agile (Quick)
+
+| Point | Waterfall | Iterative | Agile |
+|-------|-----------|-----------|-------|
+| Flexibility | Very low | Medium | **High** |
+| Going back | ❌ Not allowed | ✅ Allowed | ✅ Frequent changes |
+| Documentation | **Strong** | Medium | **Less** |
+| Delivery | At the end | Early working functionality | **Working build after each iteration** |
+| Customer involvement | Low | Medium | **Very high** |
+
+[⬆ Back to Contents](#toc)
+
+---
